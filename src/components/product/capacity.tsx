@@ -1,7 +1,8 @@
 "use client";
 
-import { createContext, useContext, useMemo, useState, type ReactNode } from "react";
+import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import type { CapacityField } from "@/data/capacity-fields";
+import { readAddress, writeAddress } from "@/lib/address";
 import { largestNumber } from "@/lib/specs";
 import type { MachineCardData } from "@/types/catalogue";
 
@@ -28,6 +29,19 @@ export function CapacityProvider({
   children: ReactNode;
 }) {
   const [minimums, setMinimums] = useState<Record<string, string>>({});
+
+  // The page is prerendered without filters. Back brings them in from the address.
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    const asked = (readAddress().get("min") ?? "").split(",");
+    setMinimums(Object.fromEntries(fields.map(({ spec }, i) => [spec, Number(asked[i]) > 0 ? asked[i] : ""])));
+    setReady(true);
+  }, [fields]);
+  useEffect(() => {
+    if (!ready) return;
+    const values = fields.map(({ spec }) => minimums[spec] ?? "");
+    writeAddress({ min: values.some(Boolean) ? values.join(",") : "" });
+  }, [ready, fields, minimums]);
 
   const value = useMemo(
     () => ({

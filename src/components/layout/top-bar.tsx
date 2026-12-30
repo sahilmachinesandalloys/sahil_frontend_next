@@ -10,7 +10,7 @@ export function TopBar() {
       <div className="wrap flex h-[33px] items-center justify-between">
         <div className="flex items-center gap-2.5">
           <IndiaFlag />
-          <Link href={routes.makeInIndia} className="hover:underline">
+          <Link href={routes.makeInIndia} className="flex min-h-6 items-center hover:underline">
             Make in India
           </Link>
           <span className="ml-2 hidden border-l border-white/40 pl-[19px] text-[#e3e9ef] sm:block">
@@ -19,13 +19,13 @@ export function TopBar() {
         </div>
         <nav aria-label="Utility" className="hidden items-center gap-[19px] lg:flex">
           {topBarLinks.map((link) => (
-            <Link key={link.label} href={link.href} className="flex items-center gap-1.5 hover:underline">
+            <Link key={link.label} href={link.href} className="flex min-h-6 items-center gap-1.5 hover:underline">
               {link.globe && <Icon name="globe" className="size-4" />}
               {link.label}
             </Link>
           ))}
         </nav>
-        <Link href={routes.app} className="hover:underline lg:hidden">
+        <Link href={routes.app} className="flex min-h-6 min-w-6 items-center justify-end hover:underline lg:hidden">
           App
         </Link>
       </div>

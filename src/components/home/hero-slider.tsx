@@ -118,11 +118,14 @@ export function HeroSlider({ slides, photos, filmModelHref }: HeroSliderProps) {
               <Button href={slide.cta.href} className="max-sm:px-1! max-sm:text-[13px]!">
                 {slide.cta.label}
               </Button>
-              <WatchFilmButton modelHref={filmModelHref} className="max-sm:px-1! max-sm:text-sm!" />
+              <WatchFilmButton
+                modelHref={filmModelHref}
+                className="max-[23rem]:gap-1.5! max-[23rem]:text-[13px]! max-sm:px-1! max-sm:text-sm!"
+              />
               {slide.extra && (
                 <Link
                   href={slide.extra.href}
-                  className="whitespace-nowrap py-2.5 text-sm font-bold hover:underline md:ml-1.5"
+                  className="max-sm:col-span-2 whitespace-nowrap py-2.5 text-sm font-bold hover:underline md:ml-1.5"
                 >
                   {slide.extra.label}
                 </Link>

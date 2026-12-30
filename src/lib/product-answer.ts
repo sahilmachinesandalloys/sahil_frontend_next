@@ -1,4 +1,5 @@
-import { compact, findByName, modelRows, type NamedRow } from "@/lib/site-search";
+import { compact } from "@/lib/match";
+import { findByName, modelRows, type NamedRow } from "@/lib/site-search";
 import type { Accessory } from "@/lib/search";
 import type { Catalogue, MachineModel } from "@/types/catalogue";
 
@@ -40,7 +41,7 @@ export function answerQuestion(question: string, catalogue: Catalogue, accessori
       title: name,
       text: group,
       names: [name, ...aliases].map(compact),
-      key: compact([name, ...aliases].join(" ")),
+      words: [name, ...aliases].join(" "),
     })),
   ];
   const term = question.replace(filler, " ").replace(/[?.,]/g, " ").trim();

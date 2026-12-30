@@ -9,7 +9,7 @@ import { SearchInput } from "@/components/ui/search-input";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { StepButtons } from "@/components/ui/step-buttons";
 import { textLinkClass } from "@/components/ui/text-link";
-import { compact } from "@/lib/site-search";
+import { findNames } from "@/lib/match";
 import type { ToolModel } from "@/types/catalogue";
 
 const PAGE = 4;
@@ -29,9 +29,7 @@ export function ModelStrip({ title, models, query: shared, onClear }: ModelStrip
   const [place, setPlace] = useState({ query, first: 0, direction: 1 });
   // A new search starts again at the first model.
   const { first, direction } = place.query === query ? place : { first: 0, direction: 1 };
-  const found = models.filter(({ code, title: name, family }) =>
-    compact(`${code} ${name} ${family}`).includes(compact(query)),
-  );
+  const found = findNames(models, ({ code, title: name, family }) => `${code} ${name} ${family}`, query);
   const visible = found.slice(first, first + PAGE);
 
   return (

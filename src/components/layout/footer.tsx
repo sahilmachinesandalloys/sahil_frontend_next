@@ -40,14 +40,14 @@ export function Footer() {
             </address>
             <div className="mt-4 border-b border-white/40 pb-1 text-sm">
               <p className="text-[0.7rem] font-bold text-brand-soft">Sales</p>
-              <a href={`mailto:${company.salesEmail}`} className="block hover:underline">
+              <a href={`mailto:${company.salesEmail}`} className="flex min-h-6 items-center hover:underline">
                 {company.salesEmail}
               </a>
-              <a href={company.phone.href} className="block hover:underline">
+              <a href={company.phone.href} className="flex min-h-6 items-center hover:underline">
                 {company.phone.label}
               </a>
               <p className="mt-1 text-[0.7rem] font-bold text-brand-soft">General enquiries</p>
-              <a href={`mailto:${company.infoEmail}`} className="block hover:underline">
+              <a href={`mailto:${company.infoEmail}`} className="flex min-h-6 items-center hover:underline">
                 {company.infoEmail}
               </a>
             </div>

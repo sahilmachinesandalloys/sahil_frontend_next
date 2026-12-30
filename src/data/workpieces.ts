@@ -10,6 +10,7 @@ export interface Requirement {
 
 export const requirements = {
   diameter: { label: "Turning diameter", unit: "mm", spec: /^max(?:imum)?\.? turning diameter$/i },
+  table: { label: "Table diameter", unit: "mm", spec: /^(?:table|chuck) diameter$/i },
   height: { label: "Working height", unit: "mm", spec: /^(?:max )?(?:turning|working) height$/i },
   load: {
     label: "Load incl. fixture",

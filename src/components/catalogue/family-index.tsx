@@ -6,7 +6,7 @@ import { Collapse } from "@/components/ui/collapse";
 import { Icon } from "@/components/ui/icon";
 import { cn } from "@/lib/cn";
 import type { DocumentFamily } from "@/lib/document-library";
-import { hasPhrase } from "@/lib/search";
+import { findNames } from "@/lib/match";
 
 /** Families and model codes of a range, by machine type. Any number of types can be open. */
 export function FamilyIndex({ families }: { families: DocumentFamily[] }) {
@@ -15,9 +15,7 @@ export function FamilyIndex({ families }: { families: DocumentFamily[] }) {
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState([categories[0]]);
   const typed = query.trim();
-  const found = families.filter(
-    ({ name, models }) => !typed || [name, ...models.map(({ code }) => code)].some((text) => hasPhrase(text, typed)),
-  );
+  const found = findNames(families, ({ name, models }) => [name, ...models.map(({ code }) => code)].join(" "), typed);
   const allOpen = open.length === categories.length;
 
   return (

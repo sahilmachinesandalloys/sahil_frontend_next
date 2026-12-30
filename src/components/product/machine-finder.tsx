@@ -13,7 +13,7 @@ import { useRecent } from "@/hooks/use-recent";
 import { useShortlist } from "@/hooks/use-shortlist";
 import { useSpecs } from "@/hooks/use-specs";
 import { cn } from "@/lib/cn";
-import { matches } from "@/lib/search";
+import { findNames } from "@/lib/match";
 import { CompareTable } from "./compare-table";
 import { SaveButton } from "./save-button";
 
@@ -50,10 +50,10 @@ export function MachineFinder({ onClose, tab: firstTab = "all", familyId = "", p
   const models = catalogue?.models ?? [];
   const pool =
     tab === "all" ? models : (tab === "saved" ? saved : recent).flatMap((id) => models.find((m) => m.id === id) ?? []);
-  const results = pool.filter(
-    (model) =>
-      (!family || model.familyId === family || model.divisionId === family) &&
-      (!search || matches(`${model.code} ${model.title} ${names.get(model.familyId)}`, search)),
+  const results = findNames(
+    pool.filter((model) => !family || model.familyId === family || model.divisionId === family),
+    ({ code, title, familyId }) => `${code} ${title} ${names.get(familyId)}`,
+    search,
   );
   const chosenModels = chosen.flatMap((id) => models.find((model) => model.id === id) ?? []);
 

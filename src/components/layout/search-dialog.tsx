@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
+import { SizeResults } from "@/components/product/size-results";
 import { ModelResults } from "@/components/product/model-results";
 import { Dialog } from "@/components/ui/dialog";
 import { Icon } from "@/components/ui/icon";
@@ -11,6 +12,7 @@ import { navSections } from "@/data/navigation";
 import { useCatalogue } from "@/hooks/use-catalogue";
 import { routes } from "@/lib/routes";
 import { searchModels } from "@/lib/search";
+import { sizeOptions } from "@/lib/size-search";
 
 const pages = navSections.flatMap((section) => section.groups.flatMap((group) => group.links));
 const row =
@@ -24,10 +26,11 @@ export function SearchDialog({ onClose }: { onClose: () => void }) {
   const term = query.trim().toLowerCase();
 
   const models = useMemo(() => (catalogue ? searchModels(catalogue, query, 8) : []), [catalogue, query]);
+  const sizes = sizeOptions(query);
   const links = term
     ? pages.filter((page) => page.label.toLowerCase().includes(term)).slice(0, 6)
     : (catalogue?.divisions ?? []).map((d) => ({ label: d.name, href: d.href }));
-  const empty = term !== "" && catalogue !== null && models.length + links.length === 0;
+  const empty = term !== "" && catalogue !== null && models.length + links.length + sizes.length === 0;
 
   return (
     <Dialog title="Search Sahil Machines" onClose={onClose}>
@@ -46,6 +49,7 @@ export function SearchDialog({ onClose }: { onClose: () => void }) {
           }}
           className="mb-3"
         />
+        {sizes.length > 0 && <SizeResults options={sizes} onSelect={onClose} />}
         <ModelResults results={models} onSelect={onClose} />
         <ul className="divide-y divide-line">
           {links.map((link) => (
@@ -57,6 +61,11 @@ export function SearchDialog({ onClose }: { onClose: () => void }) {
             </li>
           ))}
         </ul>
+        {term && !catalogue && (
+          <p role="status" className="p-3 text-body">
+            Loading machines…
+          </p>
+        )}
         {empty && (
           <p role="status" className="p-3 text-body">
             No results for “{query}”.

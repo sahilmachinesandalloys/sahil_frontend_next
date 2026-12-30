@@ -114,7 +114,7 @@ export default async function CareServicePage({ params }: Props) {
             <SectionHeading size="title" title="Get the Sahil CNC app" bar className="mb-4">
               <TextLink href={routes.digitalPlatforms}>Digital platforms</TextLink>
             </SectionHeading>
-            <Button href={routes.app} className="mb-1 normal-case! max-md:mb-[22px] max-md:px-3.5! max-md:text-[13px]!">
+            <Button href={routes.app} className="mb-1 max-md:mb-[22px] max-md:px-3.5! max-md:text-[13px]!">
               Try The iOS & Android Preview
             </Button>
             <AppStores />

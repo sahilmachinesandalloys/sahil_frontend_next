@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useId, useRef, useState, type FormEvent } from "react";
+import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { EnquiryButton } from "@/components/enquiry/enquiry-button";
 import { RevealGroup, RevealItem } from "@/components/motion/reveal";
 import { Button } from "@/components/ui/button";
@@ -11,13 +11,15 @@ import { Eyebrow } from "@/components/ui/eyebrow";
 import { Icon } from "@/components/ui/icon";
 import { Select } from "@/components/ui/select";
 import { TextLink, textLinkClass } from "@/components/ui/text-link";
-import { requirements, workpieces } from "@/data/workpieces";
+import { requirements, workpieces, type Operation } from "@/data/workpieces";
 import { useOperationSearch, type OperationChoice } from "@/hooks/use-operation-search";
 import { useSpecs } from "@/hooks/use-specs";
+import { writeAddress } from "@/lib/address";
 import { cn } from "@/lib/cn";
 import type { SpecList } from "@/lib/compare";
 import { routes } from "@/lib/routes";
 import { findCandidates } from "@/lib/workpiece-fit";
+import { clearJob, jobLines, saveJob, type WorkpieceJob } from "@/lib/workpiece-job";
 import type { ToolModel } from "@/types/catalogue";
 import { CandidateCard } from "./candidate-card";
 import { OperationFields } from "./operation-fields";
@@ -33,6 +35,12 @@ const readChoice = (text: string | null) => {
   return { part, operation: workpieces[part].operations[operation] ? operation : 0 };
 };
 
+/** The same operation with the table diameter in place of the turning diameter. */
+const byTableDiameter = (operation: Operation): Operation => ({
+  ...operation,
+  requirements: operation.requirements.map((id) => (id === "diameter" ? "table" : id)),
+});
+
 interface WorkpieceFinderProps {
   models: ToolModel[];
   families: { id: string; name: string; href: string }[];
@@ -44,18 +52,25 @@ interface WorkpieceFinderProps {
 export function WorkpieceFinder({ models, families, startSpecs }: WorkpieceFinderProps) {
   const params = useSearchParams();
   const [place, setPlace] = useState(() => readChoice(params.get("choice") ?? params.get("part")));
-  const [values, setValues] = useState<string[]>([]);
+  const [values, setValues] = useState(() => params.get("need")?.split(",") ?? []);
+  const [byTable, setByTable] = useState(params.get("by") === "table");
   const [more, setMore] = useState(false);
+  /** The longer list is built the first time it is opened. */
+  const [longList, setLongList] = useState(false);
   const [searching, setSearching] = useState(false);
   const search = useOperationSearch();
-  const { ready, withSpecs } = useSpecs();
   const fields = useRef<HTMLDivElement>(null);
   const result = useRef<HTMLElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   const id = useId();
 
   const part = workpieces[place.part];
-  const operation = part.operations[place.operation];
+  const listedOperation = part.operations[place.operation];
+  const hasDiameter = listedOperation.requirements.includes("diameter");
+  const operation = byTable ? byTableDiameter(listedOperation) : listedOperation;
+  // The first list comes with the page. The rest is downloaded for another operation.
+  const listed = models.filter(({ familyId }) => operation.families.includes(familyId));
+  const { ready, withSpecs } = useSpecs(listed.some(({ id }) => !startSpecs[id]));
   const specsOf = (model: ToolModel): SpecList =>
     ready ? withSpecs(model as never).specs.map(({ label, value }) => [label, value]) : (startSpecs[model.id] ?? []);
 
@@ -66,24 +81,44 @@ export function WorkpieceFinder({ models, families, startSpecs }: WorkpieceFinde
   const choose = (next: { part: number; operation: number }) => {
     setPlace({ part: next.part, operation: next.operation });
     setValues([]);
+    setByTable(false);
     setMore(false);
+    clearJob();
+  };
+
+  const job: WorkpieceJob = {
+    part: part.name,
+    operation: operation.name,
+    sizes: operation.requirements.flatMap((name, i) => (values[i] ? [{ id: name, value: values[i] }] : [])),
+  };
+  const entered = values.some(Boolean);
+
+  // Back returns to the same choice, and the next pages know the job.
+  useEffect(() => {
+    writeAddress({
+      choice: place.part || place.operation ? `${place.part}-${place.operation}` : "",
+      need: values.some(Boolean) ? values.join(",") : "",
+      by: byTable ? "table" : "",
+      part: "",
+    });
+    if (entered) saveJob(job);
+    // `job` is made from these values.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [place, values, byTable]);
+
+  const clear = () => {
+    setValues([]);
+    clearJob();
   };
 
   const focusDimensions = () => fields.current?.querySelector("input")?.focus({ preventScroll: true });
 
-  const brief = [
-    part.name,
-    operation.name,
-    ...operation.requirements.flatMap((name, i) =>
-      values[i] ? `${requirements[name].label} ${values[i]} ${requirements[name].unit}` : [],
-    ),
-    "Please check the complete setup and advise on machine selection.",
-  ].join("\n");
+  const brief = [...jobLines(job), "Please check the complete setup and advise on machine selection."].join("\n");
 
   const picked =
     search.found.find((item) => item.part === place.part && item.operation === place.operation) ?? search.found[0];
-  const [listed, setListed] = useState<OperationChoice | null>(null);
-  const choice = search.found.find((item) => item.label === listed?.label) ?? picked;
+  const [chosen, setChosen] = useState<OperationChoice | null>(null);
+  const choice = search.found.find((item) => item.label === chosen?.label) ?? picked;
 
   const card = (candidate: (typeof candidates)[number]) => (
     <CandidateCard
@@ -117,7 +152,7 @@ export function WorkpieceFinder({ models, families, startSpecs }: WorkpieceFinde
           <OperationFields
             search={search}
             choice={choice}
-            onChoose={setListed}
+            onChoose={setChosen}
             className="py-1 md:grid-cols-[1fr_1.74fr]"
           >
             <Button
@@ -126,7 +161,7 @@ export function WorkpieceFinder({ models, families, startSpecs }: WorkpieceFinde
               onClick={() => {
                 if (!choice) return;
                 choose(choice);
-                setListed(null);
+                setChosen(null);
                 fields.current?.scrollIntoView({ behavior: "smooth", block: "center" });
                 requestAnimationFrame(focusDimensions);
               }}
@@ -235,9 +270,14 @@ export function WorkpieceFinder({ models, families, startSpecs }: WorkpieceFinde
               <button type="button" className={textLinkClass} onClick={() => setValues(operation.example.map(String))}>
                 Try example
               </button>
-              <button type="button" className={textLinkClass} onClick={() => setValues([])}>
+              <button type="button" className={textLinkClass} onClick={clear}>
                 Clear dimensions
               </button>
+              {hasDiameter && byTable && (
+                <button type="button" className={textLinkClass} onClick={() => setByTable(false)}>
+                  Use turning diameter
+                </button>
+              )}
             </div>
             <Button type="submit" className="mt-3 w-full">
               View shortlist
@@ -253,6 +293,7 @@ export function WorkpieceFinder({ models, families, startSpecs }: WorkpieceFinde
                 <li key={key}>
                   <Link
                     href={href}
+                    onClick={() => key === "brief" && saveJob(job)}
                     className="flex min-h-9 items-center text-sm font-semibold leading-tight text-[#092638] hover:text-brand-dark hover:underline"
                   >
                     {name}&ensp;→
@@ -296,16 +337,20 @@ export function WorkpieceFinder({ models, families, startSpecs }: WorkpieceFinde
                 <>
                   <Collapse open={more} id={`${id}-more`}>
                     <div className="grid gap-2.5 pt-2.5">
-                      {candidates.slice(SHORT).map((candidate) => (
-                        <div key={candidate.model.id}>{card(candidate)}</div>
-                      ))}
+                      {longList &&
+                        candidates
+                          .slice(SHORT)
+                          .map((candidate) => <div key={candidate.model.id}>{card(candidate)}</div>)}
                     </div>
                   </Collapse>
                   <button
                     type="button"
                     aria-expanded={more}
                     aria-controls={`${id}-more`}
-                    onClick={() => setMore(!more)}
+                    onClick={() => {
+                      setLongList(true);
+                      setMore(!more);
+                    }}
                     className="min-h-14 font-bold text-[#a52e13] hover:underline"
                   >
                     {more ? "Show less" : `Show ${candidates.length - SHORT} more`}

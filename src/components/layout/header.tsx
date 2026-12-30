@@ -80,8 +80,8 @@ export function Header() {
         onPointerLeave={(event) => hover(event, null)}
         className="sticky top-0 z-50 border-b border-line bg-white"
       >
-        <div className="wrap flex h-16 items-center justify-between gap-3 lg:h-[73px] xl:h-[clamp(75px,5.75vw,93px)] xl:gap-0">
-          <Logo className="w-[6.3rem] sm:w-[7.4rem] xl:-ml-2.5 xl:mr-3.5 xl:w-[clamp(10.6rem,13.1vw,11.1rem)]" />
+        <div className="wrap flex h-16 items-center justify-between gap-3 max-[23rem]:gap-1 max-[23rem]:px-3 lg:h-[73px] xl:h-[clamp(75px,5.75vw,93px)] xl:gap-0">
+          <Logo className="w-[6.3rem] max-[23rem]:w-[4.9rem] sm:w-[7.4rem] xl:-ml-2.5 xl:mr-3.5 xl:w-[clamp(10.6rem,13.1vw,11.1rem)]" />
 
           <nav aria-label="Main" className="hidden h-full lg:flex">
             {titles.map((title) => (
@@ -113,11 +113,11 @@ export function Header() {
           </nav>
 
           {/* The orange button is wider than the original one. The negative margin keeps the menu in its place. */}
-          <div className="flex items-center gap-0.5 sm:gap-2 wide:-ml-[clamp(0px,(100vw-1457px)*0.4,59px)] wide:gap-[5px]">
+          <div className="flex shrink-0 items-center gap-0.5 sm:gap-2 wide:-ml-[clamp(0px,(100vw-1457px)*0.4,59px)] wide:gap-[5px]">
             <AssistantButton
               ariaLabel="Product assistant"
               onOpen={close}
-              className="grid size-9 place-items-center hover:text-brand sm:size-10"
+              className="grid size-9 place-items-center hover:text-brand max-[23rem]:w-8 sm:size-10"
             >
               <Icon name="chat" />
             </AssistantButton>
@@ -128,12 +128,12 @@ export function Header() {
                 close();
                 setSearching(true);
               }}
-              className="flex size-9 items-center justify-center gap-2 rounded-[3px] text-sm font-bold hover:text-brand sm:size-10 wide:h-[43px] wide:w-auto wide:bg-[#edf2f4] wide:px-[13px]"
+              className="flex size-9 items-center justify-center gap-2 max-[23rem]:w-8 rounded-[3px] text-sm font-bold hover:text-brand sm:size-10 wide:h-[43px] wide:w-auto wide:bg-[#edf2f4] wide:px-[13px]"
             >
               <Icon name="search" />
               <span className="hidden wide:inline">Search</span>
             </button>
-            <Button href={routes.quote} compact className="wide:ml-[5px]">
+            <Button href={routes.quote} compact className="whitespace-nowrap! wide:ml-[5px]">
               <span className="wide:hidden">Get Quote</span>
               <span className="hidden wide:inline">Request Quotation</span>
               <Icon name="arrowUpRight" className="hidden size-3.5 wide:block" />
@@ -145,7 +145,7 @@ export function Header() {
               aria-expanded={open === MOBILE}
               aria-controls="site-menu"
               onClick={() => setOpen(open === MOBILE ? null : MOBILE)}
-              className="grid size-9 place-items-center lg:hidden"
+              className="grid size-9 place-items-center max-[23rem]:w-8 lg:hidden"
             >
               <Icon name="menu" className={cn(open === MOBILE && "text-brand")} />
             </button>

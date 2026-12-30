@@ -7,12 +7,13 @@ import { Field } from "@/components/ui/field";
 import { Notice } from "@/components/ui/notice";
 import { RequiredProgress } from "@/components/ui/required-progress";
 import { Select } from "@/components/ui/select";
-import { TextLink } from "@/components/ui/text-link";
+import { TextLink, textLinkClass } from "@/components/ui/text-link";
 import { enquiryGroups, enquiryTypes } from "@/data/enquiry";
 import { useCatalogue } from "@/hooks/use-catalogue";
 import { cn } from "@/lib/cn";
 import { takeEnquiryNote } from "@/lib/enquiry-note";
 import { routes } from "@/lib/routes";
+import { clearJob, jobLines, readJob } from "@/lib/workpiece-job";
 import { focusField, requiredFields, useEnquiry } from "./enquiry-context";
 import { EnquirySummary, summaryRows, type SummaryRow } from "./enquiry-summary";
 
@@ -25,6 +26,8 @@ export function EnquiryForm() {
   const [model, setModel] = useState("");
   const [family, setFamily] = useState("");
   const [review, setReview] = useState<SummaryRow[] | null>(null);
+  /** Text from "Find by workpiece" in the requirements, so it can be taken out again. */
+  const [jobText, setJobText] = useState("");
   const support = type.group === "Customer Support";
 
   const count = useCallback(() => {
@@ -50,12 +53,28 @@ export function EnquiryForm() {
   useEffect(() => {
     const note = takeEnquiryNote();
     const field = form.current?.elements.namedItem("requirements");
-    if (note && field instanceof HTMLTextAreaElement && !field.value) field.value = note;
+    const machineEnquiry = ["quotation", "engineering"].includes(
+      new URLSearchParams(window.location.search).get("type") ?? "quotation",
+    );
+    const job = machineEnquiry ? readJob() : null;
+    const text = note || (job ? jobLines(job).join("\n") : "");
+    if (text && field instanceof HTMLTextAreaElement && !field.value) {
+      field.value = text;
+      if (job) setJobText(text);
+    }
     count();
   }, [count]);
   useEffect(() => {
     if (review) summary.current?.focus();
   }, [review]);
+
+  const resetJob = () => {
+    clearJob();
+    const field = form.current?.elements.namedItem("requirements");
+    if (field instanceof HTMLTextAreaElement) field.value = field.value.replace(jobText, "").trim();
+    setJobText("");
+    count();
+  };
 
   const submit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -71,6 +90,7 @@ export function EnquiryForm() {
         model: "Machine / Model",
         detail: type.detail.label,
         serial: "Serial number",
+        timeline: "Purchase timeline",
         requirements: "Requirements",
       }),
     ]);
@@ -189,6 +209,7 @@ export function EnquiryForm() {
             placeholder={type.detail.placeholder}
           />
           {support && <Field label="Sahil machine serial number" name="serial" maxLength={100} />}
+          {type.id === "financing" && <Field label="Purchase timeline" name="timeline" maxLength={120} />}
           <Field
             multiline
             wide
@@ -200,6 +221,14 @@ export function EnquiryForm() {
             placeholder={type.text}
           />
         </div>
+        {jobText && (
+          <p className="mt-2 flex flex-wrap items-center gap-x-4 text-sm text-[#526576]">
+            Your workpiece details are included.
+            <button type="button" onClick={resetJob} className={cn(textLinkClass, "min-h-9")}>
+              Clear workpiece
+            </button>
+          </p>
+        )}
         <p className="mb-[17px] mt-[22px] text-sm leading-[1.61] text-[#526576]">
           Keep drawings and confidential data out of this draft. Arrange secure transfer directly with Sahil.
         </p>

@@ -22,11 +22,11 @@ export function Breadcrumbs({ parents = [], current }: { parents?: NavLink[]; cu
 
   return (
     <nav aria-label="Breadcrumb" className="wrap text-[13px] text-[#565c60]">
-      <ol className="flex min-h-[52px] flex-wrap items-center gap-x-1.5 gap-y-1 py-2 md:min-h-[47px] md:gap-x-2.5">
+      <ol className="flex min-h-[52px] flex-wrap items-center gap-x-1.5 py-2 md:min-h-[47px] md:gap-x-2.5">
         {trail.map((item) => (
           <Fragment key={item.href}>
             <li>
-              <Link href={item.href} className="hover:text-brand hover:underline">
+              <Link href={item.href} className="flex min-h-6 items-center hover:text-brand hover:underline">
                 {item.label}
               </Link>
             </li>

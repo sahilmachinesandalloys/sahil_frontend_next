@@ -8,7 +8,7 @@ import { FamilyDocumentsButton } from "@/components/product/family-documents-but
 import { Icon } from "@/components/ui/icon";
 import { SearchInput } from "@/components/ui/search-input";
 import type { DocumentFamily, DocumentGroup } from "@/lib/document-library";
-import { findModels, hasPhrase } from "@/lib/search";
+import { findNames } from "@/lib/match";
 
 const action =
   "flex min-h-11 shrink-0 items-center gap-2.5 text-sm font-bold text-brand-dark hover:underline md:text-[15.4px]";
@@ -54,10 +54,14 @@ interface CatalogueSearchProps {
 export function CatalogueSearch({ groups, families, children }: CatalogueSearchProps) {
   const [query, setQuery] = useState("");
   const typed = query.trim();
-  const foundGroups = typed ? groups.filter(({ name }) => hasPhrase(name, typed)) : [];
-  const foundFamilies = typed ? families.filter(({ name }) => hasPhrase(name, typed)) : [];
+  const foundGroups = typed ? findNames(groups, ({ name }) => name, typed) : [];
+  const foundFamilies = typed ? findNames(families, ({ name }) => name, typed) : [];
   const foundModels = typed
-    ? families.flatMap((family) => findModels(family, typed).map((model) => ({ ...model, family })))
+    ? findNames(
+        families.flatMap((family) => family.models.map((model) => ({ ...model, family }))),
+        ({ search }) => search,
+        typed,
+      )
     : [];
   const count = foundGroups.length + foundFamilies.length + foundModels.length;
 

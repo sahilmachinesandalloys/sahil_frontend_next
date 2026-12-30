@@ -55,7 +55,7 @@ export function MachineShowcase({ tabs }: { tabs: ShowcaseTab[] }) {
               </button>
             ))}
           </div>
-          <label className="flex flex-1 items-center gap-3 text-xs font-bold lg:hidden">
+          <label className="flex min-w-0 flex-1 items-center gap-3 text-xs font-bold lg:hidden">
             Product division
             <select
               value={current}

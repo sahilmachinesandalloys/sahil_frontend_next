@@ -1,4 +1,6 @@
-# Sahil Machines website
+# sahil_frontend_next
+
+Sahil Machines website.
 
 Next.js (App Router), TypeScript and Tailwind CSS.
 
@@ -31,19 +33,27 @@ Needs Node.js 20.9 or newer.
 
 ## Pages so far
 
-- `/` Home
-- `/products/` and `/products/machines/`
-- `/products/machines/[division]/`: one template for all six divisions. The look of each division is in `src/data/products.ts`; models, specifications and text come from `catalogue.json`, `specs.json` and `product-copy.json`.
-- GTR 100, start to finish: category, family and product page under `/products/machines/…`
-- `/contact/`: enquiry form. `?type=quotation&model=GTR%20100` fills it in.
+Every template of the approved R07 design is built. Three products are open from start to finish: CNC VTL 1000, GTR 100 and PWL Series. The other models, families, industries and workpieces use the same templates and open with their data. Until then their links show "not built yet".
+
+## Enquiry journey
+
+- "Find by workpiece" keeps the part, operation, sizes and load for the browser tab (`src/lib/workpiece-job.ts`). The machine brief and the enquiry forms read them. "Clear dimensions", "Reset brief" and "Clear workpiece" remove them.
+- No machine is chosen for the visitor. The brief says "Engineering to recommend" until one is selected.
+- Filters are kept in the page address (`src/lib/address.ts`), so Back brings them back.
+- Forms do not send anything yet. Search the code for `TODO` to connect them.
+
+## Search
+
+- `src/lib/match.ts` is the only place that decides if a machine name fits the typed text. "TM 40" does not find "VTM 4000".
+- `src/lib/size-search.ts` reads sizes such as "ring 3500 mm" and offers turning or table diameter.
 
 ## Adding a product
 
 The three templates are shared by every machine. To open the next one:
 
-1. Add its id to `launchedModelIds` in `src/lib/catalogue.ts`. Its category and family pages open with it.
+1. Add its id to `launchedModelIds` in `src/lib/catalogue.ts`. Its family page opens with it.
 2. Add its brochure, 3D model and film in `src/data/product-media.ts`. Tabs without media do not appear.
-3. Add the category's photo and table columns in `src/data/category-content.ts`.
+3. Category photos and table columns are in `src/data/category-content.ts`.
 
 Specifications live in `specs.json`. Labels listed in `spec-review.json` show a "Review" tag; remove the label there once Engineering confirms the value.
 
@@ -78,4 +88,3 @@ These apply to every page, now and later.
 - Remove `robots` from `src/app/layout.tsx`.
 - Connect the enquiry form in `src/components/enquiry/enquiry-form.tsx`. It sends nothing yet. The short form in `enquiry-button.tsx` needs the same connection.
 - Connect the Subscribe form in `src/components/layout/subscribe-button.tsx`.
-# sahil_frontend_next

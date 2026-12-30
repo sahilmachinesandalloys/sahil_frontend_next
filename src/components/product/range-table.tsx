@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Fragment, useDeferredValue, useState } from "react";
+import { Fragment, useDeferredValue, useEffect, useState } from "react";
 import { EnquiryButton } from "@/components/enquiry/enquiry-button";
 import { Reveal, RevealGroup, RevealItem } from "@/components/motion/reveal";
 import { Button } from "@/components/ui/button";
@@ -13,9 +13,10 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { Select } from "@/components/ui/select";
 import { textLinkClass } from "@/components/ui/text-link";
 import type { CapacityField } from "@/data/capacity-fields";
+import { readAddress, writeAddress } from "@/lib/address";
 import { cn } from "@/lib/cn";
 import { withCommas } from "@/lib/names";
-import { matches } from "@/lib/search";
+import { findNames } from "@/lib/match";
 import { largestNumber, splitUnit } from "@/lib/specs";
 import type { MachineCardData } from "@/types/catalogue";
 import { useCapacity } from "./capacity";
@@ -56,13 +57,39 @@ export function RangeTable({
   const [picked, setPicked] = useState<string[]>([]);
   const [comparing, setComparing] = useState(false);
   const search = useDeferredValue(query.trim());
+  // Search, family, order and chosen models are kept in the address, so Back brings them back.
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    const asked = readAddress();
+    setQuery(asked.get("q") ?? "");
+    setFamilyId(families.some(({ id }) => id === asked.get("family")) ? asked.get("family")! : "");
+    setSort(columns.some(({ spec }) => spec === asked.get("sort")) ? asked.get("sort")! : "");
+    setView(asked.get("view") === "grid" ? "grid" : "list");
+    setAll(asked.has("all"));
+    setPicked(asked.get("compare")?.split(",") ?? []);
+    setReady(true);
+    // Only when the page opens.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  useEffect(() => {
+    if (!ready) return;
+    writeAddress({
+      q: query,
+      family: familyId,
+      sort,
+      view: view === "grid" ? "grid" : "",
+      all: all ? "1" : "",
+      compare: picked.join(","),
+    });
+  }, [ready, query, familyId, sort, view, all, picked]);
+
   const familyName = new Map(families.map((family) => [family.id, family.name]));
 
-  const rows = matching.filter(
-    (model) =>
-      (!familyId || model.familyId === familyId) &&
-      (!search || matches(`${model.code} ${model.title} ${familyName.get(model.familyId)}`, search)),
-  );
+  const rows = findNames(
+    matching.filter((model) => !familyId || model.familyId === familyId),
+    (model) => `${model.code} ${model.title} ${familyName.get(model.familyId)}`,
+    search,
+  ).slice();
   if (sort) {
     const size = (model: MachineCardData) => largestNumber(specOf(model, sort)?.value) ?? Infinity;
     rows.sort((a, b) => size(a) - size(b));

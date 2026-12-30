@@ -3,7 +3,8 @@ import type { ComponentProps, ReactNode } from "react";
 import { cn } from "@/lib/cn";
 import { Icon, type IconName } from "./icon";
 
-const base = "inline-flex items-center justify-center gap-2.5 whitespace-nowrap transition";
+const base =
+  "inline-flex items-center justify-center gap-2.5 whitespace-nowrap transition max-[23rem]:max-w-full max-[23rem]:whitespace-normal";
 
 /** Shared by every button that is not orange. */
 const plain =

@@ -3,7 +3,7 @@
 import { useDeferredValue, useState } from "react";
 import { SearchInput } from "@/components/ui/search-input";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { matches } from "@/lib/search";
+import { findNames } from "@/lib/match";
 import type { FamilyListing } from "@/types/catalogue";
 import { ModelTiles } from "./model-group";
 import { SegmentedToggle } from "./segmented-toggle";
@@ -14,7 +14,7 @@ export function FamilyModels({ family }: { family: FamilyListing }) {
   const [query, setQuery] = useState("");
   const [view, setView] = useState<View>(family.models.length > 4 ? "list" : "grid");
   const search = useDeferredValue(query.trim());
-  const models = family.models.filter((model) => !search || matches(`${model.code} ${model.title}`, search));
+  const models = findNames(family.models, ({ code, title }) => `${code} ${title}`, search);
 
   return (
     <section id="models" className="section-y bg-mist">

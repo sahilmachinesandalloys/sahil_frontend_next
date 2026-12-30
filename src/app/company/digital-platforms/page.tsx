@@ -107,7 +107,7 @@ export default function DigitalPlatformsPage() {
               title="Sahil CNC App"
               text="Explore SURAJ machine tools, product information and available technical resources through the official Sahil CNC mobile application."
             >
-              <Button href={routes.app} className="mb-[22px] normal-case! max-md:px-3.5! max-md:text-[13px]!">
+              <Button href={routes.app} className="mb-[22px] max-md:px-3.5! max-md:text-[13px]!">
                 Try The iOS & Android Preview
               </Button>
               <AppStores />

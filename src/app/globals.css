@@ -161,6 +161,11 @@
   padding: 0.85rem 2.25rem;
   text-transform: capitalize;
 
+  /* Very small phones have less space at the sides. */
+  @media (width < 23rem) {
+    padding-inline: 1.1rem;
+  }
+
   &:hover {
     box-shadow: 0 8px 20px rgba(153, 4, 0, 0.3);
     filter: brightness(1.07);
@@ -172,6 +177,10 @@
   @media (width < 87.5rem) {
     font-size: 0.78rem;
     padding: 0.7rem 0.8rem;
+  }
+  @media (width < 23rem) {
+    padding-inline: 0.55rem;
+    letter-spacing: 0.04em;
   }
 }
 

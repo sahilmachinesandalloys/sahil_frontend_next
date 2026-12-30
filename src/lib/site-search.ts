@@ -1,3 +1,4 @@
+import { compact, findNames, wordsOf } from "@/lib/match";
 import type { Catalogue } from "@/types/catalogue";
 
 /** Tabs of the search page, in order. "All" comes first. */
@@ -20,36 +21,19 @@ export interface SearchEntry extends SearchHit {
   aliases?: string[];
 }
 
-/** Letters and digits only: "CNC VTL-1000" becomes "cncvtl1000". */
-export const compact = (text: string) => text.toLowerCase().replace(/[^a-z0-9]/g, "");
-
-/** Separate words, also between letters and digits: "gm40" becomes "gm 40". */
-const wordsOf = (text: string) =>
-  text
-    .toLowerCase()
-    .replace(/([a-z])(\d)/g, "$1 $2")
-    .replace(/(\d)([a-z])/g, "$1 $2")
-    .replace(/[^a-z0-9]+/g, " ")
-    .trim();
-
 /** Something with a name that `findByName` can find. */
 export interface NamedRow {
   /** Full names, in `compact` form. */
   names: string[];
-  /** All words that may be searched, in `compact` form. */
-  key: string;
+  /** All words that may be searched. */
+  words: string;
 }
 
-/** Rows that contain the typed text. A full name shows only that row. */
+/** Rows that fit the typed text. A full name shows only that row. */
 export function findByName<Row extends NamedRow>(rows: Row[], query: string): Row[] {
-  const typed = query.trim();
-  if (!typed) return rows;
-  const key = compact(typed);
-  if (!key) return [];
-  const exact = rows.filter((row) => row.names.includes(key));
-  if (exact.length) return exact;
-  const parts = typed.split(/\s+/).map(compact);
-  return rows.filter((row) => row.key.includes(key) || parts.every((part) => row.key.includes(part)));
+  const key = compact(query);
+  const exact = key ? rows.filter((row) => row.names.includes(key)) : [];
+  return exact.length ? exact : findNames(rows, (row) => row.words, query);
 }
 
 /** Every model with the words that find it. */
@@ -64,7 +48,7 @@ export function modelRows({ divisions, categories, families, models }: Catalogue
       model,
       hit: { title: code, text, href },
       names: [code, `${code} ${title}`].map(compact),
-      key: compact(all.join(" ")),
+      words: all.join(" "),
     };
   });
 }

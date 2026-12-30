@@ -4,6 +4,7 @@ import { useState } from "react";
 import { DialogButton, type DialogButtonProps } from "@/components/ui/dialog-button";
 import { Button } from "@/components/ui/button";
 import { Field } from "@/components/ui/field";
+import { jobLines, readJob } from "@/lib/workpiece-job";
 import { EnquirySummary, summaryRows, type SummaryRow } from "./enquiry-summary";
 
 const kinds = {
@@ -26,6 +27,15 @@ const labels = {
 
 function ShortForm({ context, team, message }: { context: string; team: string; message: string }) {
   const [review, setReview] = useState<SummaryRow[] | null>(null);
+  // The dialog only opens in the browser, so the job of this tab can be read at once.
+  const [requirement] = useState(() => {
+    // Only where a machine is chosen, not for an accessory or a service.
+    const job = /^\/(products\/machines|tools|industries|solutions)\//.test(window.location.pathname)
+      ? readJob()
+      : null;
+    const lines = job ? jobLines(job).filter((line) => !message.includes(line)) : [];
+    return [message, ...lines].filter(Boolean).join("\n");
+  });
 
   return (
     <div className="p-5 md:p-7">
@@ -79,7 +89,7 @@ function ShortForm({ context, team, message }: { context: string; team: string; 
             required
             maxLength={3000}
             placeholder="Operation, material and workpiece dimensions"
-            defaultValue={message}
+            defaultValue={requirement}
           />
         </div>
         <label className="my-4 flex items-center gap-2.5 text-sm">

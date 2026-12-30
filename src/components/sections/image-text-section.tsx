@@ -23,7 +23,12 @@ export function ImageTextSection({ image, imageAlt, eyebrow, title, text, look, 
   const guide = look === "guide";
   return (
     <section className="section-y">
-      <div className={cn("wrap grid items-center gap-6 md:grid-cols-2", guide ? "md:gap-[4.76vw]" : "md:gap-[5vw]")}>
+      <div
+        className={cn(
+          "wrap grid grid-cols-[minmax(0,1fr)] items-center gap-6 md:grid-cols-2",
+          guide ? "md:gap-[4.76vw]" : "md:gap-[5vw]",
+        )}
+      >
         <Reveal
           from="wipe"
           className={cn("relative overflow-hidden rounded-card", guide ? "aspect-[1.88]" : "aspect-[1.65]")}

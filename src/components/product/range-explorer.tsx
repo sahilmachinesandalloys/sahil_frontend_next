@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { Select } from "@/components/ui/select";
 import { TextLink, textLinkClass } from "@/components/ui/text-link";
 import { cn } from "@/lib/cn";
-import { matches } from "@/lib/search";
+import { findNames } from "@/lib/match";
 import type { Category, FamilyListing } from "@/types/catalogue";
 import { ModelGroup } from "./model-group";
 import type { View } from "./view-toggle";
@@ -33,9 +33,7 @@ export function RangeExplorer({ name, categories, families }: RangeExplorerProps
       families
         .map((family) => ({
           ...family,
-          models: search
-            ? family.models.filter((model) => matches(`${model.code} ${model.title} ${family.name}`, search))
-            : family.models,
+          models: findNames(family.models, ({ code, title }) => `${code} ${title} ${family.name}`, search),
         }))
         .filter((family) => family.models.length > 0),
     [families, search],

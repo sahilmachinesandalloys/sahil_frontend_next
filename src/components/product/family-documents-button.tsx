@@ -5,7 +5,7 @@ import { useState } from "react";
 import { DialogButton, type DialogButtonProps } from "@/components/ui/dialog-button";
 import { SearchInput } from "@/components/ui/search-input";
 import type { Brochure } from "@/data/product-media";
-import { matches } from "@/lib/search";
+import { findNames } from "@/lib/match";
 
 interface FamilyDocumentsProps {
   family: string;
@@ -14,7 +14,7 @@ interface FamilyDocumentsProps {
 
 function FamilyDocuments({ family, documents }: FamilyDocumentsProps) {
   const [query, setQuery] = useState("");
-  const found = documents.filter(({ code }) => matches(`${code} ${family}`, query.trim()));
+  const found = findNames(documents, ({ code }) => `${code} ${family}`, query);
 
   return (
     <div className="p-5 md:p-6">

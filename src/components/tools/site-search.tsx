@@ -3,13 +3,15 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { PageHero } from "@/components/sections/page-hero";
+import { SizeResults } from "@/components/product/size-results";
 import { Button } from "@/components/ui/button";
 import { SideNote } from "@/components/sections/side-note";
 import { useCatalogue } from "@/hooks/use-catalogue";
 import { cn } from "@/lib/cn";
 import { routes } from "@/lib/routes";
+import { sizeOptions } from "@/lib/size-search";
 import { findCatalogueModels, findEntries, searchGroups, type SearchEntry, type SearchHit } from "@/lib/site-search";
 import type { ToolModel } from "@/types/catalogue";
 import { ModelStrip } from "./model-strip";
@@ -23,36 +25,48 @@ interface SiteSearchProps {
   entries: SearchEntry[];
 }
 
+/** Reads the address. Kept apart so the page itself can be prerendered. */
+function AddressValues({ onChange }: { onChange: (text: string | null, group: string | null) => void }) {
+  const params = useSearchParams();
+  const text = params.get("q");
+  const group = params.get("in");
+  useEffect(() => onChange(text, group), [onChange, text, group]);
+  return null;
+}
+
 /** Search page: field, quick model strip and all results. The text and tab are kept in the address. */
 export function SiteSearch({ models, entries }: SiteSearchProps) {
-  const params = useSearchParams();
-  const [query, setQuery] = useState(params.get("q") ?? "");
-  const [group, setGroup] = useState(
-    Math.max(
-      0,
-      searchGroups.findIndex((name) => name === params.get("in")),
-    ),
-  );
+  const [query, setQuery] = useState("");
+  const [group, setGroup] = useState(0);
+  const [ready, setReady] = useState(false);
   const [limit, setLimit] = useState(MORE);
   const catalogue = useCatalogue();
   const list = useRef<HTMLUListElement>(null);
   const results = useRef<HTMLDivElement>(null);
   const typed = useDeferredValue(query);
 
-  // Another search opened from the header while this page is shown.
-  const asked = params.get("q");
-  useEffect(() => {
-    if (asked !== null) setQuery((current) => (current.trim() === asked ? current : asked));
-  }, [asked]);
+  // On opening, and when another search is started from the header while this page is shown.
+  const [onAddress] = useState(() => (text: string | null, name: string | null) => {
+    if (text !== null) setQuery((current) => (current.trim() === text ? current : text));
+    if (name !== null)
+      setGroup(
+        Math.max(
+          0,
+          searchGroups.findIndex((item) => item === name),
+        ),
+      );
+    setReady(true);
+  });
 
   useEffect(() => {
+    if (!ready) return;
     const next = new URLSearchParams();
     if (query.trim()) next.set("q", query.trim());
     if (group) next.set("in", searchGroups[group]);
     const text = next.toString();
     const address = `${window.location.pathname}${text && `?${text}`}${window.location.hash}`;
     window.history.replaceState(window.history.state, "", address);
-  }, [query, group]);
+  }, [ready, query, group]);
 
   const hits = useMemo<SearchHit[]>(() => {
     const name = searchGroups[group];
@@ -70,6 +84,8 @@ export function SiteSearch({ models, entries }: SiteSearchProps) {
     return [...(machines ?? (typed.trim() ? [] : start)), ...rest];
   }, [catalogue, entries, group, models, typed]);
 
+  const sizes = sizeOptions(typed);
+
   const search = (text: string) => {
     setQuery(text);
     setLimit(MORE);
@@ -77,6 +93,9 @@ export function SiteSearch({ models, entries }: SiteSearchProps) {
 
   return (
     <>
+      <Suspense>
+        <AddressValues onChange={onAddress} />
+      </Suspense>
       <PageHero
         eyebrow="Product and resource finder"
         title={["Search Sahil Machines"]}
@@ -139,8 +158,9 @@ export function SiteSearch({ models, entries }: SiteSearchProps) {
             role="status"
             className="mb-3 text-[11.5px] font-bold uppercase leading-normal tracking-[0.128em] text-brand-dark"
           >
-            {hits.length} {hits.length === 1 ? "result" : "results"}
+            {hits.length + sizes.length} {hits.length + sizes.length === 1 ? "result" : "results"}
           </p>
+          {sizes.length > 0 && <SizeResults options={sizes} />}
           {hits.length > 0 ? (
             <ul ref={list} className="border-t border-[#cedde2]">
               {hits.slice(0, limit).map(({ title, text, href }) => (
@@ -157,7 +177,7 @@ export function SiteSearch({ models, entries }: SiteSearchProps) {
                 </li>
               ))}
             </ul>
-          ) : (
+          ) : sizes.length > 0 ? null : (
             <>
               <SideNote className="">Try a shorter model code or another machine type.</SideNote>
               <div className="mt-3.5 flex flex-wrap gap-2.5">

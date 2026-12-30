@@ -75,14 +75,14 @@ function TileLabel({ icon, title, note, ready }: { icon: IconName; title: string
 
 function KeyFacts({ confirmed, pending, className }: { confirmed: Spec[]; pending: string; className: string }) {
   return (
-    <dl
+    <div
       className={cn(
         "divide-y divide-[#ccd9df] overflow-hidden rounded-card border border-[#ccd9df] bg-[#f6f9fa]",
         className,
       )}
     >
       {confirmed.length > 0 && (
-        <div className={cn("grid", confirmed.length > 1 && "grid-cols-2 gap-px bg-[#ccd9df] *:bg-[#f6f9fa]")}>
+        <dl className={cn("grid", confirmed.length > 1 && "grid-cols-2 gap-px bg-[#ccd9df] *:bg-[#f6f9fa]")}>
           {confirmed.map((spec) => (
             <div key={spec.label} className="px-3.5 py-[13px]">
               <dt className="text-sm leading-[1.4] text-[#435969]">{sentenceCase(spec.label)}</dt>
@@ -91,15 +91,15 @@ function KeyFacts({ confirmed, pending, className }: { confirmed: Spec[]; pendin
               </dd>
             </div>
           ))}
-        </div>
+        </dl>
       )}
       {pending && (
-        <div className="px-3.5 py-[13px] text-sm leading-[1.4] text-[#602b07]">
+        <dl className="px-3.5 py-[13px] text-sm leading-[1.4] text-[#602b07]">
           <dt>Confirm with Engineering</dt>
           <dd className="mt-[11px] font-bold tracking-[-0.025em]">{pending}</dd>
-        </div>
+        </dl>
       )}
-    </dl>
+    </div>
   );
 }
 
@@ -158,7 +158,7 @@ export function ProductHero({
       <div className="wrap py-[1.4rem]">
         <div
           className={cn(
-            "grid gap-x-[4vw] md:grid-rows-[auto_1fr]",
+            "grid grid-cols-[minmax(0,1fr)] gap-x-[4vw] md:grid-rows-[auto_1fr]",
             theme.photoRight ? "md:grid-cols-2" : "md:grid-cols-[1.09fr_1fr]",
           )}
         >
@@ -174,7 +174,7 @@ export function ProductHero({
             </p>
             {/* On phones the key facts come before the photo. */}
             <KeyFacts confirmed={confirmed} pending={list(pending)} className="mt-3 md:hidden" />
-            <div className="mt-3 flex items-center gap-4 md:hidden">
+            <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 md:hidden">
               <EnquiryButton variant="primary" label="Request quotation" context={context} />
               <TabButton tab="documents" className={cn(link, "text-brand-dark")}>
                 Documents ↓
