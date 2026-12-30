@@ -104,6 +104,28 @@ export const careEnquiry = (type: "service" | "spares" = "service", model?: stri
 export const quoteFor = (code: string, type: "quotation" | "engineering" | "demonstration" = "quotation") =>
   `${routes.contact}?type=${type}&model=${encodeURIComponent(code)}`;
 
+/** What an enquiry from an industry page is about. */
+export interface EnquirySubject {
+  machine?: string;
+  industry: string;
+  workpiece?: string;
+  operation?: string;
+}
+
+/** Engineering enquiry that keeps the industry and part the visitor was looking at. */
+export const applicationEnquiry = ({ machine, industry, workpiece, operation }: EnquirySubject) => {
+  const values = { type: "engineering", model: machine, industry, workpiece, operation };
+  const pairs = Object.entries(values).filter(([, value]) => value);
+  return `${routes.contact}?${pairs.map(([name, value]) => `${name}=${encodeURIComponent(value!)}`).join("&")}`;
+};
+
+/** The same details as lines of text, read back from the address. */
+export const subjectLines = (params: URLSearchParams): string[] =>
+  ["industry", "workpiece", "operation"].flatMap((name) => {
+    const value = params.get(name)?.trim().slice(0, 120);
+    return value ? [`${name[0].toUpperCase()}${name.slice(1)}: ${value}`] : [];
+  });
+
 export const accessoryHref = (name: string) =>
   `${routes.accessories}${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}/`;
 

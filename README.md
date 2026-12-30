@@ -33,11 +33,12 @@ Needs Node.js 20.9 or newer.
 
 ## Pages so far
 
-Every template of the approved R07 design is built. Three products are open from start to finish: CNC VTL 1000, GTR 100 and PWL Series. The other models, families, industries and workpieces use the same templates and open with their data. Until then their links show "not built yet".
+Every template of the approved R07 design is built. Four products are open from start to finish: CNC VTL 1000, CNC VTL 3000, GTR 100 and PWL Series. Six industries are open. The other models, families, industries and workpieces use the same templates and open with their data. Until then their links show "not built yet".
 
 ## Enquiry journey
 
 - "Find by workpiece" keeps the part, operation, sizes and load for the browser tab (`src/lib/workpiece-job.ts`). The machine brief and the enquiry forms read them. "Clear dimensions", "Reset brief" and "Clear workpiece" remove them.
+- Enquiry links on industry pages carry the industry, part and operation in the address (`applicationEnquiry` in `src/lib/routes.ts`).
 - No machine is chosen for the visitor. The brief says "Engineering to recommend" until one is selected.
 - Filters are kept in the page address (`src/lib/address.ts`), so Back brings them back.
 - Forms do not send anything yet. Search the code for `TODO` to connect them.

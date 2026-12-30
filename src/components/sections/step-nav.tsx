@@ -5,14 +5,17 @@ import { cn } from "@/lib/cn";
 const tones = {
   blue: "text-azure",
   indigo: "text-[#3f48ae]",
+  peach: "text-[#b73b0f]",
   warm: "text-[#9d3c00]",
   green: "text-[#006763]",
 } as const;
 
+export type StepTone = keyof typeof tones;
+
 interface StepNavProps {
   items: { label: string; section: string }[];
   warm?: boolean;
-  tone?: keyof typeof tones;
+  tone?: StepTone;
 }
 
 /** Bar with numbered links to the main sections of the page. `warm` matches pages with a cream banner. */

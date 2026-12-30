@@ -21,6 +21,7 @@ const tones = {
   /** White with a line below. */
   paper: "border-b border-[#cedde2] bg-white text-ink",
   white: "bg-white text-ink",
+  lilac: "bg-[linear-gradient(114deg,#fff,#eeefff_115%)] text-ink",
   cream: "bg-[linear-gradient(114deg,#fff,#fff1d9_115%)] text-ink",
   warm: "bg-[linear-gradient(114deg,#fff,#ffede2_115%)] text-ink",
 } as const;
@@ -55,6 +56,7 @@ const eyebrowTone = {
   frost: "teal",
   paper: "dark",
   white: "indigo",
+  lilac: "indigo",
   cream: "rust",
   warm: "dark",
 } as const;

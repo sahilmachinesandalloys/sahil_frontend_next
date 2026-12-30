@@ -47,10 +47,17 @@ export interface IndustryCardData extends Pick<Industry, "name" | "href" | "grou
 export const industries: Industry[] = data;
 
 /**
- * Industries with a finished page, one from each group. Links to the others open the "not built yet" page.
+ * Industries with a finished page, at least one from each group. Links to the others open the "not built yet" page.
  * To launch an industry: add its `photo` in industries.json, then its name here.
  */
-const launched = ["Railways", "Oil & Gas", "General Engineering", "Agriculture", "Education & Technical Institutions"];
+const launched = [
+  "Railways",
+  "Marine & Shipbuilding",
+  "Oil & Gas",
+  "General Engineering",
+  "Agriculture",
+  "Education & Technical Institutions",
+];
 export const launchedIndustries = industries.filter((industry) => launched.includes(industry.name));
 
 /** Lower case, with every sign turned into a space, so "Oil & Gas" is found by "oil gas". */

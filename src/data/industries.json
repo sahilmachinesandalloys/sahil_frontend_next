@@ -96,6 +96,7 @@
     "href": "/industries/marine-and-shipbuilding/",
     "group": "Transportation & Mobility",
     "image": "/images/menu/heavy.jpg",
+    "photo": "/images/industries/marine.jpg",
     "summary": "Shipyards · Propulsion · Marine repair",
     "highlight": "Marine shafts and bearing housings",
     "quickParts": ["Propeller shaft", "Propeller hub", "Engine bed"],
@@ -118,7 +119,8 @@
         "material": "Nickel aluminium bronze",
         "operation": "Turn bore and flange",
         "familyId": "f0-0-0",
-        "check": "Check flange runout against the taper axis."
+        "check": "Check flange runout against the taper axis.",
+        "photo": "/images/menu/shaft.jpg"
       },
       {
         "name": "Engine bed",

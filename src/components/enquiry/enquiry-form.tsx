@@ -12,7 +12,7 @@ import { enquiryGroups, enquiryTypes } from "@/data/enquiry";
 import { useCatalogue } from "@/hooks/use-catalogue";
 import { cn } from "@/lib/cn";
 import { takeEnquiryNote } from "@/lib/enquiry-note";
-import { routes } from "@/lib/routes";
+import { routes, subjectLines } from "@/lib/routes";
 import { clearJob, jobLines, readJob } from "@/lib/workpiece-job";
 import { focusField, requiredFields, useEnquiry } from "./enquiry-context";
 import { EnquirySummary, summaryRows, type SummaryRow } from "./enquiry-summary";
@@ -37,11 +37,11 @@ export function EnquiryForm() {
 
   const choose = useCallback(
     (code: string) => {
-      setModel(code);
       const record = catalogue?.models.find((item) => item.code === code);
-      setFamily(
-        catalogue?.families.find((item) => item.id === (record?.familyId ?? code) || item.name === code)?.name ?? "",
-      );
+      const range = catalogue?.families.find((item) => item.id === (record?.familyId ?? code) || item.name === code);
+      // An enquiry about a whole family names no model.
+      setModel(!record && range ? "" : code);
+      setFamily(range?.name ?? "");
     },
     [catalogue],
   );
@@ -53,11 +53,12 @@ export function EnquiryForm() {
   useEffect(() => {
     const note = takeEnquiryNote();
     const field = form.current?.elements.namedItem("requirements");
-    const machineEnquiry = ["quotation", "engineering"].includes(
-      new URLSearchParams(window.location.search).get("type") ?? "quotation",
-    );
-    const job = machineEnquiry ? readJob() : null;
-    const text = note || (job ? jobLines(job).join("\n") : "");
+    const address = new URLSearchParams(window.location.search);
+    const machineEnquiry = ["quotation", "engineering"].includes(address.get("type") ?? "quotation");
+    // The page the visitor comes from says more than a workpiece described earlier.
+    const known = note || subjectLines(address).join("\n");
+    const job = machineEnquiry && !known ? readJob() : null;
+    const text = known || (job ? jobLines(job).join("\n") : "");
     if (text && field instanceof HTMLTextAreaElement && !field.value) {
       field.value = text;
       if (job) setJobText(text);

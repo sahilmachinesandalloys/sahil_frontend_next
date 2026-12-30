@@ -17,7 +17,7 @@ import { Icon } from "@/components/ui/icon";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { getFamily, slugOf } from "@/lib/catalogue";
 import { launchedIndustries, machineHref, partHref, pickerFamily, type Industry } from "@/lib/industries";
-import { routes } from "@/lib/routes";
+import { applicationEnquiry, routes } from "@/lib/routes";
 
 type Props = { params: Promise<{ industry: string }> };
 
@@ -80,7 +80,10 @@ export default async function IndustryPage({ params }: Props) {
         stretch
         actions={
           <>
-            <Button href={routes.engineeringEnquiry} className="max-md:px-3.5! max-md:text-[13px]!">
+            <Button
+              href={applicationEnquiry({ industry: industry.name })}
+              className="max-md:px-3.5! max-md:text-[13px]!"
+            >
               Engineering enquiry
             </Button>
             <ul className="mt-3.5 flex w-full flex-wrap gap-1.5">

@@ -131,7 +131,7 @@ export function relatedModels(model: MachineModel): MachineModel[] {
  * Every other link opens the temporary "not built yet" page.
  * Once data is dynamic, replace this list with all published models.
  */
-const launchedModelIds = ["m0-0-0-0-0", "m1-1-2-0-0", "m4-0-1-0-0"];
+const launchedModelIds = ["m0-0-0-0-0", "m0-0-0-4-0", "m1-1-2-0-0", "m4-0-1-0-0"];
 
 export const launchedModels = launchedModelIds.map(getModel);
 export const launchedFamilies = catalogue.families.filter((f) => launchedModels.some((m) => m.familyId === f.id));
