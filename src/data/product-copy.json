@@ -1,0 +1,662 @@
+{
+  "d0": {
+    "intro": "Turn, face and bore circular parts from short flanges to long shafts and rolls. Start with the shape of the blank and how it will be held.",
+    "factors": ["Blank diameter", "Overall length", "Workpiece weight"],
+    "use": "Rings, shafts and rolls"
+  },
+  "c0-0": {
+    "intro": "A vertical lathe supports the workpiece on a rotating table. Compare table size, working height and load for rings, wheels and large housings.",
+    "factors": ["Turning diameter", "Working height", "Weight with fixture"],
+    "use": "Turning rings and flanges"
+  },
+  "f0-0-0": {
+    "intro": "A CNC ram carries the cutting tool into the bore or across the face of a part on a vertical table. Check tool reach when machining deep housings.",
+    "factors": ["Bore depth", "Outside diameter", "Mounted height"],
+    "use": "Boring and facing large housings",
+    "questions": [
+      [
+        "How do I check access to a deep bore?",
+        "Give the smallest entry diameter, bore depth and any internal shoulders. These determine the clearance needed around the ram and holder."
+      ],
+      [
+        "Is table diameter the largest diameter I can turn?",
+        "Table diameter describes the support surface. Check the turning diameter, swing clearance and clamping arrangement separately."
+      ]
+    ]
+  },
+  "f0-0-1": {
+    "intro": "A conventional vertical lathe gives the operator direct control of facing, boring and external turning on large circular parts.",
+    "factors": ["Blank diameter", "Part height", "Part weight"],
+    "use": "Facing a ring casting",
+    "questions": [
+      [
+        "When should I consider a conventional VTL?",
+        "Consider it for straightforward profiles and varied repair work where the operator sets individual cuts. Compare CNC for repeating a programmed contour."
+      ],
+      [
+        "What information helps with an irregular casting?",
+        "Show the as-cast outline, clamping faces and machining allowance so the full rotating envelope can be checked."
+      ]
+    ]
+  },
+  "f0-0-2": {
+    "intro": "An indexing turret brings successive tools to a vertically mounted part. Compare the tool sequence for a complete batch of hubs or flanges.",
+    "factors": ["Tools per cycle", "Component height", "Batch size"],
+    "use": "Batch turning of hubs",
+    "questions": [
+      [
+        "How many turret stations will the job need?",
+        "List each turning tool, boring bar and grooving tool used in one cycle. Wide holders may occupy adjacent positions."
+      ],
+      [
+        "Will my longest boring bar clear the workpiece?",
+        "Include the bar projection, bore depth and chuck height so clearance can be checked during both cutting and indexing."
+      ]
+    ]
+  },
+  "f0-0-3": {
+    "intro": "Large vertical lathes support wide rings and heavy circular fabrications. Consider the loaded table and lifting route together when planning the installation.",
+    "factors": ["Swept diameter", "Mounted weight", "Lifting clearance"],
+    "use": "Large fabricated rings",
+    "questions": [
+      [
+        "Which diameter should I give for a fabricated ring?",
+        "Include protruding lugs, clamps and excess stock in the swept diameter. Show the finished cut diameter separately."
+      ],
+      [
+        "What does a site review need for an oversized part?",
+        "Provide the floor plan, available crane hook height, lifting arrangement and access route for the largest blank."
+      ]
+    ]
+  },
+  "c0-1": {
+    "intro": "A horizontal spindle holds the work along its length. Compare bed layouts for shafts, sleeves and chuck-mounted components.",
+    "factors": ["Diameter over bed", "Turning length", "Support method"],
+    "use": "Shaft and sleeve turning"
+  },
+  "f0-1-0": {
+    "intro": "A flat bed provides a horizontal layout for shaft and cylinder turning. Check the clearances around the carriage and any intermediate supports.",
+    "factors": ["Distance between centres", "Diameter over carriage", "Workpiece weight"],
+    "use": "Long shafts and cylinders",
+    "questions": [
+      [
+        "Is the distance between centres the usable cut length?",
+        "The chuck, centre and tool arrangement can reduce usable length. Give the actual machined length and both end details."
+      ],
+      [
+        "How is a steady rest position chosen?",
+        "Mark suitable support diameters and surfaces that must remain accessible to the tool. Include changes in shaft section."
+      ]
+    ]
+  },
+  "f0-1-1": {
+    "intro": "A slant bed places the tool carriage on an incline for CNC turning of chuck-held parts and shafts. Review the tool sequence and how chips leave the cut.",
+    "factors": ["Chuck size", "Part projection", "Parts per shift"],
+    "use": "Repeated turning of stepped sleeves",
+    "questions": [
+      [
+        "What determines clearance near the chuck?",
+        "The jaw projection, toolholder geometry and turret position affect access to shoulders close to the gripping face."
+      ],
+      [
+        "What details help assess bar-fed work?",
+        "Provide the bar section, stock length and finished part length. Feeding and spindle capacity need separate checks."
+      ]
+    ]
+  },
+  "c0-2": {
+    "intro": "Facing lathes machine broad flat surfaces on relatively short workpieces. Check the radial tool path from the outer edge to the bore or centre.",
+    "factors": ["Face diameter", "Axial depth", "Clamping arrangement"],
+    "use": "Wide flanges and discs"
+  },
+  "f0-2-0": {
+    "intro": "A CNC facing lathe moves the tool across the face of a large disc or flange. Compare swing over the bed and cross slide with the required radial cut.",
+    "factors": ["Swing diameter", "Radial cutting span", "Faceplate load"],
+    "use": "Facing large discs",
+    "questions": [
+      [
+        "How is cross travel different from swing diameter?",
+        "Swing is the diameter that can rotate clear of the machine. Cross travel describes how far the tool moves across the face."
+      ],
+      [
+        "What must I specify for an annular cut?",
+        "Give the inner and outer cut diameters, recess depth and any raised bosses or clamps in the tool path."
+      ]
+    ]
+  },
+  "c0-3": {
+    "intro": "Roll lathes turn the barrel and journals of industrial rolls. Compare the full support span with the length of the working face.",
+    "factors": ["Barrel diameter", "Overall roll length", "Roll weight"],
+    "use": "Roll barrels and journals"
+  },
+  "f0-3-0": {
+    "intro": "CNC roll turning follows the required profile along the barrel and machines the journal diameters. Identify each surface that must be finished in the same setting.",
+    "factors": ["Barrel profile", "Journal dimensions", "Weight between centres"],
+    "use": "Cylindrical and crowned rolls",
+    "questions": [
+      [
+        "Can I specify a crowned profile?",
+        "Supply the crown curve or a table of diameters along the face, together with allowable profile error, for a machining review."
+      ],
+      [
+        "Which dimensions are needed for a roll with extended journals?",
+        "Give the working face length, total length, journal diameters and centre details. Mark any areas that cannot be used for support."
+      ]
+    ]
+  },
+  "c0-4": {
+    "intro": "Oil country lathes turn pipe ends, couplings and other tubular parts. Compare the clear spindle bore and the length of stock requiring support.",
+    "factors": ["Pipe outside diameter", "Pipe length", "End connection"],
+    "use": "Tubular parts and couplings"
+  },
+  "f0-4-0": {
+    "intro": "A CNC oil country lathe machines pipe ends and threads. Check how the tube passes through the spindle and where its outer length will be supported.",
+    "factors": ["Maximum pipe diameter", "Thread specification", "Stock length"],
+    "use": "Pipe end preparation and threading",
+    "questions": [
+      [
+        "Which pipe size determines spindle clearance?",
+        "Use the largest actual outside diameter that must pass through the bore, including any upset ends, rather than the nominal pipe size."
+      ],
+      [
+        "What should I provide for a tapered thread?",
+        "Include the connection drawing, thread form, pitch, taper, material and the gauge used to inspect the finished thread."
+      ]
+    ]
+  },
+  "d1": {
+    "intro": "Mill faces, pockets and contours on parts ranging from small fixtures to long machine beds. Match the spindle approach to the surfaces that need cutting.",
+    "factors": ["Part dimensions", "Tool approach", "Fixture weight"],
+    "use": "Plates, frames and moulds"
+  },
+  "c1-0": {
+    "intro": "A double-column structure spans wide workpieces. Check the clearance between columns and the height left for the fixture, cutter and spindle head.",
+    "factors": ["Width across clamps", "Setup height", "Table load"],
+    "use": "Machine bases and die blocks"
+  },
+  "f1-0-0": {
+    "intro": "Three linear axes position the cutter over a wide part for face milling, pocketing and drilling. Check tool access along the full length of the setup.",
+    "factors": ["Machined length", "Width across clamps", "Height under head"],
+    "use": "Milling a machine base",
+    "questions": [
+      [
+        "Why check the gap between columns as well as table width?",
+        "Clamps and projecting edges must pass clear of the structure. Include the widest section of the complete setup."
+      ],
+      [
+        "What determines access to the bottom of a pocket?",
+        "Give the pocket depth, smallest corner radius and wall height to check cutter reach and holder clearance."
+      ]
+    ]
+  },
+  "f1-0-1": {
+    "intro": "A five-axis double-column machine brings the tool to inclined faces and contours on large die blocks and structural parts.",
+    "factors": ["Head angles", "Part height", "Surface profile"],
+    "use": "Inclined faces on die blocks",
+    "questions": [
+      [
+        "Do my angled holes need simultaneous five-axis movement?",
+        "Fixed-angle holes may be machined by indexing between cuts. A changing tool angle along a contour requires a separate motion review."
+      ],
+      [
+        "Why provide the cutter and holder with a 3D model?",
+        "A tilted holder occupies more space beside the part. Include neighbouring walls and clamps in the clearance study."
+      ]
+    ]
+  },
+  "c1-1": {
+    "intro": "Gantry machines position a cutter across broad work zones. Compare the travel required for large plate work with the head movement needed for complex profiles.",
+    "factors": ["Working length", "Cutting width", "Head orientation"],
+    "use": "Large plates and long fabrications"
+  },
+  "f1-1-0": {
+    "intro": "Three-axis gantry milling covers long straight edges, pads and hole patterns across large components. Check the distance between the outermost cuts.",
+    "factors": ["Cutting span", "Stock thickness", "Clamping zones"],
+    "use": "Milling pads on a long frame",
+    "questions": [
+      [
+        "Do I need full travel over every part of the frame?",
+        "Mark the outermost machined features, approach distances and any space required beyond the ends of a cut."
+      ],
+      [
+        "How should I specify support for a welded frame?",
+        "Show the mounting pads, unsupported spans and any limits on clamp positions. Include the frame shape before machining."
+      ]
+    ]
+  },
+  "f1-1-1": {
+    "intro": "Five-axis gantry milling orients the cutter along large contoured surfaces. Review tool angles at the edges of the work zone as well as at the centre.",
+    "factors": ["Surface geometry", "Tool tilt range", "Part envelope"],
+    "use": "Contoured tooling and large moulds",
+    "questions": [
+      [
+        "Can a tilted tool reach the full width of a mould?",
+        "The usable width depends on head angle, tool length and nearby walls. Check the extreme positions against the proposed head."
+      ],
+      [
+        "What file helps evaluate a continuous surface?",
+        "Supply an approved 3D surface model, the regions to finish and the required profile tolerance for a toolpath review."
+      ]
+    ]
+  },
+  "f1-1-2": {
+    "intro": "A rotary table presents different faces of a component to the gantry spindle. Compare the clear sweep of the fixture with the area available for milling.",
+    "factors": ["Swept diameter", "Load eccentricity", "Index angles"],
+    "use": "Milling repeated features around a ring",
+    "questions": [
+      [
+        "How should I describe an off-centre load?",
+        "Give the part and fixture weights and the offset of their combined centre of gravity from the table axis."
+      ],
+      [
+        "Can I use the table for a circular pattern of holes?",
+        "Provide the pitch circle, hole count and angular tolerance. Confirm whether the operation needs indexing or motion during cutting."
+      ]
+    ]
+  },
+  "c1-2": {
+    "intro": "Machining centres group milling, drilling and related operations around a common setup. Choose a layout by tool approach, workholding and part size.",
+    "factors": ["Part envelope", "Accessible faces", "Tool count"],
+    "use": "Machined plates and housings"
+  },
+  "f1-2-0": {
+    "intro": "A horizontal bed mill approaches the side of a workpiece. Check spindle reach for vertical faces, shoulders and side pockets along a long base.",
+    "factors": ["Side face length", "Spindle height", "Recess depth"],
+    "use": "Side milling of machine beds",
+    "questions": [
+      [
+        "How do I specify the height of a side feature?",
+        "Measure the lowest and highest cuts from the mounting surface, including the fixture or packing height."
+      ],
+      [
+        "What should I check for a recessed side face?",
+        "Show any projecting ribs and the full depth to the face so the spindle nose and holder can be checked for clearance."
+      ]
+    ]
+  },
+  "f1-2-1": {
+    "intro": "A travelling column moves the spindle along a long setup. This layout suits separated machining positions on beams, rails and fabricated frames.",
+    "factors": ["Feature spacing", "Fixture layout", "Workpiece length"],
+    "use": "Mounting pads along a beam",
+    "questions": [
+      [
+        "Which length matters on a part with widely spaced pads?",
+        "Specify both the full stock length and the distance between the first and last cutting positions, including tool overrun."
+      ],
+      [
+        "How do I assess several fixtures along the bed?",
+        "Provide a plan with fixture locations, part widths and access space. Check the travel available at each station."
+      ]
+    ]
+  },
+  "f1-2-2": {
+    "intro": "A horizontal machining centre cuts side faces, bores and hole patterns on prismatic parts such as gearbox housings. Plan the fixture around the faces to be reached.",
+    "factors": ["Fixture footprint", "Bore locations", "Face orientations"],
+    "use": "Machining gearbox housings",
+    "questions": [
+      [
+        "How do I plan a fixture for several faces?",
+        "Identify the primary datum and faces that can be clamped. Show the clearance needed when the fixture changes orientation."
+      ],
+      [
+        "What is needed for opposed bearing bores?",
+        "Give both bore diameters, their spacing and the permitted alignment error. Mark whether each bore is accessible from its own side."
+      ]
+    ]
+  },
+  "f1-2-3": {
+    "intro": "A vertical machining centre works from above for milling, drilling and tapping plates, dies and fixtures. Check the available height with the longest tool installed.",
+    "factors": ["Table footprint", "Tool length", "Hole and thread sizes"],
+    "use": "Fixture plates and die inserts",
+    "questions": [
+      [
+        "How much vertical space does my fixture require?",
+        "Include the vice or fixture, workpiece height, tool projection and clearance for changing tools."
+      ],
+      [
+        "What details help assess a tapping cycle?",
+        "Give thread size, pitch, depth, material and whether the hole is blind or through. Include the number of holes per part."
+      ]
+    ]
+  },
+  "d2": {
+    "intro": "Bore, face and machine aligned openings in housings, castings and large frames. Compare how the workpiece will be supported and how the spindle reaches the bore.",
+    "factors": ["Bore diameter", "Bore depth", "Alignment tolerance"],
+    "use": "Bearing seats and aligned bores"
+  },
+  "c2-0": {
+    "intro": "Horizontal boring machines align the spindle with bores in upright faces. Check the position of each opening relative to its mounting surface.",
+    "factors": ["Bore centre height", "Workpiece weight", "Spindle reach"],
+    "use": "Bores in box castings"
+  },
+  "f2-0-0": {
+    "intro": "A CNC horizontal boring machine positions a spindle at successive bore centres in a housing. Check how far the tool must project beyond the spindle nose.",
+    "factors": ["Centre spacing", "Required projection", "Table load"],
+    "use": "Bearing bores in housings",
+    "questions": [
+      [
+        "Is spindle diameter the largest bore I can machine?",
+        "Spindle diameter describes the spindle itself. The attainable bore depends on the cutting head, reach and available clearance."
+      ],
+      [
+        "What is needed to check two aligned openings?",
+        "Show the wall thicknesses, gap between walls, access from each side and the allowable error between their axes."
+      ]
+    ]
+  },
+  "c2-1": {
+    "intro": "Floor boring machines work along large components mounted on floor plates. Plan the relationship between the workpiece datum and the spindle travel.",
+    "factors": ["Floor footprint", "Highest bore centre", "Longitudinal span"],
+    "use": "Large machine frames"
+  },
+  "f2-1-0": {
+    "intro": "A floor borer reaches bores and mounting faces along large stationary fabrications. Map the head position and extension at the most distant feature.",
+    "factors": ["Floor plate layout", "Spindle extension", "Vertical reach"],
+    "use": "Boring a large welded frame",
+    "questions": [
+      [
+        "How should I specify ram and spindle travel?",
+        "Show the distance from the machine side of the fixture to the deepest cut. Ram movement and spindle extension must be evaluated for that position."
+      ],
+      [
+        "Can part of my job sit on a rotary table?",
+        "Provide the load distribution, support plan and any rotation needed. Verify stationary loading and rotating capacity separately."
+      ]
+    ]
+  },
+  "c2-2": {
+    "intro": "Duplex boring addresses openings on two sides of a component. Establish the relationship between the opposing faces before choosing the head arrangement.",
+    "factors": ["Face separation", "Opposing bore sizes", "Common datum"],
+    "use": "Opposed openings in castings"
+  },
+  "f2-2-0": {
+    "intro": "A duplex boring layout brings cutting heads to opposite sides of a part. Compare each head’s approach with the bore depth and fixture clearance on its side.",
+    "factors": ["Head spacing", "Left and right bore depths", "Coaxiality requirement"],
+    "use": "Opposed bearing seats",
+    "questions": [
+      [
+        "Must both sides have the same bore diameter?",
+        "Supply a separate size and tolerance for each side. The tooling and operation sequence can then be assessed independently."
+      ],
+      [
+        "Can both heads work at the same time?",
+        "This depends on tool paths, spacing, fixture access and cutting loads. Include the intended sequence and any overlapping cuts."
+      ]
+    ]
+  },
+  "d3": {
+    "intro": "Combine turning with driven-tool operations on circular parts. Identify which holes, flats and slots must be located from the turned surfaces.",
+    "factors": ["Turning envelope", "Driven-tool features", "Angular tolerance"],
+    "use": "Turned parts with milled features"
+  },
+  "c3-0": {
+    "intro": "Vertical turn-mill machines support discs, rings and housings on a rotating table. Check tool access to features on both the face and the rim.",
+    "factors": ["Table load", "Part diameter", "Milling direction"],
+    "use": "Flanges with bolt circles"
+  },
+  "f3-0-0": {
+    "intro": "A ram-type vertical turn-mill brings turning and milling tools to large circular components. Review the reach for deep recesses and the position of holes around the part.",
+    "factors": ["Ram reach", "Milling depth", "Pitch circle diameter"],
+    "use": "Bored flanges with drilled patterns",
+    "questions": [
+      [
+        "What information is needed for drilling around a flange?",
+        "Give the pitch circle, number of holes, hole size and depth. Show the angular relationship to any slots or keyways."
+      ],
+      [
+        "Can the same setup machine a feature on the rim?",
+        "Radial access depends on the head, tool projection and surrounding clamps. Mark the side features and their height above the table."
+      ]
+    ]
+  },
+  "f3-0-1": {
+    "intro": "An indexing turret groups turning and driven tools around a vertically held workpiece. Review each tool position for batches of flanged and slotted components.",
+    "factors": ["Driven tools required", "Part height", "Cycle sequence"],
+    "use": "Flanged hubs with slots",
+    "questions": [
+      [
+        "Which stations need driven holders?",
+        "List axial and radial drilling, tapping and milling operations separately. Identify the tool used at each step."
+      ],
+      [
+        "Can a slot be located from a turned feature?",
+        "Provide the slot dimensions and angular datum. Check the required axis movement and clearance around the chuck."
+      ]
+    ]
+  },
+  "c3-1": {
+    "intro": "Horizontal turn-mill layouts position a shaft or chuck-held part along the spindle axis. Compare access for tools working along the length and across the diameter.",
+    "factors": ["Part length", "Turning diameter", "Radial features"],
+    "use": "Shafts with cross holes"
+  },
+  "f3-1-0": {
+    "intro": "A slant-bed turn-mill groups turning, cross drilling and milling on chuck-held components. Check where driven holders pass the jaws and adjacent tools.",
+    "factors": ["Chuck projection", "Cross-hole position", "Driven tool count"],
+    "use": "Cross-drilled couplings",
+    "questions": [
+      [
+        "What do I need to specify for holes around a coupling?",
+        "List each angular position, hole depth and distance from the end face. Mark any holes that intersect the internal bore."
+      ],
+      [
+        "How do I check a milled flat near the jaws?",
+        "Give the flat length, depth and distance from the gripping area. Include the jaw shape in the clearance review."
+      ]
+    ]
+  },
+  "f3-1-1": {
+    "intro": "A flat-bed turn-mill brings driven tools along a horizontally supported shaft. Plan access to keyways, flats and holes around steady rests and centres.",
+    "factors": ["Shaft length", "Keyway position", "Support locations"],
+    "use": "Long shafts with keyways",
+    "questions": [
+      [
+        "Can the cutter reach the full keyway length?",
+        "Mark both ends of the keyway and nearby shoulders. Check cutter travel against the tailstock and support positions."
+      ],
+      [
+        "What is needed for features at opposite ends of a shaft?",
+        "Show the common angular datum, feature spacing and support arrangement so their relative orientation can be assessed."
+      ]
+    ]
+  },
+  "d4": {
+    "intro": "Compare machines for wheel, axle, rail and bogie work. Start with the component drawing, current condition and required machining operation.",
+    "factors": ["Component type", "Incoming condition", "Required profile"],
+    "use": "Wheelsets, axles and bogie frames"
+  },
+  "c4-0": {
+    "intro": "Wheel machining includes turning individual wheels and restoring wheelset profiles. Identify whether the wheels arrive loose, assembled on an axle or fitted to a vehicle.",
+    "factors": ["Wheel condition", "Tread diameter", "Handling route"],
+    "use": "Wheel turning and reprofiling"
+  },
+  "f4-0-0": {
+    "intro": "A surface wheel lathe machines wheelset treads and flanges at a workshop station. Check the wheelset dimensions and the route into the machine.",
+    "factors": ["Wheelset length", "Tread diameter range", "Wheelset weight"],
+    "use": "Workshop wheelset reprofiling",
+    "questions": [
+      [
+        "How should I specify the incoming wheel condition?",
+        "Provide the largest and smallest worn diameters, wheel width and the approved finished profile for the wheelset."
+      ],
+      [
+        "What handling information does the surface installation need?",
+        "Show the workshop track or transfer route, available lifting equipment and the direction from which wheelsets arrive."
+      ]
+    ]
+  },
+  "f4-0-1": {
+    "intro": "A portal wheel lathe receives wheelsets through a framed work area for tread and flange machining. Check the overall wheelset envelope against the portal opening.",
+    "factors": ["Axle length", "Wheel width", "Portal clearance"],
+    "use": "Wheelset tread and flange turning",
+    "questions": [
+      [
+        "Which projections matter for portal clearance?",
+        "Include axle ends, brake discs and other mounted components on the wheelset outline. Identify the transfer direction."
+      ],
+      [
+        "How should paired wheel requirements be specified?",
+        "Supply the required profile for each wheel, the permitted diameter difference and the range of wear across incoming pairs."
+      ]
+    ]
+  },
+  "f4-0-2": {
+    "intro": "An underfloor wheel lathe reprofiles wheels beneath a vehicle on a depot track. Assess track geometry, axle load and access under the vehicle together.",
+    "factors": ["Track gauge", "Axle load", "Underbody clearance"],
+    "use": "In-situ wheel reprofiling",
+    "questions": [
+      [
+        "What depot details are needed for an underfloor installation?",
+        "Provide a track plan, rail level, available pit dimensions and site services for an installation review."
+      ],
+      [
+        "How do I check access around the wheelset?",
+        "Share the outline of the bogie, brake gear and equipment close to each wheel, together with the wheel diameter range."
+      ]
+    ]
+  },
+  "f4-0-3": {
+    "intro": "Wheel turning machines cut individual wheel blanks and machined wheel surfaces. Distinguish turning operations from any drilling or milling required on the same component.",
+    "factors": ["Blank diameter", "Hub dimensions", "Clamping surfaces"],
+    "use": "Wheel rims, webs and hubs",
+    "questions": [
+      [
+        "Should I consider a wheel VTL or turn-mill?",
+        "List the turned profiles first. If the drawing also specifies drilled or milled features, review their positions and tooling with a turn-mill configuration."
+      ],
+      [
+        "Which surfaces should I identify on the wheel drawing?",
+        "Mark the hub bore, web, rim, gripping areas and the material left for each stage of machining."
+      ]
+    ]
+  },
+  "c4-1": {
+    "intro": "Axle machining includes cutting stepped diameters and finishing specified surfaces. Match the machine to the manufacturing stage and inspection requirement.",
+    "factors": ["Axle length", "Journal diameters", "Surface requirement"],
+    "use": "Axle journals and wheel seats"
+  },
+  "f4-1-0": {
+    "intro": "An axle turning lathe machines journals, wheel seats and shoulders along the axle blank. Review the profile and centre arrangement across the full shaft length.",
+    "factors": ["Blank length", "Stepped diameters", "Fillet profile"],
+    "use": "Turning axle journals",
+    "questions": [
+      [
+        "What should the axle profile drawing include?",
+        "Show the journal and wheel seat diameters, transitions, shoulder positions and any allowance for later finishing."
+      ],
+      [
+        "What determines how the axle is located?",
+        "Provide both end details, centre condition and the surfaces used as inspection datums. Identify any restrictions on gripping."
+      ]
+    ]
+  },
+  "f4-1-1": {
+    "intro": "Axle burnishing uses a loaded roller to finish designated surfaces. Specify the incoming machined condition and the required finish for each zone.",
+    "factors": ["Material hardness", "Incoming finish", "Burnishing zones"],
+    "use": "Finishing axle surfaces",
+    "questions": [
+      [
+        "What does the burnishing review require beyond roughness?",
+        "Include the material grade, hardness, initial diameter and permitted dimensional change after rolling."
+      ],
+      [
+        "How should areas near shoulders be identified?",
+        "Mark the start and end of each burnished band, adjacent radii and any areas where roller contact is excluded."
+      ]
+    ]
+  },
+  "c4-2": {
+    "intro": "Rail machining works along the profile of a rail section. Define the section, length and surfaces that require material removal.",
+    "factors": ["Rail section", "Work length", "Profile drawing"],
+    "use": "Rail profile machining"
+  },
+  "f4-2-0": {
+    "intro": "A rail planer machines specified surfaces along a supported rail section. Review the cut length, clamping points and profile changes along the workpiece.",
+    "factors": ["Section drawing", "Planing length", "Stock allowance"],
+    "use": "Planing rail sections",
+    "questions": [
+      [
+        "How should I specify a profile that changes along the rail?",
+        "Provide cross sections at the start, end and transition points, with positions measured from the same reference end."
+      ],
+      [
+        "Which details affect the rail clamping plan?",
+        "Show support faces, any initial curvature and the areas that must stay clear throughout the cutting stroke."
+      ]
+    ]
+  },
+  "c4-3": {
+    "intro": "Bogie machining locates pads, bores and attachment features across a frame. Compare the full frame outline and the distances between reference points.",
+    "factors": ["Frame outline", "Datum locations", "Fixture height"],
+    "use": "Bogie frame features"
+  },
+  "f4-3-0": {
+    "intro": "A bogie machining centre positions the cutter across a large frame for mounting faces and bores. Map critical features to a common fixture datum.",
+    "factors": ["Frame and fixture weight", "Bore centre spacing", "Pad heights"],
+    "use": "Bogie mounting pads and bores",
+    "questions": [
+      [
+        "Which frame dimensions should I give before machining?",
+        "Provide the as-fabricated envelope, including weld projections, lifting points and fixture supports, alongside the finished dimensions."
+      ],
+      [
+        "How should the pad and bore relationships be shown?",
+        "Identify the primary locating faces and give the position tolerances relative to them. Mark features that must be machined in one setting."
+      ]
+    ]
+  },
+  "d5": {
+    "intro": "Cast iron workholding and layout surfaces support machine setups, assembly and marking work. Choose a plate or table by its function and load pattern.",
+    "factors": ["Working area", "Load distribution", "Surface requirement"],
+    "use": "Angle plates, floor plates and marking tables"
+  },
+  "c5-0": {
+    "intro": "Compare angle plates for upright setups, floor plates for large assemblies and layout tables for marking work.",
+    "factors": ["Surface orientation", "Usable area", "Mounting method"],
+    "use": "Fixturing, assembly and marking"
+  },
+  "f5-0-0": {
+    "intro": "An angle plate supports a component against an upright reference face. Choose the face size and fixing pattern around the workpiece and cutter path.",
+    "factors": ["Upright face size", "Base footprint", "Slot pattern"],
+    "use": "Upright workholding",
+    "questions": [
+      [
+        "How is the required squareness specified?",
+        "State the permitted deviation between the base and upright faces over a defined measurement length."
+      ],
+      [
+        "What details are needed for the clamping slots?",
+        "Show bolt size, slot centres and orientation on both faces. Mark the areas that must remain clear for machining."
+      ]
+    ]
+  },
+  "f5-0-1": {
+    "intro": "Floor plates create a mounting surface for large workpieces and fixtures. Plan the plate layout around concentrated loads and anchor positions.",
+    "factors": ["Overall floor area", "Point loads", "Slot spacing"],
+    "use": "Base for heavy assemblies",
+    "questions": [
+      [
+        "Is total workpiece weight enough to assess loading?",
+        "Include the footprint and load at each support point. A concentrated load can govern the plate and foundation review."
+      ],
+      [
+        "What should I specify for a set of adjoining plates?",
+        "Show the assembled floor size, joint positions and required slot alignment. Give the level or flatness requirement across the complete installation."
+      ]
+    ]
+  },
+  "f5-0-2": {
+    "intro": "A marking and layout table provides a reference surface for setting out components and checking positions. Specify the usable area and required flatness.",
+    "factors": ["Reference area", "Flatness tolerance", "Support arrangement"],
+    "use": "Scribing and layout checks",
+    "questions": [
+      [
+        "What flatness requirement should I state?",
+        "Give the permitted variation over the whole surface and any separate local requirement over a shorter span."
+      ],
+      [
+        "Should the working surface be plain or slotted?",
+        "A plain face leaves clear space for marking. If the work must be clamped, identify the fixing positions and the area needed for layout tools."
+      ]
+    ]
+  }
+}

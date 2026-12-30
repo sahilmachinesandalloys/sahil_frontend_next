@@ -1,0 +1,880 @@
+{
+  "documents": {
+    "cnc-ram-type-vertical-turning-lathes-catalogue": {
+      "type": "Family catalogue",
+      "title": "CNC RAM TYPE VERTICAL TURNING LATHES",
+      "pages": 22,
+      "size": "571 KB"
+    },
+    "cnc-vtl-1000": {
+      "type": "Model brochure",
+      "title": "CNC VTL 1000",
+      "pages": 12,
+      "size": "386 KB"
+    },
+    "cnc-vtl-1500": {
+      "type": "Model brochure",
+      "title": "CNC VTL 1500",
+      "pages": 14,
+      "size": "473 KB"
+    },
+    "cnc-vtl-2000": {
+      "type": "Model brochure",
+      "title": "CNC VTL 2000",
+      "pages": 14,
+      "size": "438 KB"
+    },
+    "cnc-vtl-2500": {
+      "type": "Model brochure",
+      "title": "CNC VTL 2500",
+      "pages": 14,
+      "size": "459 KB"
+    },
+    "cnc-vtl-3000": {
+      "type": "Model brochure",
+      "title": "CNC VTL 3000",
+      "pages": 14,
+      "size": "466 KB"
+    },
+    "cnc-vtl-4000": {
+      "type": "Model brochure",
+      "title": "CNC VTL 4000",
+      "pages": 14,
+      "size": "485 KB"
+    },
+    "cnc-vtl-5000": {
+      "type": "Model brochure",
+      "title": "CNC VTL 5000",
+      "pages": 12,
+      "size": "465 KB"
+    },
+    "cnc-vtl-6000": {
+      "type": "Model brochure",
+      "title": "CNC VTL 6000",
+      "pages": 14,
+      "size": "424 KB"
+    },
+    "conventional-vertical-turning-lathes-catalogue": {
+      "type": "Family catalogue",
+      "title": "CONVENTIONAL VERTICAL TURNING LATHES",
+      "pages": 22,
+      "size": "594 KB"
+    },
+    "vtl-1000": {
+      "type": "Model brochure",
+      "title": "VTL 1000",
+      "pages": 14,
+      "size": "391 KB"
+    },
+    "vtl-1500": {
+      "type": "Model brochure",
+      "title": "VTL 1500",
+      "pages": 14,
+      "size": "427 KB"
+    },
+    "vtl-2000": {
+      "type": "Model brochure",
+      "title": "VTL 2000",
+      "pages": 14,
+      "size": "447 KB"
+    },
+    "vtl-2500": {
+      "type": "Model brochure",
+      "title": "VTL 2500",
+      "pages": 14,
+      "size": "403 KB"
+    },
+    "vtl-3000": {
+      "type": "Model brochure",
+      "title": "VTL 3000",
+      "pages": 14,
+      "size": "442 KB"
+    },
+    "vtl-4000": {
+      "type": "Model brochure",
+      "title": "VTL 4000",
+      "pages": 14,
+      "size": "473 KB"
+    },
+    "vtl-5000": {
+      "type": "Model brochure",
+      "title": "VTL 5000",
+      "pages": 14,
+      "size": "476 KB"
+    },
+    "vtl-6000": {
+      "type": "Model brochure",
+      "title": "VTL 6000",
+      "pages": 14,
+      "size": "442 KB"
+    },
+    "cnc-turret-vertical-turning-lathes-catalogue": {
+      "type": "Family catalogue",
+      "title": "CNC TURRET VERTICAL TURNING LATHES",
+      "pages": 14,
+      "size": "398 KB"
+    },
+    "cnc-vtl-600": {
+      "type": "Model brochure",
+      "title": "CNC VTL 600",
+      "pages": 12,
+      "size": "410 KB"
+    },
+    "cnc-vtl-800": {
+      "type": "Model brochure",
+      "title": "CNC VTL 800",
+      "pages": 12,
+      "size": "399 KB"
+    },
+    "cnc-vtl-1000-2": {
+      "type": "Model brochure",
+      "title": "CNC VTL 1000",
+      "pages": 12,
+      "size": "393 KB"
+    },
+    "cnc-vtl-1250": {
+      "type": "Model brochure",
+      "title": "CNC VTL 1250",
+      "pages": 12,
+      "size": "404 KB"
+    },
+    "large-capacity-vertical-turning-lathes-catalogue": {
+      "type": "Family catalogue",
+      "title": "LARGE CAPACITY VERTICAL TURNING LATHES",
+      "pages": 26,
+      "size": "484 KB"
+    },
+    "vtl-8000-vtl-20000": {
+      "type": "Series brochure",
+      "title": "VTL 8000 – VTL 20000",
+      "pages": 14,
+      "size": "490 KB"
+    },
+    "cnc-vtl-8000-vtl-20000": {
+      "type": "Series brochure",
+      "title": "CNC VTL 8000 – VTL 20000",
+      "pages": 12,
+      "size": "489 KB"
+    },
+    "cnc-flat-bed-lathes-catalogue": {
+      "type": "Family catalogue",
+      "title": "CNC FLAT BED LATHES",
+      "pages": 14,
+      "size": "411 KB"
+    },
+    "cfl-1000": {
+      "type": "Model brochure",
+      "title": "CFL 1000",
+      "pages": 12,
+      "size": "401 KB"
+    },
+    "cfl-1500": {
+      "type": "Model brochure",
+      "title": "CFL 1500",
+      "pages": 12,
+      "size": "431 KB"
+    },
+    "cfl-2000": {
+      "type": "Model brochure",
+      "title": "CFL 2000",
+      "pages": 12,
+      "size": "408 KB"
+    },
+    "cfl-2500": {
+      "type": "Model brochure",
+      "title": "CFL 2500",
+      "pages": 12,
+      "size": "418 KB"
+    },
+    "cnc-slant-bed-lathes-catalogue": {
+      "type": "Family catalogue",
+      "title": "CNC Slant Bed Lathes",
+      "pages": 14,
+      "size": "386 KB"
+    },
+    "sl-1000": {
+      "type": "Model brochure",
+      "title": "SL 1000",
+      "pages": 12,
+      "size": "386 KB"
+    },
+    "sl-1500": {
+      "type": "Model brochure",
+      "title": "SL 1500",
+      "pages": 12,
+      "size": "397 KB"
+    },
+    "sl-2000": {
+      "type": "Model brochure",
+      "title": "SL 2000",
+      "pages": 12,
+      "size": "406 KB"
+    },
+    "sl-2500": {
+      "type": "Model brochure",
+      "title": "SL 2500",
+      "pages": 12,
+      "size": "398 KB"
+    },
+    "cnc-facing-lathes-catalogue": {
+      "type": "Family catalogue",
+      "title": "CNC FACING LATHES",
+      "pages": 10,
+      "size": "344 KB"
+    },
+    "cnc-fl-series": {
+      "type": "Series brochure",
+      "title": "CNC FL SERIES",
+      "pages": 12,
+      "size": "446 KB"
+    },
+    "rt-series": {
+      "type": "Series brochure",
+      "title": "RT SERIES",
+      "pages": 14,
+      "size": "462 KB"
+    },
+    "ol-series": {
+      "type": "Series brochure",
+      "title": "OL SERIES",
+      "pages": 14,
+      "size": "452 KB"
+    },
+    "3-axis-double-column-milling-machines-catalogue": {
+      "type": "Family catalogue",
+      "title": "3-AXIS DOUBLE COLUMN MILLING MACHINES",
+      "pages": 16,
+      "size": "406 KB"
+    },
+    "dm-40": {
+      "type": "Model brochure",
+      "title": "DM 40",
+      "pages": 14,
+      "size": "458 KB"
+    },
+    "dm-60": {
+      "type": "Model brochure",
+      "title": "DM 60",
+      "pages": 14,
+      "size": "451 KB"
+    },
+    "dm-80": {
+      "type": "Model brochure",
+      "title": "DM 80",
+      "pages": 14,
+      "size": "447 KB"
+    },
+    "dm-100": {
+      "type": "Model brochure",
+      "title": "DM 100",
+      "pages": 14,
+      "size": "449 KB"
+    },
+    "dm-150": {
+      "type": "Model brochure",
+      "title": "DM 150",
+      "pages": 14,
+      "size": "454 KB"
+    },
+    "5-axis-cnc-double-column-milling-machine-catalogue": {
+      "type": "Family catalogue",
+      "title": "5-AXIS CNC DOUBLE COLUMN MILLING MACHINE",
+      "pages": 16,
+      "size": "432 KB"
+    },
+    "fdm-40": {
+      "type": "Model brochure",
+      "title": "FDM 40",
+      "pages": 14,
+      "size": "434 KB"
+    },
+    "fdm-60": {
+      "type": "Model brochure",
+      "title": "FDM 60",
+      "pages": 14,
+      "size": "434 KB"
+    },
+    "fdm-80": {
+      "type": "Model brochure",
+      "title": "FDM 80",
+      "pages": 14,
+      "size": "478 KB"
+    },
+    "fdm-100": {
+      "type": "Model brochure",
+      "title": "FDM 100",
+      "pages": 14,
+      "size": "487 KB"
+    },
+    "fdm-150": {
+      "type": "Model brochure",
+      "title": "FDM 150",
+      "pages": 14,
+      "size": "462 KB"
+    },
+    "3-axis-cnc-gantry-milling-machines-catalogue": {
+      "type": "Family catalogue",
+      "title": "3-AXIS CNC GANTRY MILLING MACHINES",
+      "pages": 18,
+      "size": "531 KB"
+    },
+    "gm-40": {
+      "type": "Model brochure",
+      "title": "GM 40",
+      "pages": 14,
+      "size": "471 KB"
+    },
+    "gm-60": {
+      "type": "Model brochure",
+      "title": "GM 60",
+      "pages": 14,
+      "size": "473 KB"
+    },
+    "gm-80": {
+      "type": "Model brochure",
+      "title": "GM 80",
+      "pages": 14,
+      "size": "467 KB"
+    },
+    "gm-100": {
+      "type": "Model brochure",
+      "title": "GM 100",
+      "pages": 14,
+      "size": "455 KB"
+    },
+    "gm-200": {
+      "type": "Model brochure",
+      "title": "GM 200",
+      "pages": 12,
+      "size": "440 KB"
+    },
+    "gm-300": {
+      "type": "Model brochure",
+      "title": "GM 300",
+      "pages": 12,
+      "size": "447 KB"
+    },
+    "5-axis-cnc-gantry-milling-machines-catalogue": {
+      "type": "Family catalogue",
+      "title": "5-AXIS CNC GANTRY MILLING MACHINES",
+      "pages": 18,
+      "size": "519 KB"
+    },
+    "fgm-40": {
+      "type": "Model brochure",
+      "title": "FGM 40",
+      "pages": 14,
+      "size": "476 KB"
+    },
+    "fgm-60": {
+      "type": "Model brochure",
+      "title": "FGM 60",
+      "pages": 14,
+      "size": "461 KB"
+    },
+    "fgm-80": {
+      "type": "Model brochure",
+      "title": "FGM 80",
+      "pages": 14,
+      "size": "480 KB"
+    },
+    "fgm-100": {
+      "type": "Model brochure",
+      "title": "FGM 100",
+      "pages": 14,
+      "size": "472 KB"
+    },
+    "fgm-200": {
+      "type": "Model brochure",
+      "title": "FGM 200",
+      "pages": 12,
+      "size": "460 KB"
+    },
+    "fgm-300": {
+      "type": "Model brochure",
+      "title": "FGM 300",
+      "pages": 14,
+      "size": "468 KB"
+    },
+    "gtr-series": {
+      "type": "Series brochure",
+      "title": "CNC GANTRY MACHINING CENTERS WITH ROTARY TABLE",
+      "pages": 12,
+      "size": "481 KB"
+    },
+    "cnc-horizontal-bed-milling-machines": {
+      "type": "Series brochure",
+      "title": "CNC HORIZONTAL BED MILLING MACHINES",
+      "pages": 12,
+      "size": "437 KB"
+    },
+    "cnc-travelling-column-machining-centers": {
+      "type": "Series brochure",
+      "title": "CNC TRAVELLING COLUMN MACHINING CENTERS",
+      "pages": 12,
+      "size": "435 KB"
+    },
+    "cnc-horizontal-machining-centers-catalogue": {
+      "type": "Family catalogue",
+      "title": "CNC HORIZONTAL MACHINING CENTERS",
+      "pages": 10,
+      "size": "335 KB"
+    },
+    "cnc-hmc-65-horizontal-machining-center": {
+      "type": "Model brochure",
+      "title": "CNC HMC 65 HORIZONTAL MACHINING CENTER",
+      "pages": 12,
+      "size": "427 KB"
+    },
+    "cnc-hmc-80-horizontal-machining-center": {
+      "type": "Model brochure",
+      "title": "CNC HMC 80 HORIZONTAL MACHINING CENTER",
+      "pages": 12,
+      "size": "431 KB"
+    },
+    "cnc-vertical-machining-centers-catalogue": {
+      "type": "Family catalogue",
+      "title": "CNC VERTICAL MACHINING CENTERS",
+      "pages": 12,
+      "size": "360 KB"
+    },
+    "cnc-vmc-1600": {
+      "type": "Model brochure",
+      "title": "CNC VMC 1600",
+      "pages": 12,
+      "size": "429 KB"
+    },
+    "cnc-vmc-2000": {
+      "type": "Model brochure",
+      "title": "CNC VMC 2000",
+      "pages": 12,
+      "size": "435 KB"
+    },
+    "cnc-vmc-2400": {
+      "type": "Model brochure",
+      "title": "CNC VMC 2400",
+      "pages": 12,
+      "size": "432 KB"
+    },
+    "cnc-horizontal-boring-machines-catalogue": {
+      "type": "Family catalogue",
+      "title": "CNC HORIZONTAL BORING MACHINES",
+      "pages": 14,
+      "size": "497 KB"
+    },
+    "cnc-hbm-110": {
+      "type": "Model brochure",
+      "title": "CNC HBM 110",
+      "pages": 12,
+      "size": "467 KB"
+    },
+    "cnc-hbm-130": {
+      "type": "Model brochure",
+      "title": "CNC HBM 130",
+      "pages": 12,
+      "size": "435 KB"
+    },
+    "cnc-hbm-160": {
+      "type": "Model brochure",
+      "title": "CNC HBM 160",
+      "pages": 12,
+      "size": "453 KB"
+    },
+    "cnc-hbm-200": {
+      "type": "Model brochure",
+      "title": "CNC HBM 200",
+      "pages": 12,
+      "size": "460 KB"
+    },
+    "cnc-floor-boring-machines-catalogue": {
+      "type": "Family catalogue",
+      "title": "CNC FLOOR BORING MACHINES",
+      "pages": 14,
+      "size": "441 KB"
+    },
+    "cnc-fb-110": {
+      "type": "Model brochure",
+      "title": "CNC FB 110",
+      "pages": 12,
+      "size": "445 KB"
+    },
+    "cnc-fb-130": {
+      "type": "Model brochure",
+      "title": "CNC FB 130",
+      "pages": 12,
+      "size": "467 KB"
+    },
+    "cnc-fb-160": {
+      "type": "Model brochure",
+      "title": "CNC FB 160",
+      "pages": 12,
+      "size": "522 KB"
+    },
+    "cnc-fb-200": {
+      "type": "Model brochure",
+      "title": "CNC FB 200",
+      "pages": 12,
+      "size": "465 KB"
+    },
+    "db-series-cnc-duplex-boring-machine": {
+      "type": "Series brochure",
+      "title": "DB SERIES CNC DUPLEX BORING MACHINE",
+      "pages": 12,
+      "size": "448 KB"
+    },
+    "ram-type-vertical-turn-mill-machines-catalogue": {
+      "type": "Family catalogue",
+      "title": "RAM TYPE VERTICAL TURN MILL MACHINES",
+      "pages": 22,
+      "size": "570 KB"
+    },
+    "cnc-vtm-1000": {
+      "type": "Model brochure",
+      "title": "CNC VTM 1000",
+      "pages": 14,
+      "size": "404 KB"
+    },
+    "cnc-vtm-1500": {
+      "type": "Model brochure",
+      "title": "CNC VTM 1500",
+      "pages": 14,
+      "size": "470 KB"
+    },
+    "cnc-vtm-2000": {
+      "type": "Model brochure",
+      "title": "CNC VTM 2000",
+      "pages": 14,
+      "size": "483 KB"
+    },
+    "cnc-vtm-2500": {
+      "type": "Model brochure",
+      "title": "CNC VTM 2500",
+      "pages": 14,
+      "size": "471 KB"
+    },
+    "cnc-vtm-3000": {
+      "type": "Model brochure",
+      "title": "CNC VTM 3000",
+      "pages": 14,
+      "size": "453 KB"
+    },
+    "cnc-vtm-4000": {
+      "type": "Model brochure",
+      "title": "CNC VTM 4000",
+      "pages": 14,
+      "size": "469 KB"
+    },
+    "cnc-vtm-5000": {
+      "type": "Model brochure",
+      "title": "CNC VTM 5000",
+      "pages": 14,
+      "size": "475 KB"
+    },
+    "cnc-vtm-6000": {
+      "type": "Model brochure",
+      "title": "CNC VTM 6000",
+      "pages": 14,
+      "size": "463 KB"
+    },
+    "turret-type-vertical-turn-mill-machines-catalogue": {
+      "type": "Family catalogue",
+      "title": "TURRET TYPE VERTICAL TURN MILL MACHINES",
+      "pages": 14,
+      "size": "407 KB"
+    },
+    "cnc-vtm-600": {
+      "type": "Model brochure",
+      "title": "CNC VTM 600",
+      "pages": 12,
+      "size": "405 KB"
+    },
+    "cnc-vtm-800": {
+      "type": "Model brochure",
+      "title": "CNC VTM 800",
+      "pages": 12,
+      "size": "430 KB"
+    },
+    "cnc-vtm-1000-2": {
+      "type": "Model brochure",
+      "title": "CNC VTM 1000",
+      "pages": 12,
+      "size": "419 KB"
+    },
+    "cnc-vtm-1250": {
+      "type": "Model brochure",
+      "title": "CNC VTM 1250",
+      "pages": 12,
+      "size": "421 KB"
+    },
+    "cnc-slant-bed-turn-mill-machines-catalogue": {
+      "type": "Family catalogue",
+      "title": "CNC SLANT BED TURN MILL MACHINES",
+      "pages": 14,
+      "size": "372 KB"
+    },
+    "sltm-1000": {
+      "type": "Model brochure",
+      "title": "SLTM 1000",
+      "pages": 12,
+      "size": "406 KB"
+    },
+    "sltm-1500": {
+      "type": "Model brochure",
+      "title": "SLTM 1500",
+      "pages": 12,
+      "size": "406 KB"
+    },
+    "sltm-2000": {
+      "type": "Model brochure",
+      "title": "SLTM 2000",
+      "pages": 12,
+      "size": "410 KB"
+    },
+    "sltm-2500": {
+      "type": "Model brochure",
+      "title": "SLTM 2500",
+      "pages": 12,
+      "size": "403 KB"
+    },
+    "cnc-flat-bed-turn-mill-machines-catalogue": {
+      "type": "Family catalogue",
+      "title": "CNC FLAT BED TURN MILL MACHINES",
+      "pages": 14,
+      "size": "357 KB"
+    },
+    "cltm-series-cnc-flat-bed-turn-mill-machine": {
+      "type": "Series brochure",
+      "title": "CLTM SERIES CNC FLAT BED TURN MILL MACHINE",
+      "pages": 14,
+      "size": "415 KB"
+    },
+    "cnc-surface-wheel-lathes": {
+      "type": "Series brochure",
+      "title": "CNC SURFACE WHEEL LATHES",
+      "pages": 12,
+      "size": "439 KB"
+    },
+    "cnc-portal-wheel-lathe": {
+      "type": "Model brochure",
+      "title": "CNC PORTAL WHEEL LATHE",
+      "pages": 12,
+      "size": "423 KB"
+    },
+    "uwl-series-cnc-underfloor-wheel-lathe": {
+      "type": "Model brochure",
+      "title": "UWL SERIES CNC UNDERFLOOR WHEEL LATHE",
+      "pages": 12,
+      "size": "441 KB"
+    },
+    "cnc-vtl-1300-1400-vertical-turning-lathe": {
+      "type": "Model brochure",
+      "title": "CNC VTL 1300  1400 VERTICAL TURNING LATHE",
+      "pages": 12,
+      "size": "376 KB"
+    },
+    "cnc-vtl-1500-vertical-turning-lathe": {
+      "type": "Model brochure",
+      "title": "CNC VTL 1500 VERTICAL TURNING LATHE",
+      "pages": 13,
+      "size": "528 KB"
+    },
+    "cnc-vtm-1500-vertical-turn-mill-machine": {
+      "type": "Model brochure",
+      "title": "CNC VTM 1500 VERTICAL TURN MILL MACHINE",
+      "pages": 14,
+      "size": "417 KB"
+    },
+    "atl-series-cnc-axle-turning-lathe": {
+      "type": "Model brochure",
+      "title": "ATL SERIES CNC AXLE TURNING LATHE",
+      "pages": 12,
+      "size": "406 KB"
+    },
+    "atbl-series-cnc-axle-turning-burnishing-lathe": {
+      "type": "Model brochure",
+      "title": "ATBL SERIES CNC AXLE TURNING & BURNISHING LATHE",
+      "pages": 12,
+      "size": "430 KB"
+    },
+    "rp-13-cnc-rail-planer-machine": {
+      "type": "Model brochure",
+      "title": "RP 13 CNC RAIL PLANER MACHINE",
+      "pages": 13,
+      "size": "438 KB"
+    },
+    "bg-70-cnc-bogie-machining-center": {
+      "type": "Model brochure",
+      "title": "BG 70 CNC BOGIE MACHINING CENTER",
+      "pages": 14,
+      "size": "503 KB"
+    },
+    "ap-series": {
+      "type": "Model brochure",
+      "title": "AP SERIES",
+      "pages": 12,
+      "size": "452 KB"
+    },
+    "fp-series": {
+      "type": "Model brochure",
+      "title": "FP SERIES",
+      "pages": 12,
+      "size": "440 KB"
+    },
+    "mt-series": {
+      "type": "Model brochure",
+      "title": "MT SERIES",
+      "pages": 12,
+      "size": "444 KB"
+    }
+  },
+  "models": {
+    "m0-0-0-0-0": "cnc-vtl-1000",
+    "m0-0-0-1-0": "cnc-vtl-1500",
+    "m0-0-0-2-0": "cnc-vtl-2000",
+    "m0-0-0-3-0": "cnc-vtl-2500",
+    "m0-0-0-4-0": "cnc-vtl-3000",
+    "m0-0-0-5-0": "cnc-vtl-4000",
+    "m0-0-0-6-0": "cnc-vtl-5000",
+    "m0-0-0-7-0": "cnc-vtl-6000",
+    "m0-0-1-0-0": "vtl-1000",
+    "m0-0-1-1-0": "vtl-1500",
+    "m0-0-1-2-0": "vtl-2000",
+    "m0-0-1-3-0": "vtl-2500",
+    "m0-0-1-4-0": "vtl-3000",
+    "m0-0-1-5-0": "vtl-4000",
+    "m0-0-1-6-0": "vtl-5000",
+    "m0-0-1-7-0": "vtl-6000",
+    "m0-0-2-0-0": "cnc-vtl-600",
+    "m0-0-2-1-0": "cnc-vtl-800",
+    "m0-0-2-2-0": "cnc-vtl-1000-2",
+    "m0-0-2-3-0": "cnc-vtl-1250",
+    "m0-0-3-0-0": "vtl-8000-vtl-20000",
+    "m0-0-3-0-1": "vtl-8000-vtl-20000",
+    "m0-0-3-0-2": "vtl-8000-vtl-20000",
+    "m0-0-3-0-3": "vtl-8000-vtl-20000",
+    "m0-0-3-1-0": "cnc-vtl-8000-vtl-20000",
+    "m0-0-3-1-1": "cnc-vtl-8000-vtl-20000",
+    "m0-1-0-0-0": "cfl-1000",
+    "m0-1-0-1-0": "cfl-1500",
+    "m0-1-0-2-0": "cfl-2000",
+    "m0-1-0-3-0": "cfl-2500",
+    "m0-1-1-0-0": "sl-1000",
+    "m0-1-1-1-0": "sl-1500",
+    "m0-1-1-2-0": "sl-2000",
+    "m0-1-1-3-0": "sl-2500",
+    "m0-2-0-0-0": "cnc-fl-series",
+    "m0-2-0-0-1": "cnc-fl-series",
+    "m0-3-0-0-0": "rt-series",
+    "m0-3-0-0-1": "rt-series",
+    "m0-3-0-0-2": "rt-series",
+    "m0-4-0-0-0": "ol-series",
+    "m0-4-0-0-1": "ol-series",
+    "m0-4-0-0-2": "ol-series",
+    "m1-0-0-0-0": "dm-40",
+    "m1-0-0-1-0": "dm-60",
+    "m1-0-0-2-0": "dm-80",
+    "m1-0-0-3-0": "dm-100",
+    "m1-0-0-4-0": "dm-150",
+    "m1-0-1-0-0": "fdm-40",
+    "m1-0-1-1-0": "fdm-60",
+    "m1-0-1-2-0": "fdm-80",
+    "m1-0-1-3-0": "fdm-100",
+    "m1-0-1-4-0": "fdm-150",
+    "m1-1-0-0-0": "gm-40",
+    "m1-1-0-1-0": "gm-60",
+    "m1-1-0-2-0": "gm-80",
+    "m1-1-0-3-0": "gm-100",
+    "m1-1-0-4-0": "gm-200",
+    "m1-1-0-5-0": "gm-300",
+    "m1-1-1-0-0": "fgm-40",
+    "m1-1-1-1-0": "fgm-60",
+    "m1-1-1-2-0": "fgm-80",
+    "m1-1-1-3-0": "fgm-100",
+    "m1-1-1-4-0": "fgm-200",
+    "m1-1-1-5-0": "fgm-300",
+    "m1-1-2-0-0": "gtr-series",
+    "m1-1-2-0-1": "gtr-series",
+    "m1-1-2-0-2": "gtr-series",
+    "m1-1-2-0-3": "gtr-series",
+    "m1-2-0-0-0": "cnc-horizontal-bed-milling-machines",
+    "m1-2-0-0-1": "cnc-horizontal-bed-milling-machines",
+    "m1-2-0-0-2": "cnc-horizontal-bed-milling-machines",
+    "m1-2-1-0-0": "cnc-travelling-column-machining-centers",
+    "m1-2-1-0-1": "cnc-travelling-column-machining-centers",
+    "m1-2-1-0-2": "cnc-travelling-column-machining-centers",
+    "m1-2-1-0-3": "cnc-travelling-column-machining-centers",
+    "m1-2-2-0-0": "cnc-hmc-65-horizontal-machining-center",
+    "m1-2-2-1-0": "cnc-hmc-80-horizontal-machining-center",
+    "m1-2-3-0-0": "cnc-vmc-1600",
+    "m1-2-3-1-0": "cnc-vmc-2000",
+    "m1-2-3-2-0": "cnc-vmc-2400",
+    "m2-0-0-0-0": "cnc-hbm-110",
+    "m2-0-0-1-0": "cnc-hbm-130",
+    "m2-0-0-2-0": "cnc-hbm-160",
+    "m2-0-0-3-0": "cnc-hbm-200",
+    "m2-1-0-0-0": "cnc-fb-110",
+    "m2-1-0-1-0": "cnc-fb-130",
+    "m2-1-0-2-0": "cnc-fb-160",
+    "m2-1-0-3-0": "cnc-fb-200",
+    "m2-2-0-0-0": "db-series-cnc-duplex-boring-machine",
+    "m2-2-0-0-1": "db-series-cnc-duplex-boring-machine",
+    "m2-2-0-0-2": "db-series-cnc-duplex-boring-machine",
+    "m3-0-0-0-0": "cnc-vtm-1000",
+    "m3-0-0-1-0": "cnc-vtm-1500",
+    "m3-0-0-2-0": "cnc-vtm-2000",
+    "m3-0-0-3-0": "cnc-vtm-2500",
+    "m3-0-0-4-0": "cnc-vtm-3000",
+    "m3-0-0-5-0": "cnc-vtm-4000",
+    "m3-0-0-6-0": "cnc-vtm-5000",
+    "m3-0-0-7-0": "cnc-vtm-6000",
+    "m3-0-1-0-0": "cnc-vtm-600",
+    "m3-0-1-1-0": "cnc-vtm-800",
+    "m3-0-1-2-0": "cnc-vtm-1000-2",
+    "m3-0-1-3-0": "cnc-vtm-1250",
+    "m3-1-0-0-0": "sltm-1000",
+    "m3-1-0-1-0": "sltm-1500",
+    "m3-1-0-2-0": "sltm-2000",
+    "m3-1-0-3-0": "sltm-2500",
+    "m3-1-1-0-0": "cltm-series-cnc-flat-bed-turn-mill-machine",
+    "m3-1-1-0-1": "cltm-series-cnc-flat-bed-turn-mill-machine",
+    "m3-1-1-0-2": "cltm-series-cnc-flat-bed-turn-mill-machine",
+    "m3-1-1-0-3": "cltm-series-cnc-flat-bed-turn-mill-machine",
+    "m4-0-0-0-0": "cnc-surface-wheel-lathes",
+    "m4-0-0-0-1": "cnc-surface-wheel-lathes",
+    "m4-0-0-0-2": "cnc-surface-wheel-lathes",
+    "m4-0-0-0-3": "cnc-surface-wheel-lathes",
+    "m4-0-1-0-0": "cnc-portal-wheel-lathe",
+    "m4-0-2-0-0": "uwl-series-cnc-underfloor-wheel-lathe",
+    "m4-0-3-0-0": "cnc-vtl-1300-1400-vertical-turning-lathe",
+    "m4-0-3-1-0": "cnc-vtl-1500-vertical-turning-lathe",
+    "m4-0-3-2-0": "cnc-vtm-1500-vertical-turn-mill-machine",
+    "m4-1-0-0-0": "atl-series-cnc-axle-turning-lathe",
+    "m4-1-1-0-0": "atbl-series-cnc-axle-turning-burnishing-lathe",
+    "m4-2-0-0-0": "rp-13-cnc-rail-planer-machine",
+    "m4-3-0-0-0": "bg-70-cnc-bogie-machining-center",
+    "m5-0-0-0-0": "ap-series",
+    "m5-0-1-0-0": "fp-series",
+    "m5-0-2-0-0": "mt-series"
+  },
+  "families": {
+    "f0-0-0": "cnc-ram-type-vertical-turning-lathes-catalogue",
+    "f0-0-1": "conventional-vertical-turning-lathes-catalogue",
+    "f0-0-2": "cnc-turret-vertical-turning-lathes-catalogue",
+    "f0-0-3": "large-capacity-vertical-turning-lathes-catalogue",
+    "f0-1-0": "cnc-flat-bed-lathes-catalogue",
+    "f0-1-1": "cnc-slant-bed-lathes-catalogue",
+    "f0-2-0": "cnc-facing-lathes-catalogue",
+    "f1-0-0": "3-axis-double-column-milling-machines-catalogue",
+    "f1-0-1": "5-axis-cnc-double-column-milling-machine-catalogue",
+    "f1-1-0": "3-axis-cnc-gantry-milling-machines-catalogue",
+    "f1-1-1": "5-axis-cnc-gantry-milling-machines-catalogue",
+    "f1-2-2": "cnc-horizontal-machining-centers-catalogue",
+    "f1-2-3": "cnc-vertical-machining-centers-catalogue",
+    "f2-0-0": "cnc-horizontal-boring-machines-catalogue",
+    "f2-1-0": "cnc-floor-boring-machines-catalogue",
+    "f3-0-0": "ram-type-vertical-turn-mill-machines-catalogue",
+    "f3-0-1": "turret-type-vertical-turn-mill-machines-catalogue",
+    "f3-1-0": "cnc-slant-bed-turn-mill-machines-catalogue",
+    "f3-1-1": "cnc-flat-bed-turn-mill-machines-catalogue"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "m0-0-0-0-0": ["Horizontal travel"],
+  "m0-0-0-1-0": ["Horizontal travel"],
+  "m0-0-0-2-0": ["Horizontal travel"],
+  "m0-0-0-3-0": ["Horizontal travel"],
+  "m0-0-0-4-0": ["Horizontal travel"],
+  "m0-0-0-5-0": ["Horizontal travel"],
+  "m0-0-0-6-0": ["Horizontal travel"],
+  "m0-0-0-7-0": ["Horizontal travel"],
+  "m1-1-2-0-0": [
+    "X Axis Travel",
+    "Rotary Table Diameter",
+    "Rotary Table Load Capacity",
+    "Main Motor Power",
+    "CNC Controller"
+  ],
+  "m1-1-2-0-1": [
+    "Table Size",
+    "X Axis Travel",
+    "Rotary Table Diameter",
+    "Rotary Table Load Capacity",
+    "Main Motor Power",
+    "CNC Controller"
+  ],
+  "m1-1-2-0-2": [
+    "Table Size",
+    "X Axis Travel",
+    "Rotary Table Diameter",
+    "Rotary Table Load Capacity",
+    "Main Motor Power",
+    "CNC Controller"
+  ],
+  "m1-1-2-0-3": ["Table Size", "X Axis Travel", "Rotary Table Load Capacity", "Main Motor Power", "CNC Controller"],
+  "m1-2-0-0-0": [
+    "Table Size",
+    "X Axis Travel",
+    "Table Load Capacity",
+    "Spindle Speed",
+    "Main Motor Power",
+    "CNC Controller"
+  ],
+  "m2-2-0-0-0": [
+    "Table Load Capacity",
+    "Distance Between Spindles",
+    "X Axis Travel",
+    "Main Motor Power",
+    "CNC Controller"
+  ],
+  "m2-2-0-0-1": [
+    "Table Load Capacity",
+    "Distance Between Spindles",
+    "X Axis Travel",
+    "Main Motor Power",
+    "CNC Controller"
+  ],
+  "m2-2-0-0-2": [
+    "Table Load Capacity",
+    "Distance Between Spindles",
+    "X Axis Travel",
+    "Main Motor Power",
+    "CNC Controller"
+  ],
+  "m3-1-1-0-3": ["Spindle Speed Range", "Main Motor Power", "C Axis", "CNC Controller"],
+  "m1-2-0-0-1": [
+    "Table Size",
+    "X Axis Travel",
+    "Table Load Capacity",
+    "Spindle Speed",
+    "Main Motor Power",
+    "CNC Controller"
+  ],
+  "m1-2-0-0-2": [
+    "Table Size",
+    "X Axis Travel",
+    "Table Load Capacity",
+    "Spindle Speed",
+    "Main Motor Power",
+    "CNC Controller"
+  ],
+  "m1-2-1-0-0": [
+    "Table Size",
+    "X Axis Travel",
+    "Table Load Capacity",
+    "Spindle Speed",
+    "Main Motor Power",
+    "CNC Controller"
+  ],
+  "m1-2-1-0-1": [
+    "Table Size",
+    "X Axis Travel",
+    "Table Load Capacity",
+    "Spindle Speed",
+    "Main Motor Power",
+    "CNC Controller"
+  ],
+  "m1-2-1-0-2": [
+    "Table Size",
+    "X Axis Travel",
+    "Table Load Capacity",
+    "Spindle Speed",
+    "Main Motor Power",
+    "CNC Controller"
+  ],
+  "m1-2-1-0-3": [
+    "Table Size",
+    "X Axis Travel",
+    "Table Load Capacity",
+    "Spindle Speed",
+    "Main Motor Power",
+    "CNC Controller"
+  ],
+  "m0-0-3-0-0": ["Max Working Height"],
+  "m0-0-3-0-1": ["Max Working Height"],
+  "m0-0-3-0-2": ["Max Working Height"],
+  "m0-0-3-0-3": ["Max Working Height"],
+  "m0-0-3-1-0": ["Main Motor Power", "Table Speed Range"],
+  "m0-0-3-1-1": [
+    "Max Turning Diameter",
+    "Table Diameter",
+    "Max Working Height",
+    "Max Job Load",
+    "Main Motor Power",
+    "Table Speed Range"
+  ],
+  "m0-1-0-2-0": ["Servo Motor"],
+  "m1-0-1-1-0": ["C Axis Travel"],
+  "m1-0-1-2-0": ["C Axis Travel"],
+  "m1-0-1-3-0": ["C Axis Travel"],
+  "m1-0-1-4-0": ["C Axis Travel", "Rotary Repeatability"],
+  "m1-1-1-0-0": ["Spindle Motor"],
+  "m2-1-0-0-0": ["W Axis Spindle Stroke", "Z Axis Ram Travel", "W Axis Spindle Travel"],
+  "m2-1-0-1-0": ["W Axis Spindle Stroke", "Z Axis Ram Travel", "W Axis Spindle Travel"],
+  "m2-1-0-2-0": ["W Axis Spindle Stroke", "Z Axis Ram Travel", "W Axis Spindle Travel"],
+  "m2-1-0-3-0": ["W Axis Spindle Stroke", "Z Axis Ram Travel", "W Axis Spindle Travel"],
+  "m3-1-1-0-0": ["Main Motor Power", "C Axis", "CNC Controller"],
+  "m3-1-1-0-1": ["Main Motor Power", "C Axis", "CNC Controller"],
+  "m3-1-1-0-2": ["Main Motor Power", "C Axis", "CNC Controller"],
+  "m4-0-0-0-0": ["Surface Finish"],
+  "m4-0-0-0-1": ["Surface Finish"],
+  "m4-0-0-0-2": ["Surface Finish"],
+  "m4-0-0-0-3": ["Surface Finish"],
+  "m4-0-2-0-0": ["Brake Disc Machining Range"],
+  "m4-0-3-0-0": ["Machine Type", "Chuck Diameter", "Application", "Machining Capability", "Optional Functions"],
+  "m5-0-0-0-0": ["Material Grades", "Custom Sizes"],
+  "m5-0-1-0-0": ["Product Type", "Material Grades", "Construction Options", "Custom Sizes"],
+  "m5-0-2-0-0": ["Material Grades", "Custom Sizes"]
+}

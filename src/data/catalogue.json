@@ -1,0 +1,1835 @@
+{
+  "divisions": [
+    {
+      "id": "d0",
+      "name": "Turning Machines",
+      "href": "/products/machines/turning-machines/"
+    },
+    {
+      "id": "d1",
+      "name": "Milling Machines",
+      "href": "/products/machines/milling-machines/"
+    },
+    {
+      "id": "d2",
+      "name": "Boring Machines",
+      "href": "/products/machines/boring-machines/"
+    },
+    {
+      "id": "d3",
+      "name": "Turn Mill Machines",
+      "href": "/products/machines/turn-mill-machines/"
+    },
+    {
+      "id": "d4",
+      "name": "Railway Machines",
+      "href": "/products/machines/railway-machines/"
+    },
+    {
+      "id": "d5",
+      "name": "Industrial Castings",
+      "href": "/products/machines/ci-castings/"
+    }
+  ],
+  "categories": [
+    {
+      "id": "c0-0",
+      "name": "Vertical Turning Lathes",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/",
+      "divisionId": "d0"
+    },
+    {
+      "id": "c0-1",
+      "name": "Horizontal Turning Lathes",
+      "href": "/products/machines/turning-machines/horizontal-turning-lathes/",
+      "divisionId": "d0"
+    },
+    {
+      "id": "c0-2",
+      "name": "Facing Lathes",
+      "href": "/products/machines/turning-machines/facing-lathes/",
+      "divisionId": "d0"
+    },
+    {
+      "id": "c0-3",
+      "name": "Roll Turning Lathes",
+      "href": "/products/machines/turning-machines/roll-turning-lathes/",
+      "divisionId": "d0"
+    },
+    {
+      "id": "c0-4",
+      "name": "Oil Country Lathes",
+      "href": "/products/machines/turning-machines/oil-country-lathes/",
+      "divisionId": "d0"
+    },
+    {
+      "id": "c1-0",
+      "name": "Double Column Milling Machines",
+      "href": "/products/machines/milling-machines/double-column-milling-machines/",
+      "divisionId": "d1"
+    },
+    {
+      "id": "c1-1",
+      "name": "Gantry Milling Machines",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/",
+      "divisionId": "d1"
+    },
+    {
+      "id": "c1-2",
+      "name": "CNC Machining Centers",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/",
+      "divisionId": "d1"
+    },
+    {
+      "id": "c2-0",
+      "name": "Horizontal Boring Machines",
+      "href": "/products/machines/boring-machines/horizontal-boring-machines/",
+      "divisionId": "d2"
+    },
+    {
+      "id": "c2-1",
+      "name": "Floor Boring Machines",
+      "href": "/products/machines/boring-machines/floor-boring-machines/",
+      "divisionId": "d2"
+    },
+    {
+      "id": "c2-2",
+      "name": "Duplex Boring Machines",
+      "href": "/products/machines/boring-machines/duplex-boring-machines/",
+      "divisionId": "d2"
+    },
+    {
+      "id": "c3-0",
+      "name": "Vertical Turn Mill Machines",
+      "href": "/products/machines/turn-mill-machines/vertical-turn-mill-machines/",
+      "divisionId": "d3"
+    },
+    {
+      "id": "c3-1",
+      "name": "Horizontal Turn Mill Machines",
+      "href": "/products/machines/turn-mill-machines/horizontal-turn-mill-machines/",
+      "divisionId": "d3"
+    },
+    {
+      "id": "c4-0",
+      "name": "Wheel Machining Machines",
+      "href": "/products/machines/railway-machines/wheel-machining-machines/",
+      "divisionId": "d4"
+    },
+    {
+      "id": "c4-1",
+      "name": "Axle Machining Machines",
+      "href": "/products/machines/railway-machines/axle-machining-machines/",
+      "divisionId": "d4"
+    },
+    {
+      "id": "c4-2",
+      "name": "Track Maintenance Machines",
+      "href": "/products/machines/railway-machines/track-maintenance-machines/",
+      "divisionId": "d4"
+    },
+    {
+      "id": "c4-3",
+      "name": "Bogie Machining Machines",
+      "href": "/products/machines/railway-machines/bogie-machining-machines/",
+      "divisionId": "d4"
+    },
+    {
+      "id": "c5-0",
+      "name": "Cast Iron Plates",
+      "href": "/products/machines/ci-castings/cast-iron-plates/",
+      "divisionId": "d5"
+    }
+  ],
+  "families": [
+    {
+      "id": "f0-0-0",
+      "name": "CNC Ram Type Vertical Turning Lathes",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/cnc-ram-type-vertical-turning/",
+      "divisionId": "d0",
+      "categoryId": "c0-0"
+    },
+    {
+      "id": "f0-0-1",
+      "name": "Conventional Vertical Turning Lathes",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/conventional-vertical/",
+      "divisionId": "d0",
+      "categoryId": "c0-0"
+    },
+    {
+      "id": "f0-0-2",
+      "name": "CNC Turret Vertical Turning Lathes",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/cnc-turret-vertical-turning-lathes/",
+      "divisionId": "d0",
+      "categoryId": "c0-0"
+    },
+    {
+      "id": "f0-0-3",
+      "name": "Large Capacity Vertical Turning Lathes",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/large-capacity-vertical-turning-lathes/",
+      "divisionId": "d0",
+      "categoryId": "c0-0"
+    },
+    {
+      "id": "f0-1-0",
+      "name": "CNC Flat Bed Lathes",
+      "href": "/products/machines/turning-machines/horizontal-turning-lathes/cnc-flat-bed-lathes/",
+      "divisionId": "d0",
+      "categoryId": "c0-1"
+    },
+    {
+      "id": "f0-1-1",
+      "name": "CNC Slant Bed Lathes",
+      "href": "/products/machines/turning-machines/horizontal-turning-lathes/cnc-slant-bed-lathes/",
+      "divisionId": "d0",
+      "categoryId": "c0-1"
+    },
+    {
+      "id": "f0-2-0",
+      "name": "CNC Facing Lathes",
+      "href": "/products/machines/turning-machines/facing-lathes/cnc-facing-lathes/",
+      "divisionId": "d0",
+      "categoryId": "c0-2"
+    },
+    {
+      "id": "f0-3-0",
+      "name": "CNC Roll Turning Lathes",
+      "href": "/products/machines/turning-machines/roll-turning-lathes/cnc-roll-turning-lathes/",
+      "divisionId": "d0",
+      "categoryId": "c0-3"
+    },
+    {
+      "id": "f0-4-0",
+      "name": "CNC Oil Country Lathes",
+      "href": "/products/machines/turning-machines/oil-country-lathes/cnc-oil-country-lathes/",
+      "divisionId": "d0",
+      "categoryId": "c0-4"
+    },
+    {
+      "id": "f1-0-0",
+      "name": "3-Axis Double Column Milling Machines",
+      "href": "/products/machines/milling-machines/double-column-milling-machines/3-axis-double-column-milling-machines/",
+      "divisionId": "d1",
+      "categoryId": "c1-0"
+    },
+    {
+      "id": "f1-0-1",
+      "name": "5-Axis Double Column Milling Machines",
+      "href": "/products/machines/milling-machines/double-column-milling-machines/5-axis-double-column-milling-machines/",
+      "divisionId": "d1",
+      "categoryId": "c1-0"
+    },
+    {
+      "id": "f1-1-0",
+      "name": "3-Axis CNC Gantry Milling Machines",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/3-axis-cnc-gantry-milling-machines/",
+      "divisionId": "d1",
+      "categoryId": "c1-1"
+    },
+    {
+      "id": "f1-1-1",
+      "name": "5-Axis CNC Gantry Milling Machines",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/5-axis-cnc-gantry-milling-machines/",
+      "divisionId": "d1",
+      "categoryId": "c1-1"
+    },
+    {
+      "id": "f1-1-2",
+      "name": "CNC Gantry Machining Centers with Rotary Table",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/cnc-gantry-machining-centers-with-rotary-table/",
+      "divisionId": "d1",
+      "categoryId": "c1-1"
+    },
+    {
+      "id": "f1-2-0",
+      "name": "CNC Horizontal Bed Milling Machines",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-horizontal-bed-milling-machines/",
+      "divisionId": "d1",
+      "categoryId": "c1-2"
+    },
+    {
+      "id": "f1-2-1",
+      "name": "CNC Travelling Column Machining Centers",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-travelling-column-machining-centers/",
+      "divisionId": "d1",
+      "categoryId": "c1-2"
+    },
+    {
+      "id": "f1-2-2",
+      "name": "CNC Horizontal Machining Centers",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-horizontal-machining-centers/",
+      "divisionId": "d1",
+      "categoryId": "c1-2"
+    },
+    {
+      "id": "f1-2-3",
+      "name": "CNC Vertical Machining Centers",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-vertical-machining-centers/",
+      "divisionId": "d1",
+      "categoryId": "c1-2"
+    },
+    {
+      "id": "f2-0-0",
+      "name": "CNC Horizontal Boring Machines",
+      "href": "/products/machines/boring-machines/horizontal-boring-machines/cnc-horizontal-boring-machines/",
+      "divisionId": "d2",
+      "categoryId": "c2-0"
+    },
+    {
+      "id": "f2-1-0",
+      "name": "CNC Floor Boring Machines",
+      "href": "/products/machines/boring-machines/floor-boring-machines/cnc-floor-boring-machines/",
+      "divisionId": "d2",
+      "categoryId": "c2-1"
+    },
+    {
+      "id": "f2-2-0",
+      "name": "CNC Duplex Boring Machines",
+      "href": "/products/machines/boring-machines/duplex-boring-machines/cnc-duplex-boring-machines/",
+      "divisionId": "d2",
+      "categoryId": "c2-2"
+    },
+    {
+      "id": "f3-0-0",
+      "name": "Ram Type Vertical Turn Mill Machines",
+      "href": "/products/machines/turn-mill-machines/vertical-turn-mill-machines/ram-type-vertical-turn-mill-machines/",
+      "divisionId": "d3",
+      "categoryId": "c3-0"
+    },
+    {
+      "id": "f3-0-1",
+      "name": "Turret Type Vertical Turn Mill Machines",
+      "href": "/products/machines/turn-mill-machines/vertical-turn-mill-machines/turret-type-vertical-turn-mill-machines/",
+      "divisionId": "d3",
+      "categoryId": "c3-0"
+    },
+    {
+      "id": "f3-1-0",
+      "name": "CNC Slant Bed Turn Mill Machines",
+      "href": "/products/machines/turn-mill-machines/horizontal-turn-mill-machines/cnc-slant-bed-turn-mill-machines/",
+      "divisionId": "d3",
+      "categoryId": "c3-1"
+    },
+    {
+      "id": "f3-1-1",
+      "name": "CNC Flat Bed Turn Mill Machines",
+      "href": "/products/machines/turn-mill-machines/horizontal-turn-mill-machines/cnc-flat-bed-turn-mill-machines/",
+      "divisionId": "d3",
+      "categoryId": "c3-1"
+    },
+    {
+      "id": "f4-0-0",
+      "name": "CNC Surface Wheel Lathes",
+      "href": "/products/machines/railway-machines/wheel-machining-machines/cnc-surface-wheel-lathes/",
+      "divisionId": "d4",
+      "categoryId": "c4-0"
+    },
+    {
+      "id": "f4-0-1",
+      "name": "CNC Portal Wheel Lathes",
+      "href": "/products/machines/railway-machines/wheel-machining-machines/cnc-portal-wheel-lathes/",
+      "divisionId": "d4",
+      "categoryId": "c4-0"
+    },
+    {
+      "id": "f4-0-2",
+      "name": "CNC Underfloor Wheel Lathes",
+      "href": "/products/machines/railway-machines/wheel-machining-machines/cnc-underfloor-wheel-lathes/",
+      "divisionId": "d4",
+      "categoryId": "c4-0"
+    },
+    {
+      "id": "f4-0-3",
+      "name": "Wheel Turning Machines",
+      "href": "/products/machines/railway-machines/wheel-machining-machines/wheel-turning-machines/",
+      "divisionId": "d4",
+      "categoryId": "c4-0"
+    },
+    {
+      "id": "f4-1-0",
+      "name": "CNC Axle Turning Machines",
+      "href": "/products/machines/railway-machines/axle-machining-machines/cnc-axle-turning-machines/",
+      "divisionId": "d4",
+      "categoryId": "c4-1"
+    },
+    {
+      "id": "f4-1-1",
+      "name": "CNC Axle Burnishing Machines",
+      "href": "/products/machines/railway-machines/axle-machining-machines/cnc-axle-burnishing-machines/",
+      "divisionId": "d4",
+      "categoryId": "c4-1"
+    },
+    {
+      "id": "f4-2-0",
+      "name": "CNC Rail Planer Machines",
+      "href": "/products/machines/railway-machines/track-maintenance-machines/cnc-rail-planer-machines/",
+      "divisionId": "d4",
+      "categoryId": "c4-2"
+    },
+    {
+      "id": "f4-3-0",
+      "name": "CNC Bogie Machining Centers",
+      "href": "/products/machines/railway-machines/bogie-machining-machines/cnc-bogie-machining-centers/",
+      "divisionId": "d4",
+      "categoryId": "c4-3"
+    },
+    {
+      "id": "f5-0-0",
+      "name": "Cast Iron Angle Plates",
+      "href": "/products/machines/ci-castings/cast-iron-plates/angle-plate-series/",
+      "divisionId": "d5",
+      "categoryId": "c5-0"
+    },
+    {
+      "id": "f5-0-1",
+      "name": "Cast Iron Floor Plates",
+      "href": "/products/machines/ci-castings/cast-iron-plates/floor-plate-series/",
+      "divisionId": "d5",
+      "categoryId": "c5-0"
+    },
+    {
+      "id": "f5-0-2",
+      "name": "Cast Iron Marking & Layout Tables",
+      "href": "/products/machines/ci-castings/cast-iron-plates/marking-table-series/",
+      "divisionId": "d5",
+      "categoryId": "c5-0"
+    }
+  ],
+  "models": [
+    {
+      "id": "m0-0-0-0-0",
+      "code": "CNC VTL 1000",
+      "title": "Ram Type Vertical Turning Lathe",
+      "familyId": "f0-0-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/cnc-ram-type-vertical-turning/cnc-vtl-1000/",
+      "image": "/images/machines/cnc-vtl-1000.jpg",
+      "photo": "/images/catalogue/cnc-vtl-1000.webp",
+      "photoNote": "CNC VTL 1000 · Catalogue image"
+    },
+    {
+      "id": "m0-0-0-1-0",
+      "code": "CNC VTL 1500",
+      "title": "Ram Type Vertical Turning Lathe",
+      "familyId": "f0-0-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/cnc-ram-type-vertical-turning/cnc-vtl-1500/",
+      "image": "/images/machines/cnc-vtl-1500.jpg",
+      "photo": "/images/catalogue/cnc-vtl-1500.webp",
+      "photoNote": "CNC VTL 1500 · Catalogue image"
+    },
+    {
+      "id": "m0-0-0-2-0",
+      "code": "CNC VTL 2000",
+      "title": "Ram Type Vertical Turning Lathe",
+      "familyId": "f0-0-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/cnc-ram-type-vertical-turning/cnc-vtl-2000/",
+      "image": "/images/machines/cnc-vtl-2000.jpg",
+      "photo": "/images/catalogue/cnc-vtl-2000.webp",
+      "photoNote": "CNC VTL 2000 · Catalogue image"
+    },
+    {
+      "id": "m0-0-0-3-0",
+      "code": "CNC VTL 2500",
+      "title": "Ram Type Vertical Turning Lathe",
+      "familyId": "f0-0-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/cnc-ram-type-vertical-turning/cnc-vtl-2500/",
+      "image": "/images/machines/cnc-vtl-2500.jpg",
+      "photo": "/images/catalogue/cnc-vtl-2500.webp",
+      "photoNote": "CNC VTL 2500 · Catalogue image"
+    },
+    {
+      "id": "m0-0-0-4-0",
+      "code": "CNC VTL 3000",
+      "title": "Ram Type Vertical Turning Lathe",
+      "familyId": "f0-0-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/cnc-ram-type-vertical-turning/cnc-vtl-3000/",
+      "image": "/images/machines/cnc-vtl-3000.jpg",
+      "photo": "/images/catalogue/cnc-vtl-3000.webp",
+      "photoNote": "CNC VTL 3000 · Catalogue image"
+    },
+    {
+      "id": "m0-0-0-5-0",
+      "code": "CNC VTL 4000",
+      "title": "Ram Type Vertical Turning Lathe",
+      "familyId": "f0-0-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/cnc-ram-type-vertical-turning/cnc-vtl-4000/",
+      "image": "/images/machines/cnc-vtl-4000.jpg",
+      "photo": "/images/catalogue/cnc-vtl-4000.webp",
+      "photoNote": "Shop floor · CNC VTL 4000"
+    },
+    {
+      "id": "m0-0-0-6-0",
+      "code": "CNC VTL 5000",
+      "title": "Ram Type Vertical Turning Lathe",
+      "familyId": "f0-0-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/cnc-ram-type-vertical-turning/cnc-vtl-5000/",
+      "image": "/images/machines/cnc-vtl-5000.jpg",
+      "photo": "/images/catalogue/cnc-vtl-5000.webp",
+      "photoNote": "Shop floor · CNC VTL 5000"
+    },
+    {
+      "id": "m0-0-0-7-0",
+      "code": "CNC VTL 6000",
+      "title": "Ram Type Vertical Turning Lathe",
+      "familyId": "f0-0-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/cnc-ram-type-vertical-turning/cnc-vtl-6000/",
+      "image": "/images/machines/cnc-vtl-6000.jpg",
+      "photo": "/images/catalogue/cnc-vtl-6000.webp",
+      "photoNote": "CNC VTL 6000 · Catalogue image"
+    },
+    {
+      "id": "m0-0-1-0-0",
+      "code": "VTL 1000",
+      "title": "Vertical Turning Lathe",
+      "familyId": "f0-0-1",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/conventional-vertical/vtl-1000/",
+      "image": "/images/machines/vtl-1000.jpg",
+      "photo": "/images/catalogue/vtl-1000.webp",
+      "photoNote": "Shop floor · VTL 1000"
+    },
+    {
+      "id": "m0-0-1-1-0",
+      "code": "VTL 1500",
+      "title": "Vertical Turning Lathe",
+      "familyId": "f0-0-1",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/conventional-vertical/vtl-1500/",
+      "image": "/images/machines/vtl-1500.jpg",
+      "photo": "/images/catalogue/vtl-1500.webp",
+      "photoNote": "Shop floor · VTL 1500"
+    },
+    {
+      "id": "m0-0-1-2-0",
+      "code": "VTL 2000",
+      "title": "Vertical Turning Lathe",
+      "familyId": "f0-0-1",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/conventional-vertical/vtl-2000/",
+      "image": "/images/machines/vtl-2000.jpg",
+      "photo": "/images/catalogue/vtl-2000.webp",
+      "photoNote": "Shop floor · VTL 2000"
+    },
+    {
+      "id": "m0-0-1-3-0",
+      "code": "VTL 2500",
+      "title": "Vertical Turning Lathe",
+      "familyId": "f0-0-1",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/conventional-vertical/vtl-2500/",
+      "image": "/images/machines/vtl-2500.jpg",
+      "caption": "Family photograph",
+      "photo": "/images/catalogue/vtl-2500.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-0-1-4-0",
+      "code": "VTL 3000",
+      "title": "Vertical Turning Lathe",
+      "familyId": "f0-0-1",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/conventional-vertical/vtl-3000/",
+      "image": "/images/machines/vtl-3000.jpg",
+      "photo": "/images/catalogue/vtl-3000.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-0-1-5-0",
+      "code": "VTL 4000",
+      "title": "Vertical Turning Lathe",
+      "familyId": "f0-0-1",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/conventional-vertical/vtl-4000/",
+      "image": "/images/machines/vtl-4000.jpg",
+      "caption": "Family photograph",
+      "photo": "/images/catalogue/vtl-4000.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-0-1-6-0",
+      "code": "VTL 5000",
+      "title": "Vertical Turning Lathe",
+      "familyId": "f0-0-1",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/conventional-vertical/vtl-5000/",
+      "image": "/images/machines/vtl-5000.jpg",
+      "caption": "Family photograph",
+      "photo": "/images/catalogue/vtl-4000.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-0-1-7-0",
+      "code": "VTL 6000",
+      "title": "Vertical Turning Lathe",
+      "familyId": "f0-0-1",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/conventional-vertical/vtl-6000/",
+      "image": "/images/machines/vtl-6000.jpg",
+      "photo": "/images/catalogue/vtl-6000.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-0-2-0-0",
+      "code": "CNC VTL 600 T",
+      "title": "Turret Vertical Turning Lathe",
+      "familyId": "f0-0-2",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/cnc-turret-vertical-turning-lathes/cnc-vtl-600/",
+      "image": "/images/machines/cnc-vtl-600-t.jpg",
+      "photo": "/images/catalogue/cnc-vtl-600-t.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-0-2-1-0",
+      "code": "CNC VTL 800 T",
+      "title": "Turret Vertical Turning Lathe",
+      "familyId": "f0-0-2",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/cnc-turret-vertical-turning-lathes/cnc-vtl-800-turret/",
+      "image": "/images/machines/cnc-vtl-800-t.jpg",
+      "photo": "/images/catalogue/cnc-vtl-800-t.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-0-2-2-0",
+      "code": "CNC VTL 1000 T",
+      "title": "Turret Vertical Turning Lathe",
+      "familyId": "f0-0-2",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/cnc-turret-vertical-turning-lathes/cnc-vtl-1000-turret/",
+      "image": "/images/machines/cnc-vtl-1000-t.jpg",
+      "photo": "/images/catalogue/cnc-vtl-1000-t.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-0-2-3-0",
+      "code": "CNC VTL 1250 T",
+      "title": "Turret Vertical Turning Lathe",
+      "familyId": "f0-0-2",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/cnc-turret-vertical-turning-lathes/cnc-vtl-1250-turret/",
+      "image": "/images/machines/cnc-vtl-1250-t.jpg",
+      "photo": "/images/catalogue/cnc-vtl-1250-t.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-0-3-0-0",
+      "code": "VTL 8000",
+      "title": "VTL 8000-20000 Vertical Turning Lathe",
+      "familyId": "f0-0-3",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/large-capacity-vertical-turning-lathes/vtl-8000/",
+      "image": "/images/machines/vtl-8000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/vtl-8000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m0-0-3-0-1",
+      "code": "VTL 10000",
+      "title": "VTL 8000-20000 Vertical Turning Lathe",
+      "familyId": "f0-0-3",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/large-capacity-vertical-turning-lathes/vtl-10000/",
+      "image": "/images/machines/vtl-8000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/vtl-8000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m0-0-3-0-2",
+      "code": "VTL 15000",
+      "title": "VTL 8000-20000 Vertical Turning Lathe",
+      "familyId": "f0-0-3",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/large-capacity-vertical-turning-lathes/vtl-15000/",
+      "image": "/images/machines/vtl-8000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/vtl-8000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m0-0-3-0-3",
+      "code": "VTL 20000",
+      "title": "VTL 8000-20000 Vertical Turning Lathe",
+      "familyId": "f0-0-3",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/large-capacity-vertical-turning-lathes/vtl-20000/",
+      "image": "/images/machines/vtl-8000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/vtl-8000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m0-0-3-1-0",
+      "code": "CNC VTL 8000",
+      "title": "CNC VTL 8000-20000 Ram Type Vertical Turning Lathe",
+      "familyId": "f0-0-3",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/large-capacity-vertical-turning-lathes/cnc-vtl-8000/",
+      "image": "/images/machines/cnc-vtl-8000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/vtl-8000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m0-0-3-1-1",
+      "code": "CNC VTL 10000–20000",
+      "title": "CNC VTL 8000-20000 Ram Type Vertical Turning Lathe",
+      "familyId": "f0-0-3",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/vertical-turning-lathes/large-capacity-vertical-turning-lathes/cnc-vtl-10000-20000/",
+      "image": "/images/machines/cnc-vtl-8000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/vtl-8000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m0-1-0-0-0",
+      "code": "CFL 1000",
+      "title": "CNC Flat Bed Lathe",
+      "familyId": "f0-1-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/horizontal-turning-lathes/cnc-flat-bed-lathes/cfl-1000-cnc-flat-bed-lathe/",
+      "image": "/images/machines/cfl-1000.jpg",
+      "photo": "/images/catalogue/cfl-1000.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-1-0-1-0",
+      "code": "CFL 1500",
+      "title": "CNC Flat Bed Lathe",
+      "familyId": "f0-1-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/horizontal-turning-lathes/cnc-flat-bed-lathes/cfl-1500-cnc-flat-bed-lathe/",
+      "image": "/images/machines/cfl-1500.jpg",
+      "photo": "/images/catalogue/cfl-1500.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-1-0-2-0",
+      "code": "CFL 2000",
+      "title": "CNC Flat Bed Lathe",
+      "familyId": "f0-1-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/horizontal-turning-lathes/cnc-flat-bed-lathes/cfl-2000-cnc-flat-bed-lathe/",
+      "image": "/images/machines/cfl-2000.jpg",
+      "photo": "/images/catalogue/cfl-2000.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-1-0-3-0",
+      "code": "CFL 2500",
+      "title": "CNC Flat Bed Lathe",
+      "familyId": "f0-1-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/horizontal-turning-lathes/cnc-flat-bed-lathes/cfl-2500-cnc-flat-bed-lathe/",
+      "image": "/images/machines/cfl-2500.jpg",
+      "photo": "/images/catalogue/cfl-2500.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-1-1-0-0",
+      "code": "SL 1000",
+      "title": "CNC Slant Bed Lathe",
+      "familyId": "f0-1-1",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/horizontal-turning-lathes/cnc-slant-bed-lathes/sl-1000-cnc-slant-bed-lathe/",
+      "image": "/images/machines/sl-1000.jpg",
+      "photo": "/images/catalogue/sl-1000.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-1-1-1-0",
+      "code": "SL 1500",
+      "title": "CNC Slant Bed Lathe",
+      "familyId": "f0-1-1",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/horizontal-turning-lathes/cnc-slant-bed-lathes/sl-1500-cnc-slant-bed-lathe/",
+      "image": "/images/machines/sl-1500.jpg",
+      "photo": "/images/catalogue/sl-1500.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-1-1-2-0",
+      "code": "SL 2000",
+      "title": "CNC Slant Bed Lathe",
+      "familyId": "f0-1-1",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/horizontal-turning-lathes/cnc-slant-bed-lathes/sl-2000-cnc-slant-bed-lathe/",
+      "image": "/images/machines/sl-2000.jpg",
+      "photo": "/images/catalogue/sl-2000.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-1-1-3-0",
+      "code": "SL 2500",
+      "title": "CNC Slant Bed Lathe",
+      "familyId": "f0-1-1",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/horizontal-turning-lathes/cnc-slant-bed-lathes/sl-2500-cnc-slant-bed-lathe/",
+      "image": "/images/machines/sl-2500.jpg",
+      "photo": "/images/catalogue/sl-2500.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m0-2-0-0-0",
+      "code": "CNC FL 2000",
+      "title": "CNC Facing Lathe",
+      "familyId": "f0-2-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/facing-lathes/cnc-facing-lathes/cnc-fl-2000/",
+      "image": "/images/machines/cnc-fl-2000.jpg",
+      "caption": "Series image · CNC FL 3000 shown",
+      "photo": "/images/catalogue/cnc-fl-2000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m0-2-0-0-1",
+      "code": "CNC FL 3000",
+      "title": "CNC Facing Lathe",
+      "familyId": "f0-2-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/facing-lathes/cnc-facing-lathes/cnc-fl-3000/",
+      "image": "/images/machines/cnc-fl-2000.jpg",
+      "photo": "/images/catalogue/cnc-fl-2000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m0-3-0-0-0",
+      "code": "CNC RT 2000",
+      "title": "RT Series CNC Roll Turning Lathe",
+      "familyId": "f0-3-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/roll-turning-lathes/cnc-roll-turning-lathes/cnc-rt-2000/",
+      "image": "/images/machines/cnc-rt-2000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/cnc-rt-2000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m0-3-0-0-1",
+      "code": "CNC RT 2500",
+      "title": "RT Series CNC Roll Turning Lathe",
+      "familyId": "f0-3-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/roll-turning-lathes/cnc-roll-turning-lathes/cnc-rt-2500/",
+      "image": "/images/machines/cnc-rt-2000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/cnc-rt-2000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m0-3-0-0-2",
+      "code": "CNC RT 3000",
+      "title": "RT Series CNC Roll Turning Lathe",
+      "familyId": "f0-3-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/roll-turning-lathes/cnc-roll-turning-lathes/cnc-rt-3000/",
+      "image": "/images/machines/cnc-rt-2000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/cnc-rt-2000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m0-4-0-0-0",
+      "code": "CNC OL 2000",
+      "title": "OL Series CNC Oil Country Lathe",
+      "familyId": "f0-4-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/oil-country-lathes/cnc-oil-country-lathes/cnc-ol-2000/",
+      "image": "/images/machines/cnc-ol-2000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/cnc-ol-2000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m0-4-0-0-1",
+      "code": "CNC OL 2500",
+      "title": "OL Series CNC Oil Country Lathe",
+      "familyId": "f0-4-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/oil-country-lathes/cnc-oil-country-lathes/cnc-ol-2500/",
+      "image": "/images/machines/cnc-ol-2000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/cnc-ol-2000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m0-4-0-0-2",
+      "code": "CNC OL 3000",
+      "title": "OL Series CNC Oil Country Lathe",
+      "familyId": "f0-4-0",
+      "divisionId": "d0",
+      "href": "/products/machines/turning-machines/oil-country-lathes/cnc-oil-country-lathes/cnc-ol-3000/",
+      "image": "/images/machines/cnc-ol-2000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/cnc-ol-2000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m1-0-0-0-0",
+      "code": "DM 40",
+      "title": "Double Column Milling Machine",
+      "familyId": "f1-0-0",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/double-column-milling-machines/3-axis-double-column-milling-machines/dm-40-double-column-milling-machine/",
+      "image": "/images/machines/dm-40.jpg",
+      "photo": "/images/catalogue/dm-40.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-0-0-1-0",
+      "code": "DM 60",
+      "title": "Double Column Milling Machine",
+      "familyId": "f1-0-0",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/double-column-milling-machines/3-axis-double-column-milling-machines/dm-60-double-column-milling-machine/",
+      "image": "/images/machines/dm-60.jpg",
+      "photo": "/images/catalogue/dm-60.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-0-0-2-0",
+      "code": "DM 80",
+      "title": "Double Column Milling Machine",
+      "familyId": "f1-0-0",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/double-column-milling-machines/3-axis-double-column-milling-machines/dm-80-double-column-milling-machine/",
+      "image": "/images/machines/dm-80.jpg",
+      "photo": "/images/catalogue/dm-80.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-0-0-3-0",
+      "code": "DM 100",
+      "title": "Double Column Milling Machine",
+      "familyId": "f1-0-0",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/double-column-milling-machines/3-axis-double-column-milling-machines/dm-100-double-column-milling-machine/",
+      "image": "/images/machines/dm-100.jpg",
+      "photo": "/images/catalogue/dm-100.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-0-0-4-0",
+      "code": "DM 150",
+      "title": "Double Column Milling Machine",
+      "familyId": "f1-0-0",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/double-column-milling-machines/3-axis-double-column-milling-machines/dm-150-double-column-milling-machine/",
+      "image": "/images/machines/dm-150.jpg",
+      "photo": "/images/catalogue/dm-150.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-0-1-0-0",
+      "code": "FDM 40",
+      "title": "5-Axis Double Column Milling Machine",
+      "familyId": "f1-0-1",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/double-column-milling-machines/5-axis-double-column-milling-machines/fdm-40-5-axis-double-column-milling-machine/",
+      "image": "/images/machines/fdm-40.jpg",
+      "photo": "/images/catalogue/fdm-40.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-0-1-1-0",
+      "code": "FDM 60",
+      "title": "5-Axis Double Column Milling Machine",
+      "familyId": "f1-0-1",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/double-column-milling-machines/5-axis-double-column-milling-machines/fdm-60-5-axis-double-column-milling-machine/",
+      "image": "/images/machines/fdm-60.jpg",
+      "photo": "/images/catalogue/fdm-60.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-0-1-2-0",
+      "code": "FDM 80",
+      "title": "5-Axis Double Column Milling Machine",
+      "familyId": "f1-0-1",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/double-column-milling-machines/5-axis-double-column-milling-machines/fdm-80-5-axis-double-column-milling-machine/",
+      "image": "/images/machines/fdm-80.jpg",
+      "photo": "/images/catalogue/fdm-80.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-0-1-3-0",
+      "code": "FDM 100",
+      "title": "5-Axis Double Column Milling Machine",
+      "familyId": "f1-0-1",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/double-column-milling-machines/5-axis-double-column-milling-machines/fdm-100-5-axis-double-column-milling-machine/",
+      "image": "/images/machines/fdm-100.jpg",
+      "photo": "/images/catalogue/fdm-100.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-0-1-4-0",
+      "code": "FDM 150",
+      "title": "5-Axis Double Column Milling Machine",
+      "familyId": "f1-0-1",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/double-column-milling-machines/5-axis-double-column-milling-machines/fdm-150-5-axis-double-column-milling-machine/",
+      "image": "/images/machines/fdm-150.jpg",
+      "photo": "/images/catalogue/fdm-150.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-1-0-0-0",
+      "code": "GM 40",
+      "title": "Gantry Milling Machine",
+      "familyId": "f1-1-0",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/3-axis-cnc-gantry-milling-machines/gm-40-gantry-milling-machine/",
+      "image": "/images/machines/gm-40.jpg",
+      "photo": "/images/catalogue/gm-40.webp",
+      "photoNote": "GM 40 · Catalogue image"
+    },
+    {
+      "id": "m1-1-0-1-0",
+      "code": "GM 60",
+      "title": "Gantry Milling Machine",
+      "familyId": "f1-1-0",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/3-axis-cnc-gantry-milling-machines/gm-60-gantry-milling-machine/",
+      "image": "/images/machines/gm-60.jpg",
+      "photo": "/images/catalogue/gm-60.webp",
+      "photoNote": "GM 60 · Catalogue image"
+    },
+    {
+      "id": "m1-1-0-2-0",
+      "code": "GM 80",
+      "title": "Gantry Milling Machine",
+      "familyId": "f1-1-0",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/3-axis-cnc-gantry-milling-machines/gm-80-gantry-milling-machine/",
+      "image": "/images/machines/gm-80.jpg",
+      "photo": "/images/catalogue/gm-80.webp",
+      "photoNote": "GM 80 · Catalogue image"
+    },
+    {
+      "id": "m1-1-0-3-0",
+      "code": "GM 100",
+      "title": "Gantry Milling Machine",
+      "familyId": "f1-1-0",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/3-axis-cnc-gantry-milling-machines/gm-100-gantry-milling-machine/",
+      "image": "/images/machines/gm-100.jpg",
+      "photo": "/images/catalogue/gm-100.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-1-0-4-0",
+      "code": "GM 200",
+      "title": "Gantry Milling Machine",
+      "familyId": "f1-1-0",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/3-axis-cnc-gantry-milling-machines/gm-200-gantry-milling-machine/",
+      "image": "/images/machines/gm-200.jpg",
+      "photo": "/images/catalogue/gm-200.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-1-0-5-0",
+      "code": "GM 300",
+      "title": "Gantry Milling Machine",
+      "familyId": "f1-1-0",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/3-axis-cnc-gantry-milling-machines/gm-300-gantry-milling-machine/",
+      "image": "/images/machines/gm-300.jpg",
+      "photo": "/images/catalogue/gm-300.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-1-1-0-0",
+      "code": "FGM 40",
+      "title": "5-Axis Gantry Milling Machine",
+      "familyId": "f1-1-1",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/5-axis-cnc-gantry-milling-machines/fgm-40-5-axis-gantry-milling-machine/",
+      "image": "/images/machines/fgm-40.jpg",
+      "photo": "/images/catalogue/fgm-40.webp",
+      "photoNote": "FGM 40 · Catalogue image"
+    },
+    {
+      "id": "m1-1-1-1-0",
+      "code": "FGM 60",
+      "title": "5-Axis Gantry Milling Machine",
+      "familyId": "f1-1-1",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/5-axis-cnc-gantry-milling-machines/fgm-60-5-axis-gantry-milling-machine/",
+      "image": "/images/machines/fgm-60.jpg",
+      "photo": "/images/catalogue/fgm-60.webp",
+      "photoNote": "FGM 60 · Catalogue image"
+    },
+    {
+      "id": "m1-1-1-2-0",
+      "code": "FGM 80",
+      "title": "5-Axis Gantry Milling Machine",
+      "familyId": "f1-1-1",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/5-axis-cnc-gantry-milling-machines/fgm-80-5-axis-gantry-milling-machine/",
+      "image": "/images/machines/fgm-80.jpg",
+      "photo": "/images/catalogue/fgm-80.webp",
+      "photoNote": "FGM 80 · Catalogue image"
+    },
+    {
+      "id": "m1-1-1-3-0",
+      "code": "FGM 100",
+      "title": "5-Axis Gantry Milling Machine",
+      "familyId": "f1-1-1",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/5-axis-cnc-gantry-milling-machines/fgm-100-5-axis-gantry-milling-machine/",
+      "image": "/images/machines/fgm-100.jpg",
+      "photo": "/images/catalogue/fgm-100.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-1-1-4-0",
+      "code": "FGM 200",
+      "title": "5-Axis Gantry Milling Machine",
+      "familyId": "f1-1-1",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/5-axis-cnc-gantry-milling-machines/fgm-200-5-axis-gantry-milling-machine/",
+      "image": "/images/machines/fgm-200.jpg",
+      "photo": "/images/catalogue/fgm-200.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-1-1-5-0",
+      "code": "FGM 300",
+      "title": "5-Axis Gantry Milling Machine",
+      "familyId": "f1-1-1",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/5-axis-cnc-gantry-milling-machines/fgm-300-5-axis-gantry-milling-machine/",
+      "image": "/images/machines/fgm-300.jpg",
+      "photo": "/images/catalogue/fgm-300.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-1-2-0-0",
+      "code": "GTR 100",
+      "title": "CNC Gantry Machining Centers with Rotary Table",
+      "familyId": "f1-1-2",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/cnc-gantry-machining-centers-with-rotary-table/gtr-100/",
+      "image": "/images/machines/gtr-100.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/gtr-100.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m1-1-2-0-1",
+      "code": "GTR 150",
+      "title": "CNC Gantry Machining Centers with Rotary Table",
+      "familyId": "f1-1-2",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/cnc-gantry-machining-centers-with-rotary-table/gtr-150/",
+      "image": "/images/machines/gtr-100.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/gtr-100.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m1-1-2-0-2",
+      "code": "GTR 200",
+      "title": "CNC Gantry Machining Centers with Rotary Table",
+      "familyId": "f1-1-2",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/cnc-gantry-machining-centers-with-rotary-table/gtr-200/",
+      "image": "/images/machines/gtr-100.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/gtr-100.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m1-1-2-0-3",
+      "code": "GTR 300",
+      "title": "CNC Gantry Machining Centers with Rotary Table",
+      "familyId": "f1-1-2",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/gantry-milling-machines/cnc-gantry-machining-centers-with-rotary-table/gtr-300/",
+      "image": "/images/machines/gtr-100.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/gtr-100.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m1-2-0-0-0",
+      "code": "HM 100",
+      "title": "HM Series CNC Horizontal Bed Milling Machines",
+      "familyId": "f1-2-0",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-horizontal-bed-milling-machines/hm-100/",
+      "image": "/images/machines/hm-100.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/hm-100.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m1-2-0-0-1",
+      "code": "HM 150",
+      "title": "HM Series CNC Horizontal Bed Milling Machines",
+      "familyId": "f1-2-0",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-horizontal-bed-milling-machines/hm-150/",
+      "image": "/images/machines/hm-100.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/hm-100.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m1-2-0-0-2",
+      "code": "HM 200",
+      "title": "HM Series CNC Horizontal Bed Milling Machines",
+      "familyId": "f1-2-0",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-horizontal-bed-milling-machines/hm-200/",
+      "image": "/images/machines/hm-100.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/hm-100.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m1-2-1-0-0",
+      "code": "TCM 40",
+      "title": "TM Series CNC Travelling Column Machining Centers",
+      "familyId": "f1-2-1",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-travelling-column-machining-centers/tcm-40/",
+      "image": "/images/machines/tcm-40.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/tcm-40.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m1-2-1-0-1",
+      "code": "TCM 60",
+      "title": "TM Series CNC Travelling Column Machining Centers",
+      "familyId": "f1-2-1",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-travelling-column-machining-centers/tcm-60/",
+      "image": "/images/machines/tcm-40.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/tcm-40.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m1-2-1-0-2",
+      "code": "TCM 100",
+      "title": "TM Series CNC Travelling Column Machining Centers",
+      "familyId": "f1-2-1",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-travelling-column-machining-centers/tcm-100/",
+      "image": "/images/machines/tcm-40.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/tcm-40.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m1-2-1-0-3",
+      "code": "TCM 150",
+      "title": "TM Series CNC Travelling Column Machining Centers",
+      "familyId": "f1-2-1",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-travelling-column-machining-centers/tcm-150/",
+      "image": "/images/machines/tcm-40.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/tcm-40.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m1-2-2-0-0",
+      "code": "HMC 65",
+      "title": "CNC Horizontal Machining Center",
+      "familyId": "f1-2-2",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-horizontal-machining-centers/hmc-65-cnc-horizontal-machining-center/",
+      "image": "/images/machines/hmc-65.jpg",
+      "photo": "/images/catalogue/hmc-65.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-2-2-1-0",
+      "code": "HMC 80",
+      "title": "CNC Horizontal Machining Center",
+      "familyId": "f1-2-2",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-horizontal-machining-centers/hmc-80-cnc-horizontal-machining-center/",
+      "image": "/images/machines/hmc-80.jpg",
+      "photo": "/images/catalogue/hmc-80.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-2-3-0-0",
+      "code": "VMC 1600",
+      "title": "CNC Vertical Machining Center",
+      "familyId": "f1-2-3",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-vertical-machining-centers/vmc-1600-cnc-vertical-machining-center/",
+      "image": "/images/machines/vmc-1600.jpg",
+      "photo": "/images/catalogue/vmc-1600.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-2-3-1-0",
+      "code": "VMC 2000",
+      "title": "CNC Vertical Machining Center",
+      "familyId": "f1-2-3",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-vertical-machining-centers/vmc-2000-cnc-vertical-machining-center/",
+      "image": "/images/machines/vmc-2000.jpg",
+      "photo": "/images/catalogue/vmc-2000.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m1-2-3-2-0",
+      "code": "VMC 2400",
+      "title": "CNC Vertical Machining Center",
+      "familyId": "f1-2-3",
+      "divisionId": "d1",
+      "href": "/products/machines/milling-machines/cnc-machining-centers/cnc-vertical-machining-centers/vmc-2400-cnc-vertical-machining-center/",
+      "image": "/images/machines/vmc-2400.jpg",
+      "photo": "/images/catalogue/vmc-2400.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m2-0-0-0-0",
+      "code": "CNC HBM 110",
+      "title": "Horizontal Boring Machine",
+      "familyId": "f2-0-0",
+      "divisionId": "d2",
+      "href": "/products/machines/boring-machines/horizontal-boring-machines/cnc-horizontal-boring-machines/cnc-hbm-110-horizontal-boring-machine/",
+      "image": "/images/machines/cnc-hbm-110.jpg",
+      "photo": "/images/catalogue/cnc-hbm-110.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m2-0-0-1-0",
+      "code": "CNC HBM 130",
+      "title": "Horizontal Boring Machine",
+      "familyId": "f2-0-0",
+      "divisionId": "d2",
+      "href": "/products/machines/boring-machines/horizontal-boring-machines/cnc-horizontal-boring-machines/cnc-hbm-130-horizontal-boring-machine/",
+      "image": "/images/machines/cnc-hbm-130.jpg",
+      "photo": "/images/catalogue/cnc-hbm-130.webp",
+      "photoNote": "CNC HBM 130 · Catalogue image"
+    },
+    {
+      "id": "m2-0-0-2-0",
+      "code": "CNC HBM 160",
+      "title": "Horizontal Boring Machine",
+      "familyId": "f2-0-0",
+      "divisionId": "d2",
+      "href": "/products/machines/boring-machines/horizontal-boring-machines/cnc-horizontal-boring-machines/cnc-hbm-160-horizontal-boring-machine/",
+      "image": "/images/machines/cnc-hbm-160.jpg",
+      "photo": "/images/catalogue/cnc-hbm-160.webp",
+      "photoNote": "CNC HBM 160 · Catalogue image"
+    },
+    {
+      "id": "m2-0-0-3-0",
+      "code": "CNC HBM 200",
+      "title": "Horizontal Boring Machine",
+      "familyId": "f2-0-0",
+      "divisionId": "d2",
+      "href": "/products/machines/boring-machines/horizontal-boring-machines/cnc-horizontal-boring-machines/cnc-hbm-200-horizontal-boring-machine/",
+      "image": "/images/machines/cnc-hbm-200.jpg",
+      "photo": "/images/catalogue/cnc-hbm-200.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m2-1-0-0-0",
+      "code": "CNC FB 110",
+      "title": "Floor Boring Machine",
+      "familyId": "f2-1-0",
+      "divisionId": "d2",
+      "href": "/products/machines/boring-machines/floor-boring-machines/cnc-floor-boring-machines/cnc-fb-110-floor-boring-machine/",
+      "image": "/images/machines/cnc-fb-110.jpg",
+      "photo": "/images/catalogue/cnc-fb-110.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m2-1-0-1-0",
+      "code": "CNC FB 130",
+      "title": "Floor Boring Machine",
+      "familyId": "f2-1-0",
+      "divisionId": "d2",
+      "href": "/products/machines/boring-machines/floor-boring-machines/cnc-floor-boring-machines/cnc-fb-130-floor-boring-machine/",
+      "image": "/images/machines/cnc-fb-130.jpg",
+      "photo": "/images/catalogue/cnc-fb-130.webp",
+      "photoNote": "CNC FB 130 · Catalogue image"
+    },
+    {
+      "id": "m2-1-0-2-0",
+      "code": "CNC FB 160",
+      "title": "Floor Boring Machine",
+      "familyId": "f2-1-0",
+      "divisionId": "d2",
+      "href": "/products/machines/boring-machines/floor-boring-machines/cnc-floor-boring-machines/cnc-fb-160-floor-boring-machine/",
+      "image": "/images/machines/cnc-fb-160.jpg",
+      "photo": "/images/catalogue/cnc-fb-160.webp",
+      "photoNote": "CNC FB 160 · Catalogue image"
+    },
+    {
+      "id": "m2-1-0-3-0",
+      "code": "CNC FB 200",
+      "title": "Floor Boring Machine",
+      "familyId": "f2-1-0",
+      "divisionId": "d2",
+      "href": "/products/machines/boring-machines/floor-boring-machines/cnc-floor-boring-machines/cnc-fb-200-floor-boring-machine/",
+      "image": "/images/machines/cnc-fb-200.jpg",
+      "photo": "/images/catalogue/cnc-fb-200.webp",
+      "photoNote": "CNC FB 200 · Catalogue image"
+    },
+    {
+      "id": "m2-2-0-0-0",
+      "code": "DB 2000",
+      "title": "DB Series CNC Duplex Boring Machine",
+      "familyId": "f2-2-0",
+      "divisionId": "d2",
+      "href": "/products/machines/boring-machines/duplex-boring-machines/cnc-duplex-boring-machines/db-2000/",
+      "image": "/images/machines/db-2000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/db-2000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m2-2-0-0-1",
+      "code": "DB 3000",
+      "title": "DB Series CNC Duplex Boring Machine",
+      "familyId": "f2-2-0",
+      "divisionId": "d2",
+      "href": "/products/machines/boring-machines/duplex-boring-machines/cnc-duplex-boring-machines/db-3000/",
+      "image": "/images/machines/db-2000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/db-2000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m2-2-0-0-2",
+      "code": "DB 4000",
+      "title": "DB Series CNC Duplex Boring Machine",
+      "familyId": "f2-2-0",
+      "divisionId": "d2",
+      "href": "/products/machines/boring-machines/duplex-boring-machines/cnc-duplex-boring-machines/db-4000/",
+      "image": "/images/machines/db-2000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/db-2000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m3-0-0-0-0",
+      "code": "CNC VTM 1000",
+      "title": "Ram Type Vertical Turn Mill Machine",
+      "familyId": "f3-0-0",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/vertical-turn-mill-machines/ram-type-vertical-turn-mill-machines/cnc-vtm-1000-ram-type-vertical-turn-mill-machine/",
+      "image": "/images/machines/cnc-vtm-1000-f3-0-0.jpg",
+      "photo": "/images/catalogue/cnc-vtm-1000.webp",
+      "photoNote": "CNC VTM 1000 · Catalogue image"
+    },
+    {
+      "id": "m3-0-0-1-0",
+      "code": "CNC VTM 1500",
+      "title": "Ram Type Vertical Turn Mill Machine",
+      "familyId": "f3-0-0",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/vertical-turn-mill-machines/ram-type-vertical-turn-mill-machines/cnc-vtm-1500-ram-type-vertical-turn-mill-machine/",
+      "image": "/images/machines/cnc-vtm-1500.jpg",
+      "photo": "/images/catalogue/cnc-vtm-1500.webp",
+      "photoNote": "CNC VTM 1500 · Catalogue image"
+    },
+    {
+      "id": "m3-0-0-2-0",
+      "code": "CNC VTM 2000",
+      "title": "Ram Type Vertical Turn Mill Machine",
+      "familyId": "f3-0-0",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/vertical-turn-mill-machines/ram-type-vertical-turn-mill-machines/cnc-vtm-2000-ram-type-vertical-turn-mill-machine/",
+      "image": "/images/machines/cnc-vtm-2000.jpg",
+      "photo": "/images/catalogue/cnc-vtm-2000.webp",
+      "photoNote": "CNC VTM 2000 · Catalogue image"
+    },
+    {
+      "id": "m3-0-0-3-0",
+      "code": "CNC VTM 2500",
+      "title": "Ram Type Vertical Turn Mill Machine",
+      "familyId": "f3-0-0",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/vertical-turn-mill-machines/ram-type-vertical-turn-mill-machines/cnc-vtm-2500-ram-type-vertical-turn-mill-machine/",
+      "image": "/images/machines/cnc-vtm-2500.jpg",
+      "photo": "/images/catalogue/cnc-vtm-2500.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m3-0-0-4-0",
+      "code": "CNC VTM 3000",
+      "title": "Ram Type Vertical Turn Mill Machine",
+      "familyId": "f3-0-0",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/vertical-turn-mill-machines/ram-type-vertical-turn-mill-machines/cnc-vtm-3000-ram-type-vertical-turn-mill-machine/",
+      "image": "/images/machines/cnc-vtm-3000.jpg",
+      "photo": "/images/catalogue/cnc-vtm-3000.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m3-0-0-5-0",
+      "code": "CNC VTM 4000",
+      "title": "Ram Type Vertical Turn Mill Machine",
+      "familyId": "f3-0-0",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/vertical-turn-mill-machines/ram-type-vertical-turn-mill-machines/cnc-vtm-4000-ram-type-vertical-turn-mill-machine/",
+      "image": "/images/machines/cnc-vtm-4000.jpg",
+      "photo": "/images/catalogue/cnc-vtm-4000.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m3-0-0-6-0",
+      "code": "CNC VTM 5000",
+      "title": "Ram Type Vertical Turn Mill Machine",
+      "familyId": "f3-0-0",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/vertical-turn-mill-machines/ram-type-vertical-turn-mill-machines/cnc-vtm-5000-ram-type-vertical-turn-mill-machine/",
+      "image": "/images/machines/cnc-vtm-5000.jpg",
+      "photo": "/images/catalogue/cnc-vtm-5000.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m3-0-0-7-0",
+      "code": "CNC VTM 6000",
+      "title": "Ram Type Vertical Turn Mill Machine",
+      "familyId": "f3-0-0",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/vertical-turn-mill-machines/ram-type-vertical-turn-mill-machines/cnc-vtm-6000-ram-type-vertical-turn-mill-machine/",
+      "image": "/images/machines/cnc-vtm-6000.jpg",
+      "photo": "/images/catalogue/cnc-vtm-6000.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m3-0-1-0-0",
+      "code": "CNC VTM 600",
+      "title": "Turret Type Vertical Turn Mill Machine",
+      "familyId": "f3-0-1",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/vertical-turn-mill-machines/turret-type-vertical-turn-mill-machines/cnc-vtm-600-turret-type-vertical-turn-mill-machine/",
+      "image": "/images/machines/cnc-vtm-600.jpg",
+      "photo": "/images/catalogue/cnc-vtm-600.webp",
+      "photoNote": "CNC VTM 600 · Catalogue image"
+    },
+    {
+      "id": "m3-0-1-1-0",
+      "code": "CNC VTM 800",
+      "title": "Turret Type Vertical Turn Mill Machine",
+      "familyId": "f3-0-1",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/vertical-turn-mill-machines/turret-type-vertical-turn-mill-machines/cnc-vtm-800-turret-type-vertical-turn-mill-machine/",
+      "image": "/images/machines/cnc-vtm-800.jpg",
+      "photo": "/images/catalogue/cnc-vtm-800.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m3-0-1-2-0",
+      "code": "CNC VTM 1000",
+      "title": "Turret Type Vertical Turn Mill Machine",
+      "familyId": "f3-0-1",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/vertical-turn-mill-machines/turret-type-vertical-turn-mill-machines/cnc-vtm-1000-turret-type-vertical-turn-mill-machine/",
+      "image": "/images/machines/cnc-vtm-1000-f3-0-1.jpg",
+      "photo": "/images/catalogue/cnc-vtm-1000-f3-0-1.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m3-0-1-3-0",
+      "code": "CNC VTM 1250",
+      "title": "Turret Type Vertical Turn Mill Machine",
+      "familyId": "f3-0-1",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/vertical-turn-mill-machines/turret-type-vertical-turn-mill-machines/cnc-vtm-1250-turret-type-vertical-turn-mill-machine/",
+      "image": "/images/machines/cnc-vtm-1250.jpg",
+      "photo": "/images/catalogue/cnc-vtm-1250.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m3-1-0-0-0",
+      "code": "SLTM 1000",
+      "title": "CNC Slant Bed Turn Mill Machine",
+      "familyId": "f3-1-0",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/horizontal-turn-mill-machines/cnc-slant-bed-turn-mill-machines/sltm-1000-cnc-slant-bed-turn-mill-machine/",
+      "image": "/images/machines/sltm-1000.jpg",
+      "photo": "/images/catalogue/sltm-1000.webp",
+      "photoNote": "SLTM 1000 · Catalogue image"
+    },
+    {
+      "id": "m3-1-0-1-0",
+      "code": "SLTM 1500",
+      "title": "CNC Slant Bed Turn Mill Machine",
+      "familyId": "f3-1-0",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/horizontal-turn-mill-machines/cnc-slant-bed-turn-mill-machines/sltm-1500-cnc-slant-bed-turn-mill-machine/",
+      "image": "/images/machines/sltm-1500.jpg",
+      "photo": "/images/catalogue/sltm-1500.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m3-1-0-2-0",
+      "code": "SLTM 2000",
+      "title": "CNC Slant Bed Turn Mill Machine",
+      "familyId": "f3-1-0",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/horizontal-turn-mill-machines/cnc-slant-bed-turn-mill-machines/sltm-2000-cnc-slant-bed-turn-mill-machine/",
+      "image": "/images/machines/sltm-2000.jpg",
+      "photo": "/images/catalogue/sltm-2000.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m3-1-0-3-0",
+      "code": "SLTM 2500",
+      "title": "CNC Slant Bed Turn Mill Machine",
+      "familyId": "f3-1-0",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/horizontal-turn-mill-machines/cnc-slant-bed-turn-mill-machines/sltm-2500-cnc-slant-bed-turn-mill-machine/",
+      "image": "/images/machines/sltm-2500.jpg",
+      "photo": "/images/catalogue/sltm-2500.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m3-1-1-0-0",
+      "code": "CLTM 1000",
+      "title": "CLTM Series CNC Flat Bed Turn Mill Machine",
+      "familyId": "f3-1-1",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/horizontal-turn-mill-machines/cnc-flat-bed-turn-mill-machines/cltm-1000/",
+      "image": "/images/machines/cltm-1000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/cltm-1000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m3-1-1-0-1",
+      "code": "CLTM 1500",
+      "title": "CLTM Series CNC Flat Bed Turn Mill Machine",
+      "familyId": "f3-1-1",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/horizontal-turn-mill-machines/cnc-flat-bed-turn-mill-machines/cltm-1500/",
+      "image": "/images/machines/cltm-1000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/cltm-1000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m3-1-1-0-2",
+      "code": "CLTM 2000",
+      "title": "CLTM Series CNC Flat Bed Turn Mill Machine",
+      "familyId": "f3-1-1",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/horizontal-turn-mill-machines/cnc-flat-bed-turn-mill-machines/cltm-2000/",
+      "image": "/images/machines/cltm-1000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/cltm-1000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m3-1-1-0-3",
+      "code": "CLTM 2500",
+      "title": "CLTM Series CNC Flat Bed Turn Mill Machine",
+      "familyId": "f3-1-1",
+      "divisionId": "d3",
+      "href": "/products/machines/turn-mill-machines/horizontal-turn-mill-machines/cnc-flat-bed-turn-mill-machines/cltm-2500/",
+      "image": "/images/machines/cltm-1000.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/cltm-1000.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m4-0-0-0-0",
+      "code": "SWL 22",
+      "title": "SWL Series CNC Surface Wheel Lathes",
+      "familyId": "f4-0-0",
+      "divisionId": "d4",
+      "href": "/products/machines/railway-machines/wheel-machining-machines/cnc-surface-wheel-lathes/swl-22/",
+      "image": "/images/machines/swl-22.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/swl-22.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m4-0-0-0-1",
+      "code": "SWL 37",
+      "title": "SWL Series CNC Surface Wheel Lathes",
+      "familyId": "f4-0-0",
+      "divisionId": "d4",
+      "href": "/products/machines/railway-machines/wheel-machining-machines/cnc-surface-wheel-lathes/swl-37/",
+      "image": "/images/machines/swl-22.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/swl-22.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m4-0-0-0-2",
+      "code": "SWL 45",
+      "title": "SWL Series CNC Surface Wheel Lathes",
+      "familyId": "f4-0-0",
+      "divisionId": "d4",
+      "href": "/products/machines/railway-machines/wheel-machining-machines/cnc-surface-wheel-lathes/swl-45/",
+      "image": "/images/machines/swl-22.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/swl-22.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m4-0-0-0-3",
+      "code": "SWL 55",
+      "title": "SWL Series CNC Surface Wheel Lathes",
+      "familyId": "f4-0-0",
+      "divisionId": "d4",
+      "href": "/products/machines/railway-machines/wheel-machining-machines/cnc-surface-wheel-lathes/swl-55/",
+      "image": "/images/machines/swl-22.jpg",
+      "caption": "Series photograph",
+      "photo": "/images/catalogue/swl-22.webp",
+      "photoNote": "Series reference"
+    },
+    {
+      "id": "m4-0-1-0-0",
+      "code": "PWL Series",
+      "title": "CNC Portal Wheel Lathes",
+      "familyId": "f4-0-1",
+      "divisionId": "d4",
+      "href": "/products/machines/railway-machines/wheel-machining-machines/cnc-portal-wheel-lathes/pwl-series-cnc-portal-wheel-lathes/",
+      "image": "/images/machines/pwl-series.jpg",
+      "photo": "/images/catalogue/pwl-series.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m4-0-2-0-0",
+      "code": "UWL Series",
+      "title": "CNC Underfloor Wheel Lathes",
+      "familyId": "f4-0-2",
+      "divisionId": "d4",
+      "href": "/products/machines/railway-machines/wheel-machining-machines/cnc-underfloor-wheel-lathes/uwl-series-cnc-underfloor-wheel-lathes/",
+      "image": "/images/machines/uwl-series.jpg",
+      "photo": "/images/catalogue/uwl-series.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m4-0-3-0-0",
+      "code": "CNC VTL 1300 / 1400",
+      "title": "Vertical Turning Lathe",
+      "familyId": "f4-0-3",
+      "divisionId": "d4",
+      "href": "/products/machines/railway-machines/wheel-machining-machines/wheel-turning-machines/cnc-vtl-1300-1400-vertical-turning-lathe/",
+      "image": "/images/machines/cnc-vtl-1300-1400.jpg",
+      "photo": "/images/catalogue/cnc-vtl-1300-1400.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m4-0-3-1-0",
+      "code": "CNC VTL 1500",
+      "title": "Vertical Turning Lathe",
+      "familyId": "f4-0-3",
+      "divisionId": "d4",
+      "href": "/products/machines/railway-machines/wheel-machining-machines/wheel-turning-machines/cnc-vtl-1500-vertical-turning-lathe/",
+      "image": "/images/machines/cnc-vtl-1500-f4-0-3.jpg",
+      "photo": "/images/catalogue/vtl-1500.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m4-0-3-2-0",
+      "code": "CNC VTM 1500",
+      "title": "Vertical Turn Mill Machine",
+      "familyId": "f4-0-3",
+      "divisionId": "d4",
+      "href": "/products/machines/railway-machines/wheel-machining-machines/wheel-turning-machines/cnc-vtm-1500-vertical-turn-mill-machine/",
+      "image": "/images/machines/cnc-vtm-1500-f4-0-3.jpg",
+      "photo": "/images/catalogue/cnc-vtm-1500-f4-0-3.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m4-1-0-0-0",
+      "code": "ATL Series",
+      "title": "CNC Axle Turning Lathe",
+      "familyId": "f4-1-0",
+      "divisionId": "d4",
+      "href": "/products/machines/railway-machines/axle-machining-machines/cnc-axle-turning-machines/atl-series-cnc-axle-turning-lathe/",
+      "image": "/images/machines/atl-series.jpg",
+      "photo": "/images/catalogue/atl-series.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m4-1-1-0-0",
+      "code": "ATBL Series",
+      "title": "CNC Axle Burnishing Lathe",
+      "familyId": "f4-1-1",
+      "divisionId": "d4",
+      "href": "/products/machines/railway-machines/axle-machining-machines/cnc-axle-burnishing-machines/atbl-series-cnc-axle-burnishing-lathe/",
+      "image": "/images/machines/atbl-series.jpg",
+      "photo": "/images/catalogue/atbl-series.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m4-2-0-0-0",
+      "code": "RP 13",
+      "title": "CNC Rail Planer Machine",
+      "familyId": "f4-2-0",
+      "divisionId": "d4",
+      "href": "/products/machines/railway-machines/track-maintenance-machines/cnc-rail-planer-machines/rp-13-cnc-rail-planer-machine/",
+      "image": "/images/machines/rp-13.jpg",
+      "photo": "/images/catalogue/rp-13.webp",
+      "photoNote": "Catalogue photograph"
+    },
+    {
+      "id": "m4-3-0-0-0",
+      "code": "BG 70",
+      "title": "CNC Bogie Machining Center",
+      "familyId": "f4-3-0",
+      "divisionId": "d4",
+      "href": "/products/machines/railway-machines/bogie-machining-machines/cnc-bogie-machining-centers/bg-70-cnc-bogie-machining-center/",
+      "image": "/images/machines/bg-70.jpg",
+      "photo": "/images/catalogue/bg-70.webp",
+      "photoNote": "Shop floor · BG 70"
+    },
+    {
+      "id": "m5-0-0-0-0",
+      "code": "AP Series",
+      "title": "Cast Iron Angle Plate",
+      "familyId": "f5-0-0",
+      "divisionId": "d5",
+      "href": "/products/machines/ci-castings/cast-iron-plates/angle-plate-series/ap-cast-iron-angle-plate/",
+      "image": "/images/machines/ap-series.jpg",
+      "photo": "/images/catalogue/ap-series.webp",
+      "photoNote": "AP Series · Catalogue image"
+    },
+    {
+      "id": "m5-0-1-0-0",
+      "code": "FP Series",
+      "title": "Cast Iron Floor Plate / Bed Plate",
+      "familyId": "f5-0-1",
+      "divisionId": "d5",
+      "href": "/products/machines/ci-castings/cast-iron-plates/floor-plate-series/fp-cast-iron-floor-plate/",
+      "image": "/images/machines/fp-series.jpg",
+      "photo": "/images/catalogue/fp-series.webp",
+      "photoNote": "FP Series · Catalogue image"
+    },
+    {
+      "id": "m5-0-2-0-0",
+      "code": "MT Series",
+      "title": "Cast Iron Marking & Layout Table",
+      "familyId": "f5-0-2",
+      "divisionId": "d5",
+      "href": "/products/machines/ci-castings/cast-iron-plates/marking-table-series/mt-cast-iron-marking-and-layout-table/",
+      "image": "/images/machines/mt-series.jpg",
+      "photo": "/images/catalogue/mt-series.webp",
+      "photoNote": "MT Series · Catalogue image"
+    }
+  ]
+}

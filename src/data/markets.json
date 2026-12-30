@@ -1,0 +1,233 @@
+{
+  "uses": {
+    "f0-0-0": "Vertical turning and facing of heavy circular workpieces",
+    "f0-0-1": "Turning large circular components and facing and boring",
+    "f0-0-2": "Multi-tool vertical turning",
+    "f0-0-3": "Large-diameter component machining",
+    "f0-1-0": "Shafts and long cylindrical components",
+    "f0-1-1": "CNC turning of rotational components",
+    "f0-2-0": "Facing discs, rings and flanges",
+    "f0-3-0": "Roll machining",
+    "f0-4-0": "Pipe and tubular component turning",
+    "f1-0-0": "Milling large prismatic parts",
+    "f1-0-1": "Multi-face machining",
+    "f1-1-0": "Large plate and fabricated structure milling",
+    "f1-1-1": "Complex large-format milling",
+    "f1-1-2": "Multi-side and rotational machining configurations",
+    "f1-2-0": "Horizontal milling",
+    "f1-2-1": "Long component milling",
+    "f1-2-2": "Multi-side component machining",
+    "f1-2-3": "Prismatic workpieces and drilling",
+    "f2-0-0": "Boring and milling heavy housings",
+    "f2-1-0": "Heavy fabrication and large casting machining",
+    "f2-2-0": "Opposed boring applications",
+    "f3-0-0": "Integrated turning and milling",
+    "f3-0-1": "Multi-operation machining",
+    "f3-1-0": "Turning and milling rotational parts",
+    "f3-1-1": "Long component multi-process machining",
+    "f4-0-0": "Wheel reprofiling",
+    "f4-0-1": "Wheelset machining",
+    "f4-0-2": "Wheel reprofiling",
+    "f4-0-3": "Wheel component turning",
+    "f4-1-0": "Axle turning",
+    "f4-1-1": "Axle finishing",
+    "f4-2-0": "Rail machining",
+    "f4-3-0": "Bogie component machining",
+    "f5-0-0": "Workholding and setup support",
+    "f5-0-1": "Machine foundation and workpiece setup",
+    "f5-0-2": "Inspection and layout support"
+  },
+  "industries": [
+    {
+      "name": "Railways",
+      "examples": "Wheelsets, axles, bogies",
+      "families": ["f4-0-0", "f4-1-0", "f4-3-0"],
+      "picker": ["f4-0-0", "f4-1-0", "f4-3-0"],
+      "photo": "/images/industries/railways.jpg",
+      "image": "/images/menu/rail.jpg"
+    },
+    {
+      "name": "Automotive",
+      "examples": "Housings, shafts, discs",
+      "families": ["f0-1-1", "f0-0-2", "f1-2-2"],
+      "picker": ["f0-0-2", "f0-1-1", "f1-2-2"],
+      "photo": "/images/industries/automotive.jpg",
+      "image": "/images/menu/gear.jpg"
+    },
+    {
+      "name": "Agriculture",
+      "examples": "Drive components and fabricated frames",
+      "families": ["f0-1-0", "f1-2-3", "f1-1-0"],
+      "picker": ["f0-1-0", "f1-1-0", "f1-2-3"],
+      "photo": "/images/industries/agriculture.jpg",
+      "image": "/images/menu/machine.jpg"
+    },
+    {
+      "name": "Oil & Gas",
+      "examples": "Flanges, pipes and valve bodies",
+      "families": ["f0-4-0", "f0-0-0", "f2-0-0"],
+      "picker": ["f0-4-0", "f0-0-0", "f2-0-0"],
+      "photo": "/images/markets/refinery.jpg",
+      "image": "/images/menu/oil.jpg"
+    },
+    {
+      "name": "Thermal & Hydropower",
+      "examples": "Turbine housings, runners, rings",
+      "families": ["f0-0-3", "f2-1-0", "f1-1-0"],
+      "picker": ["f2-1-0", "f1-1-0", "f0-0-3"],
+      "photo": "/images/industries/energy.jpg",
+      "image": "/images/menu/ring.jpg"
+    },
+    {
+      "name": "Renewable Energy",
+      "examples": "Generator housings, large rings",
+      "families": ["f0-0-0", "f1-1-1", "f2-1-0"],
+      "picker": ["f0-0-0", "f1-1-1", "f2-1-0"],
+      "photo": "/images/industries/energy.jpg",
+      "image": "/images/menu/heavy.jpg"
+    },
+    {
+      "name": "Pumps & Valves",
+      "examples": "Pump casings, valve bodies and flanges",
+      "families": ["f2-0-0", "f0-0-0", "f1-2-3"],
+      "picker": ["f2-0-0", "f0-0-0", "f1-2-3"],
+      "photo": "/images/industries/oil-and-gas.jpg",
+      "image": "/images/menu/shaft.jpg"
+    },
+    {
+      "name": "Die & Mould",
+      "examples": "Dies, mould blocks and tooling",
+      "families": ["f1-0-0", "f1-0-1", "f1-2-3"],
+      "picker": ["f1-0-0", "f1-0-1", "f1-2-3"],
+      "photo": "/images/industries/precision-parts.jpg",
+      "image": "/images/menu/machine.jpg"
+    },
+    {
+      "name": "General Engineering",
+      "examples": "Machine components, fixtures and housings",
+      "families": ["f0-1-0", "f2-0-0", "f1-0-0"],
+      "picker": ["f0-1-0", "f2-0-0", "f1-0-0"],
+      "photo": "/images/industries/precision-parts.jpg",
+      "image": "/images/menu/turn.jpg"
+    },
+    {
+      "name": "Infrastructure & Construction",
+      "examples": "Fabrications and large structural components",
+      "families": ["f1-1-0", "f2-1-0", "f0-1-0"],
+      "picker": ["f1-1-0", "f2-1-0", "f0-1-0"],
+      "photo": "/images/markets/project-site.jpg",
+      "image": "/images/menu/plant.jpg"
+    },
+    {
+      "name": "Forging & Foundry",
+      "examples": "Castings and forgings",
+      "families": ["f0-0-0", "f2-1-0", "f5-0-1"],
+      "picker": ["f0-0-0", "f2-1-0", "f5-0-1"],
+      "photo": "/images/industries/flange.jpg",
+      "image": "/images/menu/ring.jpg"
+    },
+    {
+      "name": "Mining & Earthmoving",
+      "examples": "Heavy frames, gear housings and shafts",
+      "families": ["f2-1-0", "f0-0-3", "f1-1-0"],
+      "picker": ["f2-1-0", "f1-1-0", "f0-0-3"],
+      "photo": "/images/industries/mining.jpg",
+      "image": "/images/menu/heavy.jpg"
+    },
+    {
+      "name": "Marine & Shipbuilding",
+      "examples": "Shafts, fabricated structures and housings",
+      "families": ["f0-1-0", "f2-1-0", "f1-1-0"],
+      "picker": ["f0-1-0", "f2-1-0", "f1-1-0"],
+      "photo": "/images/markets/cargo-ship.jpg",
+      "image": "/images/menu/shaft.jpg"
+    },
+    {
+      "name": "Steel & Metallurgy",
+      "examples": "Rolls, mill housings and rings",
+      "families": ["f0-3-0", "f2-1-0", "f0-0-3"],
+      "picker": ["f0-3-0", "f2-1-0", "f0-0-3"],
+      "photo": "/images/industries/flange.jpg",
+      "image": "/images/menu/turn.jpg"
+    },
+    {
+      "name": "Heavy & Capital Equipment",
+      "examples": "Large castings, bases and fabricated housings",
+      "families": ["f2-1-0", "f1-1-0", "f0-0-3"],
+      "picker": ["f2-1-0", "f1-1-0", "f0-0-3"],
+      "photo": "/images/markets/project-site.jpg",
+      "image": "/images/menu/heavy.jpg"
+    },
+    {
+      "name": "Electrical & Transformer Manufacturing",
+      "examples": "Tanks, frames and component housings",
+      "families": ["f1-1-0", "f0-0-0", "f2-0-0"],
+      "picker": ["f1-1-0", "f0-0-0", "f2-0-0"],
+      "photo": "/images/markets/project-site.jpg",
+      "image": "/images/menu/plant.jpg"
+    },
+    {
+      "name": "Industrial Gearboxes & Transmission",
+      "examples": "Gearbox housings and shafts",
+      "families": ["f2-0-0", "f0-1-0", "f3-0-0"],
+      "picker": ["f2-0-0", "f0-1-0", "f3-0-0"],
+      "photo": "/images/home/gear-turning.jpg",
+      "image": "/images/menu/gear.jpg"
+    },
+    {
+      "name": "Education & Technical Institutions",
+      "examples": "Training components and fixtures",
+      "families": ["f1-2-3", "f0-1-1", "f5-0-2"],
+      "picker": ["f1-2-3", "f0-1-1", "f5-0-2"],
+      "photo": "/images/industries/precision-parts.jpg",
+      "image": "/images/menu/machine.jpg"
+    }
+  ],
+  "regions": {
+    "Middle East": {
+      "families": ["f0-4-0", "f0-0-0", "f2-1-0"],
+      "picker": ["f0-0-0", "f0-4-0", "f2-1-0"],
+      "industries": ["Oil & Gas", "Thermal & Hydropower", "Renewable Energy", "Pumps & Valves"]
+    },
+    "South Asia": {
+      "families": ["f0-0-0", "f2-0-0", "f4-0-0"],
+      "picker": ["f0-0-0", "f2-0-0", "f4-0-0"],
+      "industries": ["Railways", "Oil & Gas", "Renewable Energy", "Pumps & Valves"]
+    },
+    "Europe": {
+      "families": ["f1-0-1", "f3-0-0", "f1-1-0"],
+      "picker": ["f1-0-1", "f3-0-0", "f1-1-0"],
+      "industries": ["Agriculture", "Thermal & Hydropower", "Die & Mould", "Infrastructure & Construction"]
+    },
+    "North America": {
+      "families": ["f0-0-0", "f1-1-0", "f2-1-0"],
+      "picker": ["f0-0-0", "f1-1-0", "f2-1-0"],
+      "industries": ["Agriculture", "Oil & Gas", "Thermal & Hydropower", "Renewable Energy"]
+    },
+    "Southeast Asia": {
+      "families": ["f0-0-0", "f1-2-3", "f3-0-0"],
+      "picker": ["f0-0-0", "f1-2-3", "f3-0-0"],
+      "industries": ["Agriculture", "Oil & Gas", "Renewable Energy", "Pumps & Valves"]
+    },
+    "East Asia": {
+      "families": ["f0-0-3", "f2-1-0", "f1-1-1"],
+      "picker": ["f0-0-3", "f2-1-0", "f1-1-1"],
+      "industries": ["Thermal & Hydropower", "Renewable Energy", "Infrastructure & Construction", "Forging & Foundry"]
+    },
+    "Africa": {
+      "families": ["f4-0-0", "f0-0-0", "f2-0-0"],
+      "picker": ["f4-0-0", "f0-0-0", "f2-0-0"],
+      "industries": ["Railways", "Oil & Gas", "Renewable Energy", "Pumps & Valves"]
+    },
+    "South America": {
+      "families": ["f0-3-0", "f2-1-0", "f0-0-3"],
+      "picker": ["f0-3-0", "f2-1-0", "f0-0-3"],
+      "industries": ["Thermal & Hydropower", "Renewable Energy", "Infrastructure & Construction", "Forging & Foundry"]
+    },
+    "Oceania": {
+      "families": ["f2-1-0", "f0-0-0", "f1-1-0"],
+      "picker": ["f2-1-0", "f0-0-0", "f1-1-0"],
+      "industries": ["Agriculture", "Oil & Gas", "Thermal & Hydropower", "Renewable Energy"]
+    }
+  }
+}

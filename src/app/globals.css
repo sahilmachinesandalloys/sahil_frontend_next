@@ -1,0 +1,203 @@
+@import "tailwindcss";
+
+/* One theme for the whole site. Change a value here and it updates everywhere. */
+@theme {
+  --font-sans: var(--font-inter), Arial, sans-serif;
+
+  /* Header shows the full Search button from here up. */
+  --breakpoint-wide: 87.5rem;
+
+  /* Brand */
+  --color-brand: #cf390a;
+  --color-brand-dark: #b52f09;
+  --color-brand-bright: #f96731;
+  --color-brand-soft: #ffa170;
+  --color-brand-tint: #fce9df;
+
+  /* Blue accents */
+  --color-azure: #1356af;
+  --color-azure-deep: #0a428f;
+  --color-sky: #95e2ff;
+
+  /* Navy */
+  --color-ink: #0e2132;
+  --color-navy: #0b2b40;
+  --color-navy-hero: #0e283e;
+  --color-navy-rail: #0b2132;
+  --color-navy-deep: #071d2d;
+
+  /* Neutrals */
+  --color-charcoal: #1b1c1b;
+  --color-topbar: #181e20;
+  --color-works: #111e23;
+  --color-body: #555958;
+  --color-mist: #f0f5f8;
+  --color-mist-deep: #eaf1f5;
+  --color-sand: #f5f5f3;
+  --color-line: #d8dfe2;
+
+  /* Fluid type */
+  --text-display: clamp(2.2rem, 9.5vw, 3.6rem);
+  --text-display--line-height: 1.01;
+  --text-display--letter-spacing: -0.062em;
+  --text-title: clamp(1.65rem, 2.63vw, 46px);
+  --text-title--line-height: 1.12;
+  --text-title--letter-spacing: -0.042em;
+  --text-heading: clamp(23px, 2.06vw, 2.4rem);
+  --text-heading--line-height: 1.15;
+  --text-heading--letter-spacing: -0.038em;
+
+  /* Headings inside tabs and panels. */
+  --text-panel: clamp(1.25rem, 1.65vw, 1.46rem);
+  --text-panel--line-height: 1.22;
+  --text-panel--letter-spacing: -0.031em;
+
+  /* Design rule: every image card and box uses this corner. The hero banner stays square. */
+  --radius-card: 12px;
+
+  /* Hero text on load and on each slide change. */
+  --animate-rise: rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+  }
+
+  /* Hero headline: each line rises from behind an edge. */
+  --animate-line-up: line-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  @keyframes line-up {
+    from {
+      transform: translateY(115%) rotate(3deg);
+    }
+  }
+
+  /* Short dash before the hero label. */
+  --animate-draw: draw 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  @keyframes draw {
+    from {
+      scale: 0 1;
+    }
+  }
+
+  /* Orange line of the technical drawing. */
+  --animate-draw-line: draw-line 1.4s ease-out 0.6s both;
+  @keyframes draw-line {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
+
+  --shadow-card: 0 14px 30px -14px rgb(7 29 45 / 0.35);
+  --shadow-menu: 0 24px 48px -20px rgb(7 29 45 / 0.35);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 6rem;
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    font-variant-numeric: tabular-nums;
+  }
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid #1674b8;
+    outline-offset: 2px;
+  }
+}
+
+/* Visitors who ask for less motion see content without wipes or slides. */
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal],
+  [data-wipe] {
+    clip-path: none !important;
+    transform: none !important;
+  }
+}
+
+/* Horizontal lists that move with buttons, touch or keyboard. */
+@utility scrollbar-none {
+  scrollbar-width: none;
+}
+
+/* Main container: at most 1440px wide, centred. Change it here for the whole site. */
+:root {
+  --gutter: max(1.25rem, 4vw);
+
+  @media (width >= 80rem) {
+    --gutter: max(5.35vw, (100vw - 90rem) / 2);
+  }
+}
+@utility wrap {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* Lets a photo inside `wrap` run to the right edge of the screen. */
+@utility bleed-right {
+  margin-right: calc(-1 * var(--gutter));
+}
+
+/* Vertical rhythm used by every section. */
+@utility section-y {
+  padding-block: clamp(22px, 2.45vw, 3.5rem);
+}
+
+/* Design rule: the one style for every orange button. Used through <Button>. */
+@utility btn-primary {
+  background: linear-gradient(102.03deg, #990400, #ff8a00);
+  border-radius: 4px;
+  box-shadow: 0 6px 16px rgba(153, 4, 0, 0.18);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+  padding: 0.85rem 2.25rem;
+  text-transform: capitalize;
+
+  &:hover {
+    box-shadow: 0 8px 20px rgba(153, 4, 0, 0.3);
+    filter: brightness(1.07);
+  }
+}
+
+/* Same style with less padding, only for the header while space is tight. */
+@utility btn-primary-compact {
+  @media (width < 87.5rem) {
+    font-size: 0.78rem;
+    padding: 0.7rem 0.8rem;
+  }
+}
+
+/* Technical summary: print only the open sheet. */
+@media print {
+  /* A page with a printable article prints only that article. */
+  body:has([data-print-article]) :not(:has([data-print-article]), [data-print-article], [data-print-article] *) {
+    display: none;
+  }
+  body:has([data-print]) {
+    /* Everything outside the sheet's dialog leaves the page, so nothing adds empty pages. */
+    :not(:has([data-print]), dialog:has([data-print]) *) {
+      display: none;
+    }
+    dialog:has([data-print]) {
+      position: static;
+      max-height: none;
+      max-width: none;
+      width: 100%;
+      margin: 0;
+      box-shadow: none;
+    }
+    dialog:has([data-print])::backdrop,
+    dialog:has([data-print]) button,
+    [data-print] [data-screen] {
+      display: none;
+    }
+  }
+}

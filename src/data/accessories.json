@@ -1,0 +1,202 @@
+[
+  {
+    "name": "4th Axis Rotary Table",
+    "group": "Rotary & Milling Attachments",
+    "aliases": ["fourth axis", "4th axis", "4 axis", "4-axis", "4th-axis rotary table", "fourth-axis rotary table"]
+  },
+  {
+    "name": "5th Axis Trunnion",
+    "group": "Rotary & Milling Attachments",
+    "aliases": ["fifth axis", "5th axis", "5 axis", "5-axis", "trunnion table", "tilting rotary table"]
+  },
+  {
+    "name": "Angular Head",
+    "group": "Rotary & Milling Attachments",
+    "aliases": ["angle head", "angular milling head", "angled drilling"]
+  },
+  {
+    "name": "Facing Head",
+    "group": "Rotary & Milling Attachments",
+    "aliases": ["boring and facing head", "facing attachment", "face machining"]
+  },
+  {
+    "name": "Rotary Table",
+    "group": "Rotary & Milling Attachments",
+    "aliases": ["indexing table", "rotary indexing", "rotary worktable"]
+  },
+  {
+    "name": "Universal Milling Head",
+    "group": "Rotary & Milling Attachments",
+    "aliases": ["swivel milling head", "multi-angle milling head", "universal head"]
+  },
+  {
+    "name": "Automatic Loading System",
+    "group": "Automation & Material Handling",
+    "aliases": ["automatic loader", "auto loader", "workpiece loader", "part loader"]
+  },
+  {
+    "name": "Automatic Tool Changer",
+    "group": "Automation & Material Handling",
+    "aliases": ["ATC", "auto tool changer", "automatic tool change", "tool magazine"]
+  },
+  {
+    "name": "Pallet Changer",
+    "group": "Automation & Material Handling",
+    "aliases": ["APC", "automatic pallet changer", "pallet exchange"]
+  },
+  {
+    "name": "Traverser Handling System",
+    "group": "Automation & Material Handling",
+    "aliases": ["traverser", "workpiece transfer", "component handling"]
+  },
+  {
+    "name": "Hydraulic Chuck System",
+    "group": "Workholding & Fixturing",
+    "aliases": ["power chuck", "hydraulic chuck", "hydraulic chucking"]
+  },
+  {
+    "name": "Hydraulic Fixture System",
+    "group": "Workholding & Fixturing",
+    "aliases": ["hydraulic jig", "clamping fixture", "hydraulic fixturing"]
+  },
+  {
+    "name": "Hydraulic Rail Clamping",
+    "group": "Workholding & Fixturing",
+    "aliases": ["railway clamp", "rail fixture", "railway fixturing"]
+  },
+  {
+    "name": "Hydraulic Tailstock",
+    "group": "Workholding & Fixturing",
+    "aliases": ["tail stock", "powered tailstock", "tailstock centre"]
+  },
+  {
+    "name": "Hydraulic Work Holding Fixtures",
+    "group": "Workholding & Fixturing",
+    "aliases": ["hydraulic workholding", "hydraulic work holding", "workholding fixture"]
+  },
+  {
+    "name": "Programmable Steady Rest",
+    "group": "Workholding & Fixturing",
+    "aliases": ["steady rest", "steadyrest", "shaft support", "programmable steady"]
+  },
+  {
+    "name": "Special T Slot Layout",
+    "group": "Workholding & Fixturing",
+    "aliases": ["T-slot layout", "T slots", "custom table slots", "tee slots"]
+  },
+  {
+    "name": "Contact Probe System",
+    "group": "Measurement & Probing",
+    "aliases": ["contact probe", "touch probe", "touch trigger probe"]
+  },
+  {
+    "name": "Digital Read Out",
+    "group": "Measurement & Probing",
+    "aliases": ["DRO", "digital readout", "digital read-out", "axis position display"]
+  },
+  {
+    "name": "Laser Measurement System",
+    "group": "Measurement & Probing",
+    "aliases": ["laser metrology", "laser calibration", "laser alignment"]
+  },
+  {
+    "name": "Linear Scales",
+    "group": "Measurement & Probing",
+    "aliases": ["linear scale", "linear encoder", "axis scales", "linear position feedback"]
+  },
+  {
+    "name": "Probe System",
+    "group": "Measurement & Probing",
+    "aliases": ["CNC probing", "probing system", "machine probe"]
+  },
+  {
+    "name": "Tool Presetter",
+    "group": "Measurement & Probing",
+    "aliases": ["tool pre setter", "tool pre-setter", "tool presetting", "offline tool measurement"]
+  },
+  {
+    "name": "Tool Probe System",
+    "group": "Measurement & Probing",
+    "aliases": ["tool setter", "tool setting probe", "tool measuring probe"]
+  },
+  {
+    "name": "Workpiece Probe",
+    "group": "Measurement & Probing",
+    "aliases": ["part probe", "work piece probe", "component probe"]
+  },
+  {
+    "name": "Camera Monitoring System",
+    "group": "Digitalization & Monitoring",
+    "aliases": ["machine camera", "industrial camera", "video monitoring"]
+  },
+  {
+    "name": "Data Logging System",
+    "group": "Digitalization & Monitoring",
+    "aliases": ["machine data logger", "data logger", "cycle logging"]
+  },
+  {
+    "name": "Industry 4.0 Monitoring",
+    "group": "Digitalization & Monitoring",
+    "aliases": ["I4.0", "industry 4", "connected monitoring", "machine monitoring", "industrial IoT"]
+  },
+  {
+    "name": "RFID Tracking System",
+    "group": "Digitalization & Monitoring",
+    "aliases": ["RFID", "radio frequency identification", "RFID tags", "asset tracking"]
+  },
+  {
+    "name": "Wheel Data Management Software",
+    "group": "Digitalization & Monitoring",
+    "aliases": ["railway wheel data", "wheel data software", "wheel machining software"]
+  },
+  {
+    "name": "Wheel Profile Database",
+    "group": "Digitalization & Monitoring",
+    "aliases": ["wheel profiles", "rail wheel profiles", "wheel profile library"]
+  },
+  {
+    "name": "Chip Conveyor System",
+    "group": "Machine Protection & Utilities",
+    "aliases": ["swarf conveyor", "chip removal", "chip handling"]
+  },
+  {
+    "name": "Foundation Mounting Kit",
+    "group": "Machine Protection & Utilities",
+    "aliases": ["machine foundation", "anchoring kit", "machine levelling", "leveling kit"]
+  },
+  {
+    "name": "Mist Collector",
+    "group": "Machine Protection & Utilities",
+    "aliases": ["oil mist collector", "coolant mist extractor", "mist extraction"]
+  },
+  {
+    "name": "Telescopic Covers",
+    "group": "Machine Protection & Utilities",
+    "aliases": ["telescopic way cover", "guideway cover", "slideway guards", "ball screw cover"]
+  },
+  {
+    "name": "Voltage Stabilizer",
+    "group": "Machine Protection & Utilities",
+    "aliases": ["voltage stabiliser", "voltage regulator", "power stabilizer"]
+  },
+  {
+    "name": "Brake Disc Machining Arrangement",
+    "group": "Specialized Machining Attachments",
+    "aliases": ["brake disk machining", "brake rotor machining", "disc fixture"]
+  },
+  {
+    "name": "Burnishing Roller Attachment",
+    "group": "Specialized Machining Attachments",
+    "aliases": ["roller burnishing", "burnishing tool", "roller burnisher"]
+  },
+  {
+    "name": "Through Coolant Tooling",
+    "group": "Specialized Machining Attachments",
+    "aliases": ["through-tool coolant", "through spindle coolant", "TSC", "internal coolant"]
+  },
+  {
+    "name": "CNC Compatibility Upgrade",
+    "group": "CNC Upgrades",
+    "aliases": ["CNC retrofit", "control upgrade", "CNC interface", "controller upgrade"]
+  }
+]

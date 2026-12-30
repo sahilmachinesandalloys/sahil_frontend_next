@@ -1,0 +1,57 @@
+[
+  {
+    "source": "/products/machines/boring-machines/duplex-boring-machines/cnc-duplex-boring-machines/db-series-cnc-duplex-boring-machine/",
+    "destination": "/products/machines/boring-machines/duplex-boring-machines/cnc-duplex-boring-machines/",
+    "permanent": true
+  },
+  {
+    "source": "/products/machines/milling-machines/cnc-machining-centers/cnc-horizontal-bed-milling-machines/hm-series-cnc-horizontal-bed-milling-machine/",
+    "destination": "/products/machines/milling-machines/cnc-machining-centers/cnc-horizontal-bed-milling-machines/",
+    "permanent": true
+  },
+  {
+    "source": "/products/machines/milling-machines/cnc-machining-centers/cnc-travelling-column-machining-centers/tm-series-cnc-travelling-column-machining-center/",
+    "destination": "/products/machines/milling-machines/cnc-machining-centers/cnc-travelling-column-machining-centers/",
+    "permanent": true
+  },
+  {
+    "source": "/products/machines/milling-machines/gantry-milling-machines/cnc-gantry-machining-centers-with-rotary-table/gtr-series-cnc-gantry-machining-center-with-rotary-table/",
+    "destination": "/products/machines/milling-machines/gantry-milling-machines/cnc-gantry-machining-centers-with-rotary-table/",
+    "permanent": true
+  },
+  {
+    "source": "/products/machines/railway-machines/wheel-machining-machines/cnc-surface-wheel-lathes/swl-series-cnc-surface-wheel-lathes/",
+    "destination": "/products/machines/railway-machines/wheel-machining-machines/cnc-surface-wheel-lathes/",
+    "permanent": true
+  },
+  {
+    "source": "/products/machines/turn-mill-machines/horizontal-turn-mill-machines/cnc-flat-bed-turn-mill-machines/cltm-series-cnc-flat-bed-turn-mill-machine/",
+    "destination": "/products/machines/turn-mill-machines/horizontal-turn-mill-machines/cnc-flat-bed-turn-mill-machines/",
+    "permanent": true
+  },
+  {
+    "source": "/products/machines/turning-machines/facing-lathes/cnc-facing-lathes/cnc-fl-series-facing-lathe/",
+    "destination": "/products/machines/turning-machines/facing-lathes/cnc-facing-lathes/",
+    "permanent": true
+  },
+  {
+    "source": "/products/machines/turning-machines/oil-country-lathes/cnc-oil-country-lathes/ol-series-cnc-oil-country-lathe/",
+    "destination": "/products/machines/turning-machines/oil-country-lathes/cnc-oil-country-lathes/",
+    "permanent": true
+  },
+  {
+    "source": "/products/machines/turning-machines/roll-turning-lathes/cnc-roll-turning-lathes/rt-series-cnc-roll-turning-lathe/",
+    "destination": "/products/machines/turning-machines/roll-turning-lathes/cnc-roll-turning-lathes/",
+    "permanent": true
+  },
+  {
+    "source": "/products/machines/turning-machines/vertical-turning-lathes/large-capacity-vertical-turning-lathes/cnc-vtl-8000-20000/",
+    "destination": "/products/machines/turning-machines/vertical-turning-lathes/large-capacity-vertical-turning-lathes/",
+    "permanent": true
+  },
+  {
+    "source": "/products/machines/turning-machines/vertical-turning-lathes/large-capacity-vertical-turning-lathes/vtl-8000-20000/",
+    "destination": "/products/machines/turning-machines/vertical-turning-lathes/large-capacity-vertical-turning-lathes/",
+    "permanent": true
+  }
+]

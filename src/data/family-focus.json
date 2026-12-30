@@ -1,0 +1,182 @@
+{
+  "f0-0-0": {
+    "label": "Flange or casing",
+    "question": "How deep is the bore from the upper face?",
+    "points": ["Bore depth", "Mounted height", "Clamping diameter"]
+  },
+  "f0-0-1": {
+    "label": "One-off repair",
+    "question": "Which surfaces need to be restored in the same setting?",
+    "points": ["Existing wear", "Machining allowance", "Indicating face"]
+  },
+  "f0-0-2": {
+    "label": "Batch turning",
+    "question": "Which tools must stay on the turret for a complete cycle?",
+    "points": ["Tool list", "Index clearance", "Batch size"]
+  },
+  "f0-0-3": {
+    "label": "Heavy ring",
+    "question": "How will the casting be lifted, supported and centred?",
+    "points": ["Lifting points", "Combined load", "Swept diameter"]
+  },
+  "f0-1-0": {
+    "label": "Long shaft",
+    "question": "Where will the steady rests support the work?",
+    "points": ["Centre distance", "Bearing seats", "Support positions"]
+  },
+  "f0-1-1": {
+    "label": "Production turning",
+    "question": "Does the part start from a bar or a pre-cut blank?",
+    "points": ["Bar diameter", "Chuck size", "Parts per batch"]
+  },
+  "f0-2-0": {
+    "label": "Disc facing",
+    "question": "Which face establishes the axial datum?",
+    "points": ["Disc diameter", "Jaw clearance", "Face runout"]
+  },
+  "f0-3-0": {
+    "label": "Roll refurbishment",
+    "question": "How much stock remains after the worn profile is removed?",
+    "points": ["Barrel length", "Journal diameter", "Roll mass"]
+  },
+  "f0-4-0": {
+    "label": "Pipe ends",
+    "question": "What must pass through the spindle, including couplings?",
+    "points": ["Passing diameter", "Pipe length", "End preparation"]
+  },
+  "f1-0-0": {
+    "label": "Frame milling",
+    "question": "Can the fixture pass between the columns?",
+    "points": ["Fixture width", "Cut length", "Tool projection"]
+  },
+  "f1-0-1": {
+    "label": "Inclined faces",
+    "question": "Which angles need access from the same datum?",
+    "points": ["Tilt range", "Tool reach", "Clearance model"]
+  },
+  "f1-1-0": {
+    "label": "Large plate",
+    "question": "Where are the two furthest features on the plate?",
+    "points": ["Hole map", "Usable travel", "Clamp zones"]
+  },
+  "f1-1-1": {
+    "label": "Contoured surface",
+    "question": "Which surfaces require continuous tool orientation?",
+    "points": ["Surface model", "Approach angles", "Finish callout"]
+  },
+  "f1-1-2": {
+    "label": "Circular features",
+    "question": "How is the part centred relative to the rotary table?",
+    "points": ["Centre location", "Rotation envelope", "Hole pattern"]
+  },
+  "f1-2-0": {
+    "label": "Edge milling",
+    "question": "Which edge must remain accessible over the full length?",
+    "points": ["Cut length", "Fixture overhang", "Edge finish"]
+  },
+  "f1-2-1": {
+    "label": "Multiple stations",
+    "question": "Can one setup share a datum across the full bed?",
+    "points": ["Station spacing", "Longest span", "Datum transfer"]
+  },
+  "f1-2-2": {
+    "label": "Prismatic housing",
+    "question": "Which faces need to be reached after indexing?",
+    "points": ["Pallet footprint", "Index positions", "Bore alignment"]
+  },
+  "f1-2-3": {
+    "label": "Pocket milling",
+    "question": "How deep is the narrowest feature on the drawing?",
+    "points": ["Pocket depth", "Corner radius", "Tool reach"]
+  },
+  "f2-0-0": {
+    "label": "Housing bores",
+    "question": "Which bores must line up across the casting?",
+    "points": ["Centre height", "Bore spacing", "Spindle reach"]
+  },
+  "f2-1-0": {
+    "label": "Large fabrication",
+    "question": "Can the tool reach the rear face from the floor setup?",
+    "points": ["Datum height", "Ram extension", "Floor layout"]
+  },
+  "f2-2-0": {
+    "label": "Opposed faces",
+    "question": "Which two features share a common axis?",
+    "points": ["Face separation", "Bore axis", "Fixture access"]
+  },
+  "f3-0-0": {
+    "label": "Turned flange",
+    "question": "Which holes or slots must be indexed to the turned bore?",
+    "points": ["Pitch circle", "Angular datum", "Live tool reach"]
+  },
+  "f3-0-1": {
+    "label": "Production hub",
+    "question": "Which driven tools share the turret with turning tools?",
+    "points": ["Tool stations", "Drive requirement", "Cycle sequence"]
+  },
+  "f3-1-0": {
+    "label": "Milled shaft",
+    "question": "Which features need an angular reference to the spindle?",
+    "points": ["Cross holes", "Flat positions", "Tool clearance"]
+  },
+  "f3-1-1": {
+    "label": "Long component",
+    "question": "Will the steady rest obstruct the milled features?",
+    "points": ["Support location", "Feature positions", "Cutter reach"]
+  },
+  "f4-0-0": {
+    "label": "Wheelset repair",
+    "question": "How much material is available for reprofiling both wheels?",
+    "points": ["Tread profile", "Wheel diameters", "Axle centres"]
+  },
+  "f4-0-1": {
+    "label": "Wheelset loading",
+    "question": "How do loose wheelsets enter and leave the machine?",
+    "points": ["Loading path", "Wheel gauge", "Wheelset mass"]
+  },
+  "f4-0-2": {
+    "label": "In-situ reprofiling",
+    "question": "What access is available beneath the vehicle?",
+    "points": ["Pit layout", "Wheel profile", "Axle loading"]
+  },
+  "f4-0-3": {
+    "label": "Wheel blank",
+    "question": "How will the wheel be located during hub and rim turning?",
+    "points": ["Hub datum", "Rim diameter", "Stock allowance"]
+  },
+  "f4-1-0": {
+    "label": "Axle journals",
+    "question": "Where are the axle centres and journal transitions?",
+    "points": ["Axle length", "Journal profile", "Centre details"]
+  },
+  "f4-1-1": {
+    "label": "Axle finishing",
+    "question": "What surface condition is required after burnishing?",
+    "points": ["Initial finish", "Material hardness", "Finish target"]
+  },
+  "f4-2-0": {
+    "label": "Rail profile",
+    "question": "Which rail section and length must be supported?",
+    "points": ["Rail section", "Support pitch", "Cut length"]
+  },
+  "f4-3-0": {
+    "label": "Bogie frames",
+    "question": "Which mounting pads share a common reference plane?",
+    "points": ["Frame envelope", "Pad locations", "Datum scheme"]
+  },
+  "f5-0-0": {
+    "label": "Right-angle setups",
+    "question": "Which vertical face locates the workpiece?",
+    "points": ["Working height", "Mounting slots", "Squareness callout"]
+  },
+  "f5-0-1": {
+    "label": "Modular beds",
+    "question": "How do the loads fall across joints in the floor plates?",
+    "points": ["Bed layout", "Point loads", "Slot pattern"]
+  },
+  "f5-0-2": {
+    "label": "Inspection surface",
+    "question": "How will the table be supported and checked?",
+    "points": ["Usable area", "Support points", "Flatness requirement"]
+  }
+}

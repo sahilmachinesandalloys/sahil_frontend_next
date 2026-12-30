@@ -1,0 +1,537 @@
+[
+  {
+    "name": "Customized Machine Tool Solutions",
+    "href": "/solutions/customized-machine-tool/",
+    "group": "Machine & Application Solutions",
+    "image": "/images/menu/machine.jpg",
+    "summary": "Fit the machine to an unusual workpiece.",
+    "light": false,
+    "hero": {
+      "steps": ["Part drawing", "Non-standard feature", "Target output"]
+    },
+    "tool": {
+      "kind": "notes",
+      "title": "Define a special machine",
+      "fields": [
+        {
+          "name": "Part envelope",
+          "hint": "Maximum size and loaded mass"
+        },
+        {
+          "name": "Production problem",
+          "hint": "Access, handling or tolerance"
+        },
+        {
+          "name": "Target outcome",
+          "hint": "Cycle time or quality requirement"
+        }
+      ]
+    },
+    "constraint": "An offset feature can put the tool beyond its normal travel, even when the part fits on the table.",
+    "approach": "Map the part in its fixture, including clamps and handling points. Check the complete tool path and review travel or fixture changes.",
+    "check": "Verify clearances at the most difficult feature with the proposed tooling.",
+    "ask": {
+      "title": "Custom project",
+      "question": "Which part feature requires a special arrangement?"
+    },
+    "example": {
+      "industry": "Mining & Earthmoving",
+      "part": "Excavator arm"
+    },
+    "title": "Customised Machine Tool Solutions"
+  },
+  {
+    "name": "Heavy-Duty Machining",
+    "href": "/solutions/heavy-duty-machining/",
+    "group": "Machine & Application Solutions",
+    "image": "/images/menu/heavy.jpg",
+    "summary": "Plan the cut around mass, reach and rigidity.",
+    "light": false,
+    "hero": {
+      "label": "Large part handling",
+      "caption": "Loaded mass",
+      "photo": "/images/home/hero-vertical-turning.jpg",
+      "ruler": true,
+      "size": "large"
+    },
+    "tool": {
+      "kind": "calculator",
+      "title": "Estimate the combined table load",
+      "labels": ["Workpiece (kg)", "Fixture and tooling (kg)"],
+      "resultLabel": "Combined mass (kg)",
+      "formula": "sum",
+      "example": [4200, 650],
+      "note": "Check allowable mass, centre of gravity and fixture layout separately."
+    },
+    "constraint": "A heavy casting can meet the table load limit while still creating an excessive overturning moment.",
+    "approach": "Locate its centre of gravity, support points and lifting path. Review the cutting load at maximum extension.",
+    "check": "Check vibration, finish and dimensional stability under a representative cut.",
+    "ask": {
+      "title": "Handling and loading",
+      "question": "What are the largest dimensions and the total lifted mass?"
+    },
+    "example": {
+      "industry": "Thermal & Hydropower",
+      "part": "Turbine casing"
+    }
+  },
+  {
+    "name": "Precision Machining",
+    "href": "/solutions/precision-machining/",
+    "group": "Machine & Application Solutions",
+    "image": "/images/menu/gear.jpg",
+    "summary": "Protect the relationship between critical features.",
+    "light": true,
+    "hero": {
+      "label": "Inspection method",
+      "steps": ["Critical feature", "Tolerance", "Measurement method"],
+      "photo": "/images/home/thumb-application-engineering.jpg",
+      "ruler": true
+    },
+    "tool": {
+      "kind": "calculator",
+      "title": "Check a bilateral tolerance",
+      "labels": ["Nominal size (mm)", "Tolerance on each side (mm)"],
+      "resultLabel": "Permitted size range (mm)",
+      "formula": "tolerance",
+      "example": [80, 0.012],
+      "note": "Example of equal positive and negative limits."
+    },
+    "constraint": "A bore can pass inspection on its own while falling outside the required alignment with a second bore.",
+    "approach": "Choose a common datum, account for temperature and measure the part under its specified support conditions.",
+    "check": "Agree on gauges, measurement temperature and repeatability across a batch.",
+    "ask": {
+      "title": "Acceptance plan",
+      "question": "What tolerance is tied to which datum?"
+    },
+    "example": {
+      "industry": "Industrial Gearboxes & Transmission",
+      "part": "Gearbox housing"
+    }
+  },
+  {
+    "name": "Process Integration & Multitasking",
+    "href": "/solutions/process-integration-and-multitasking/",
+    "group": "Machine & Application Solutions",
+    "image": "/images/menu/ring.jpg",
+    "summary": "Combine turning, milling and drilling around one datum.",
+    "light": false,
+    "hero": {
+      "label": "One setup or two?",
+      "steps": ["Turn", "Index", "Mill"],
+      "photo": "/images/industries/flange.jpg",
+      "ruler": true
+    },
+    "tool": {
+      "kind": "calculator",
+      "title": "Compare process times",
+      "labels": ["Separate setups (min)", "Integrated cycle (min)"],
+      "resultLabel": "Time saved per part (min)",
+      "formula": "difference",
+      "example": [86, 63],
+      "note": "Negative means the integrated cycle is longer."
+    },
+    "constraint": "Moving the part between machines can add alignment time and introduce angular error.",
+    "approach": "Group features around the same reference. Check spindle orientation, tool access, chip removal and the operation that still needs a second grip.",
+    "check": "Compare transfer time and angular position error across both process plans.",
+    "ask": {
+      "title": "Process review",
+      "question": "Which operations should share one clamping?"
+    },
+    "example": {
+      "industry": "Oil & Gas",
+      "part": "Flange"
+    }
+  },
+  {
+    "name": "5-Axis Machining",
+    "href": "/solutions/5-axis-machining/",
+    "group": "Machine & Application Solutions",
+    "image": "/images/menu/shaft.jpg",
+    "summary": "Reach curved surfaces and inclined features.",
+    "light": false,
+    "hero": {
+      "steps": ["3D part file", "Tool reach", "Tilt clearance"],
+      "drawing": "tilt"
+    },
+    "tool": {
+      "kind": "notes",
+      "title": "Which faces need tool access?",
+      "fields": [
+        {
+          "name": "Part orientation",
+          "hint": "Fixed datum face"
+        },
+        {
+          "name": "Approach",
+          "hint": "Required tilt and rotation"
+        },
+        {
+          "name": "Clearance",
+          "hint": "Tallest fixture or adjacent wall"
+        }
+      ],
+      "slim": true
+    },
+    "constraint": "A long cutter can deflect in a deep feature. A shorter cutter may put the holder too close to the wall.",
+    "approach": "Compare indexed moves with simultaneous cutting. Simulate the complete tool assembly, head travel and fixture.",
+    "check": "Inspect the surface at transitions and compare the measured profile to the drawing.",
+    "ask": {
+      "title": "Five-axis review",
+      "question": "Which faces are inaccessible in the current setup?"
+    },
+    "example": {
+      "industry": "Die & Mould",
+      "part": "Mould insert"
+    }
+  },
+  {
+    "name": "Special Purpose Machines",
+    "href": "/solutions/special-purpose-machines/",
+    "group": "Machine & Application Solutions",
+    "image": "/images/menu/rail.jpg",
+    "summary": "Build the process around a recurring operation.",
+    "light": false,
+    "hero": {
+      "steps": ["Loading method", "Feature location", "Cycle target"],
+      "drawing": "station"
+    },
+    "tool": {
+      "kind": "notes",
+      "title": "Scope a dedicated station",
+      "fields": [
+        {
+          "name": "Variants",
+          "hint": "Count and size range"
+        },
+        {
+          "name": "Operations",
+          "hint": "Features needed per part"
+        },
+        {
+          "name": "Takt requirement",
+          "hint": "Time available for each part"
+        }
+      ]
+    },
+    "constraint": "A repeated operation can require a dedicated layout when the workpiece must stay in its assembly.",
+    "approach": "Define the variation in part geometry and site layout, then review locating, access and measurement as one sequence.",
+    "check": "Validate the limiting part sizes and the changeover sequence at the intended site.",
+    "ask": {
+      "title": "Dedicated machine",
+      "question": "How many part variants and operations are involved?"
+    },
+    "example": {
+      "industry": "Railways",
+      "part": "Mounted wheelset"
+    }
+  },
+  {
+    "name": "Turnkey Manufacturing",
+    "href": "/solutions/turnkey-manufacturing/",
+    "group": "Engineering & Manufacturing",
+    "image": "/images/menu/plant.jpg",
+    "summary": "Plan the complete process for a part family.",
+    "light": true,
+    "hero": {
+      "label": "Scope of supply",
+      "caption": "Site utilities",
+      "photo": "/images/machines/bg-70.jpg",
+      "left": true
+    },
+    "tool": {
+      "kind": "questions",
+      "title": "Define the acceptance boundary",
+      "fields": [
+        {
+          "name": "Before dispatch",
+          "hint": "Who supplies drawings, tooling and sample material?"
+        },
+        {
+          "name": "At installation",
+          "hint": "Who owns unloading, foundations and utilities?"
+        },
+        {
+          "name": "At handover",
+          "hint": "Which reports, training and trials close the project?"
+        }
+      ]
+    },
+    "constraint": "A line can miss its daily output when the machining cycle excludes inspection, tool changes or unloading.",
+    "approach": "Map each station from incoming blank to final gauge. Define tooling, transfers and responsibilities at every interface.",
+    "check": "Agree the representative batch, acceptance run, training needs and handover documents.",
+    "ask": {
+      "title": "Scope of supply",
+      "question": "Who supplies fixtures, tools and proving material?"
+    },
+    "example": {
+      "industry": "Infrastructure & Construction",
+      "part": "Slew ring blank"
+    }
+  },
+  {
+    "name": "Application Engineering",
+    "href": "/solutions/application-engineering/",
+    "group": "Engineering & Manufacturing",
+    "image": "/images/menu/turn.jpg",
+    "summary": "Translate a component drawing into an operation plan.",
+    "light": true,
+    "hero": {
+      "label": "Prove the operation",
+      "steps": ["Material", "Tool access", "Inspection"],
+      "photo": "/images/company/foundry.jpg",
+      "left": true
+    },
+    "tool": {
+      "kind": "notes",
+      "title": "From blank to finished feature",
+      "fields": [
+        {
+          "name": "Stock",
+          "hint": "Material, hardness and initial size"
+        },
+        {
+          "name": "Datum",
+          "hint": "How is the part referenced?"
+        },
+        {
+          "name": "Feature",
+          "hint": "Critical dimension and surface finish"
+        }
+      ],
+      "slim": true
+    },
+    "constraint": "An apparently simple dimension can force a different machining sequence when the reference feature is inaccessible.",
+    "approach": "Mark the datums, allocate roughing and finishing stock, then match each operation to its tooling and inspection method.",
+    "check": "Review the first-off part against the critical features identified on the drawing.",
+    "ask": {
+      "title": "Application review",
+      "question": "Which operation controls cycle time or tolerance?"
+    },
+    "example": {
+      "industry": "Electrical & Transformer Manufacturing",
+      "part": "Motor frame"
+    }
+  },
+  {
+    "name": "Tooling & Workholding",
+    "href": "/solutions/tooling-and-workholding/",
+    "group": "Engineering & Manufacturing",
+    "image": "/images/menu/ring.jpg",
+    "summary": "Hold the workpiece without changing its shape.",
+    "light": true,
+    "hero": {
+      "label": "Locate the part",
+      "steps": ["Datum", "Clamping zones", "Tool path"],
+      "photo": "/images/industries/flange.jpg",
+      "ruler": true
+    },
+    "tool": {
+      "kind": "calculator",
+      "title": "Allow for fixture height",
+      "labels": ["Part height (mm)", "Fixture stack (mm)"],
+      "resultLabel": "Mounted height (mm)",
+      "formula": "sum",
+      "example": [760, 180],
+      "note": "Example inputs. Confirm against the actual process."
+    },
+    "constraint": "Thin walls and irregular castings can spring back when the fixture is released.",
+    "approach": "Select locating points on stable surfaces. Review clamp direction and cutter clearance before finalising the fixture.",
+    "check": "Compare the same critical feature in the clamped and released conditions.",
+    "ask": {
+      "title": "Fixture review",
+      "question": "What are the locating faces and available clamping areas?"
+    },
+    "example": {
+      "industry": "Pumps & Valves",
+      "part": "Valve body"
+    }
+  },
+  {
+    "name": "Productivity & Process Optimization",
+    "href": "/solutions/productivity-and-process-optimization/",
+    "group": "Engineering & Manufacturing",
+    "image": "/images/menu/turn.jpg",
+    "summary": "Identify the step that limits output.",
+    "light": false,
+    "hero": {
+      "label": "Cycle breakdown",
+      "steps": ["Cut time", "Handling", "Inspection"],
+      "photo": "/images/home/hero-application-engineering.jpg",
+      "ruler": true
+    },
+    "tool": {
+      "kind": "calculator",
+      "title": "Estimate shift output",
+      "labels": ["Available minutes", "Minutes per part"],
+      "resultLabel": "Complete parts per shift",
+      "formula": "count",
+      "example": [420, 18],
+      "note": "Example inputs. Confirm against the actual process."
+    },
+    "constraint": "Higher cutting speed has little effect if the machine spends most of its cycle waiting for handling or measurement.",
+    "approach": "Time each operation separately. Review non-cutting moves, tool changes and inspection delays before selecting a trial.",
+    "check": "Compare accepted parts per shift, tool use and rejection rates on the same part mix.",
+    "ask": {
+      "title": "Cycle analysis",
+      "question": "How much time goes to loading, cutting and inspection?"
+    },
+    "example": {
+      "industry": "Steel & Metallurgy",
+      "part": "Mill roll"
+    }
+  },
+  {
+    "name": "Energy-Efficient Manufacturing",
+    "href": "/solutions/energy-efficient/",
+    "group": "Engineering & Manufacturing",
+    "image": "/images/menu/plant.jpg",
+    "summary": "Measure energy per accepted component.",
+    "light": false,
+    "hero": {
+      "label": "Consumption study",
+      "steps": ["Meter reading", "Run time", "Good parts"],
+      "photo": "/images/industries/energy.jpg",
+      "ruler": true
+    },
+    "tool": {
+      "kind": "calculator",
+      "title": "Estimate cycle energy",
+      "labels": ["Average measured power (kW)", "Cycle time (min)"],
+      "resultLabel": "Energy per cycle (kWh)",
+      "formula": "energy",
+      "example": [18, 35],
+      "note": "Example inputs. Confirm against the actual process."
+    },
+    "constraint": "A low spindle load can mask long periods of auxiliary power consumption between parts.",
+    "approach": "Establish a metered baseline for machining, loading and idle time. Review auxiliary demand and scheduling opportunities.",
+    "check": "Compare energy per accepted part for equivalent batches at the same quality level.",
+    "ask": {
+      "title": "Energy study",
+      "question": "Which comparable cycle and quantity form the baseline?"
+    },
+    "example": {
+      "industry": "Renewable Energy",
+      "part": "Tower flange"
+    }
+  },
+  {
+    "name": "Automation & Robotic Integration",
+    "href": "/solutions/automation-and-robotic-integration/",
+    "group": "Automation & Technology",
+    "image": "/images/menu/plant.jpg",
+    "summary": "Match loading, inspection and handling to the cycle.",
+    "light": false,
+    "hero": {
+      "label": "Part transfer",
+      "steps": ["Pick up", "Orient", "Locate"],
+      "photo": "/images/solutions/automation.jpg",
+      "ruler": true
+    },
+    "tool": {
+      "kind": "calculator",
+      "title": "Estimate the handling share",
+      "labels": ["Load and unload (s)", "Cutting and other time (s)"],
+      "resultLabel": "Handling share (%)",
+      "formula": "share",
+      "example": [95, 425],
+      "note": "Example inputs. Confirm against the actual process."
+    },
+    "constraint": "A short machining cycle can leave little time to orient the next blank and remove chips from the fixture.",
+    "approach": "Define pickup surfaces, gripper payload and part presentation. Plan interlocking, guarding and a recovery procedure with the integrator.",
+    "check": "Test the loading sequence across the complete part mix and agree safety acceptance criteria.",
+    "ask": {
+      "title": "Handling sequence",
+      "question": "How does the component move between stations?"
+    },
+    "example": {
+      "industry": "Automotive",
+      "part": "Gear blank"
+    }
+  },
+  {
+    "name": "Digital Manufacturing & Industry 4.0",
+    "href": "/solutions/digital-manufacturing-and-industry-4-0/",
+    "group": "Automation & Technology",
+    "image": "/images/menu/machine.jpg",
+    "summary": "Understand what happens between cycle start and inspection.",
+    "light": false,
+    "hero": {
+      "label": "Shop data",
+      "steps": ["Machine signal", "Production record", "Decision"],
+      "photo": "/images/home/gear-turning.jpg"
+    },
+    "tool": {
+      "kind": "notes",
+      "title": "Plan the first machine connection",
+      "fields": [
+        {
+          "name": "Machine control",
+          "hint": "Family and interface"
+        },
+        {
+          "name": "Signal",
+          "hint": "State, alarm or part counter"
+        },
+        {
+          "name": "Destination",
+          "hint": "Existing plant system"
+        }
+      ]
+    },
+    "constraint": "A production count alone cannot distinguish waiting for material from a tool change or a quality hold.",
+    "approach": "Define a small set of machine states and part identifiers. Check controller access, timestamps, data ownership and reporting requirements.",
+    "check": "Reconcile one shift of machine events with operator records and accepted quantities.",
+    "ask": {
+      "title": "Data integration",
+      "question": "Which controller and data source are in use?"
+    },
+    "example": {
+      "industry": "Steel & Metallurgy",
+      "part": "Mill roll"
+    }
+  },
+  {
+    "name": "CNC Control & Technology Integration",
+    "href": "/solutions/cnc-control-and-technology-integration/",
+    "group": "Automation & Technology",
+    "image": "/images/menu/machine.jpg",
+    "summary": "Specify the control around the operator’s task.",
+    "light": true,
+    "hero": {
+      "label": "Control interface",
+      "steps": ["Existing CNC", "Drive type", "Required cycles"],
+      "photo": "/images/home/gear-turning.jpg",
+      "size": "low"
+    },
+    "tool": {
+      "kind": "questions",
+      "title": "Define the control interface",
+      "fields": [
+        {
+          "name": "Control",
+          "hint": "Which CNC functions and options must remain available?"
+        },
+        {
+          "name": "Drives",
+          "hint": "What motor and feedback details are already known?"
+        },
+        {
+          "name": "Plant connection",
+          "hint": "Which signals need to be exchanged and with what system?"
+        }
+      ]
+    },
+    "constraint": "A control option is useful only if the part program, postprocessor and operator workflow can use it.",
+    "approach": "Review axis functions, probing, program transfer, operator access and service support against the proposed control.",
+    "check": "Run a representative program and verify offsets, data exchange and restart behaviour.",
+    "ask": {
+      "title": "Control integration",
+      "question": "Which functions and interface signals must be supported?"
+    },
+    "example": {
+      "industry": "Education & Technical Institutions",
+      "part": "Fixture plate"
+    }
+  }
+]

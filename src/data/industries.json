@@ -1,0 +1,712 @@
+[
+  {
+    "name": "Railways",
+    "href": "/industries/railways/",
+    "group": "Transportation & Mobility",
+    "image": "/images/menu/rail.jpg",
+    "photo": "/images/industries/railways.jpg",
+    "summary": "Wheelset workshops · Rolling stock · Track maintenance",
+    "highlight": "Wheelsets, axles and bogies",
+    "quickParts": ["Mounted wheelset", "Wheelset", "Axle"],
+    "families": ["f4-0-0", "f4-0-2", "f4-1-0", "f4-3-0", "f4-2-0"],
+    "review": "Profile revision and depot handling",
+    "solution": {
+      "label": "Special Purpose Machines",
+      "href": "/solutions/special-purpose-machines/"
+    },
+    "parts": [
+      {
+        "name": "Wheelset",
+        "material": "Wheel steel",
+        "operation": "Reprofile both treads",
+        "familyId": "f4-0-0",
+        "check": "Record the wheel diameters, gauge and permissible profile wear.",
+        "photo": "/images/industries/railways.jpg"
+      },
+      {
+        "name": "Mounted wheelset",
+        "material": "Wheel steel",
+        "operation": "Reprofile under the vehicle",
+        "familyId": "f4-0-2",
+        "check": "Check the track layout, bogie clearances and axle load."
+      },
+      {
+        "name": "Axle",
+        "material": "Forged steel",
+        "operation": "Turn journals and seats",
+        "familyId": "f4-1-0",
+        "check": "Define the centre locations and diameter changes along the axle."
+      },
+      {
+        "name": "Bogie frame",
+        "material": "Welded steel",
+        "operation": "Mill suspension pads",
+        "familyId": "f4-3-0",
+        "check": "Map the pads and reference bores after welding."
+      },
+      {
+        "name": "Rail",
+        "material": "Rail steel",
+        "operation": "Plane the rail profile",
+        "familyId": "f4-2-0",
+        "check": "Identify the rail section, length and target running profile."
+      }
+    ]
+  },
+  {
+    "name": "Automotive",
+    "href": "/industries/automotive/",
+    "group": "Transportation & Mobility",
+    "image": "/images/menu/gear.jpg",
+    "summary": "Powertrain · Commercial vehicles · Axle plants",
+    "highlight": "Wheel hubs and transmission blanks",
+    "quickParts": ["Gear blank", "Drive shaft", "Transmission housing"],
+    "families": ["f0-0-2", "f3-1-0", "f1-2-2", "f0-1-1"],
+    "review": "Batch volume and datum repeatability",
+    "solution": {
+      "label": "Automation & Robotic Integration",
+      "href": "/solutions/automation-and-robotic-integration/"
+    },
+    "parts": [
+      {
+        "name": "Gear blank",
+        "material": "Alloy steel",
+        "operation": "Turn faces and bore",
+        "familyId": "f0-0-2",
+        "check": "Check tooth-cutting datums and the allowance for heat treatment."
+      },
+      {
+        "name": "Drive shaft",
+        "material": "Forged steel",
+        "operation": "Turn and drill end features",
+        "familyId": "f3-1-0",
+        "check": "Check shaft support, runout and access to cross holes."
+      },
+      {
+        "name": "Transmission housing",
+        "material": "Cast aluminium",
+        "operation": "Mill mounting faces and bore",
+        "familyId": "f1-2-2",
+        "check": "Match the locating faces to the bearing bore inspection plan."
+      }
+    ]
+  },
+  {
+    "name": "Marine & Shipbuilding",
+    "href": "/industries/marine-and-shipbuilding/",
+    "group": "Transportation & Mobility",
+    "image": "/images/menu/heavy.jpg",
+    "summary": "Shipyards · Propulsion · Marine repair",
+    "highlight": "Marine shafts and bearing housings",
+    "quickParts": ["Propeller shaft", "Propeller hub", "Engine bed"],
+    "families": ["f0-1-0", "f0-0-0", "f1-1-0", "f2-1-0"],
+    "review": "Support span and alignment references",
+    "solution": {
+      "label": "Heavy-Duty Machining",
+      "href": "/solutions/heavy-duty-machining/"
+    },
+    "parts": [
+      {
+        "name": "Propeller shaft",
+        "material": "Forged steel",
+        "operation": "Turn bearing journals",
+        "familyId": "f0-1-0",
+        "check": "Check the shaft mass, centre distance and steady rest positions."
+      },
+      {
+        "name": "Propeller hub",
+        "material": "Nickel aluminium bronze",
+        "operation": "Turn bore and flange",
+        "familyId": "f0-0-0",
+        "check": "Check flange runout against the taper axis."
+      },
+      {
+        "name": "Engine bed",
+        "material": "Fabricated steel",
+        "operation": "Mill mounting pads",
+        "familyId": "f1-1-0",
+        "check": "Check pad coplanarity across the full foundation length."
+      }
+    ]
+  },
+  {
+    "name": "Oil & Gas",
+    "href": "/industries/oil-and-gas/",
+    "group": "Energy & Process",
+    "image": "/images/menu/oil.jpg",
+    "photo": "/images/industries/oil-and-gas.jpg",
+    "summary": "Drilling equipment · Wellheads · Pipeline components",
+    "highlight": "Valve bodies and flanges",
+    "quickParts": ["Flange", "Casing joint", "Wellhead body"],
+    "families": ["f3-0-0", "f0-4-0", "f2-0-0", "f0-0-0"],
+    "review": "Pressure-boundary drawing and sealing-face datum",
+    "solution": {
+      "label": "Process Integration & Multitasking",
+      "href": "/solutions/process-integration-and-multitasking/"
+    },
+    "parts": [
+      {
+        "name": "Casing joint",
+        "material": "Alloy steel",
+        "operation": "Turn ends and cut threads",
+        "familyId": "f0-4-0",
+        "check": "Confirm pipe bore, support length, thread form and gauging method."
+      },
+      {
+        "name": "Wellhead body",
+        "material": "Forged steel",
+        "operation": "Bore intersecting ports",
+        "familyId": "f2-0-0",
+        "check": "Define port axes, distances between faces and tool reach."
+      },
+      {
+        "name": "Flange",
+        "material": "Forged steel",
+        "operation": "Turn seal face and drill bolt circle",
+        "familyId": "f3-0-0",
+        "check": "Check the seal groove profile and angular relation to bolt holes.",
+        "photo": "/images/industries/flange.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Thermal & Hydropower",
+    "href": "/industries/thermal-and-hydropower/",
+    "group": "Energy & Process",
+    "image": "/images/menu/heavy.jpg",
+    "summary": "Turbines · Generators · Power plant maintenance",
+    "highlight": "Turbine housings and runners",
+    "quickParts": ["Turbine casing", "Runner hub", "Generator shaft"],
+    "families": ["f2-1-0", "f0-0-3", "f0-1-0", "f1-1-0"],
+    "review": "Joint faces and bearing alignment",
+    "solution": {
+      "label": "Heavy-Duty Machining",
+      "href": "/solutions/heavy-duty-machining/"
+    },
+    "parts": [
+      {
+        "name": "Turbine casing",
+        "material": "Cast steel",
+        "operation": "Bore bearing seats",
+        "familyId": "f2-1-0",
+        "check": "Reference the split line and verify the assembled bore axis."
+      },
+      {
+        "name": "Runner hub",
+        "material": "Stainless steel",
+        "operation": "Turn the mounting bore",
+        "familyId": "f0-0-3",
+        "check": "Check table load, clamping diameter and lifting access."
+      },
+      {
+        "name": "Generator shaft",
+        "material": "Alloy steel",
+        "operation": "Turn journal diameters",
+        "familyId": "f0-1-0",
+        "check": "Allow for shaft deflection and intermediate supports."
+      }
+    ]
+  },
+  {
+    "name": "Renewable Energy",
+    "href": "/industries/renewable-energy/",
+    "group": "Energy & Process",
+    "image": "/images/menu/ring.jpg",
+    "photo": "/images/industries/energy.jpg",
+    "summary": "Wind power · Solar tracker drives · Energy equipment",
+    "highlight": "Rotor shafts and tower flanges",
+    "quickParts": ["Tower flange", "Hub casting", "Tracker drive housing"],
+    "families": ["f0-0-3", "f2-0-0", "f1-2-3", "f0-0-0", "f1-1-1", "f2-1-0"],
+    "review": "Pitch circle and transport envelope",
+    "solution": {
+      "label": "Energy-Efficient Manufacturing",
+      "href": "/solutions/energy-efficient/"
+    },
+    "parts": [
+      {
+        "name": "Tower flange",
+        "material": "Rolled steel",
+        "operation": "Turn mating faces",
+        "familyId": "f0-0-3",
+        "check": "Check distortion in the released ring after unclamping."
+      },
+      {
+        "name": "Hub casting",
+        "material": "Ductile iron",
+        "operation": "Bore mounting features",
+        "familyId": "f2-0-0",
+        "check": "Check the casting envelope in each indexed position."
+      },
+      {
+        "name": "Tracker drive housing",
+        "material": "Cast iron",
+        "operation": "Mill faces and drill holes",
+        "familyId": "f1-2-3",
+        "check": "Identify the assembly datums and repeat batch size."
+      }
+    ]
+  },
+  {
+    "name": "Pumps & Valves",
+    "href": "/industries/pumps-and-valves/",
+    "group": "Energy & Process",
+    "image": "/images/menu/ring.jpg",
+    "summary": "Flow control · Pump manufacturers · Valve workshops",
+    "highlight": "Pump covers and valve seats",
+    "quickParts": ["Valve body", "Impeller", "Pump cover"],
+    "families": ["f2-0-0", "f1-0-1", "f3-0-1", "f0-0-0", "f1-2-3"],
+    "review": "Concentric bores and sealing faces",
+    "solution": {
+      "label": "Tooling & Workholding",
+      "href": "/solutions/tooling-and-workholding/"
+    },
+    "parts": [
+      {
+        "name": "Valve body",
+        "material": "Cast steel",
+        "operation": "Bore seats and machine ports",
+        "familyId": "f2-0-0",
+        "check": "Check seat alignment and clamping strain on the casting."
+      },
+      {
+        "name": "Impeller",
+        "material": "Stainless steel",
+        "operation": "Mill curved passages",
+        "familyId": "f1-0-1",
+        "check": "Verify cutter access, hub clearance and the finishing allowance."
+      },
+      {
+        "name": "Pump cover",
+        "material": "Cast iron",
+        "operation": "Turn register and drill bolt circle",
+        "familyId": "f3-0-1",
+        "check": "Measure the register in relation to the bolt circle."
+      }
+    ]
+  },
+  {
+    "name": "Electrical & Transformer Manufacturing",
+    "href": "/industries/electrical-and-transformer-manufacturing/",
+    "group": "Energy & Process",
+    "image": "/images/menu/machine.jpg",
+    "summary": "Electric motors · Transformer tanks · Generator frames",
+    "highlight": "Tank frames and mounting plates",
+    "quickParts": ["Motor frame", "Rotor shaft", "Tank frame"],
+    "families": ["f2-2-0", "f0-1-0", "f1-2-1", "f0-0-0", "f1-1-0", "f2-0-0"],
+    "review": "Hole patterns and mounting planes",
+    "solution": {
+      "label": "Application Engineering",
+      "href": "/solutions/application-engineering/"
+    },
+    "parts": [
+      {
+        "name": "Motor frame",
+        "material": "Cast iron",
+        "operation": "Bore end registers",
+        "familyId": "f2-2-0",
+        "check": "Reference both end registers to a common centreline."
+      },
+      {
+        "name": "Rotor shaft",
+        "material": "Alloy steel",
+        "operation": "Turn shaft steps",
+        "familyId": "f0-1-0",
+        "check": "Check the bearing fits and support span between journals."
+      },
+      {
+        "name": "Tank frame",
+        "material": "Fabricated steel",
+        "operation": "Mill mounting strips",
+        "familyId": "f1-2-1",
+        "check": "Check unclamped flatness after removing weld distortion."
+      }
+    ]
+  },
+  {
+    "name": "General Engineering",
+    "href": "/industries/general-engineering/",
+    "group": "Industrial Manufacturing",
+    "image": "/images/menu/turn.jpg",
+    "photo": "/images/industries/precision-parts.jpg",
+    "summary": "Contract machining · Tool rooms · Machine builders",
+    "highlight": "Fixture plates and precision parts",
+    "quickParts": ["Bearing housing", "Adapter plate", "Stepped shaft"],
+    "families": ["f2-0-0", "f1-2-3", "f0-1-1", "f0-1-0", "f1-0-0"],
+    "review": "Datum scheme and setup changes",
+    "solution": {
+      "label": "Customized Machine Tool Solutions",
+      "href": "/solutions/customized-machine-tool/"
+    },
+    "parts": [
+      {
+        "name": "Bearing housing",
+        "material": "Cast iron",
+        "operation": "Bore and face",
+        "familyId": "f2-0-0",
+        "check": "Establish the base datum and bore centre height.",
+        "photo": "/images/home/thumb-application-engineering.jpg"
+      },
+      {
+        "name": "Adapter plate",
+        "material": "Steel plate",
+        "operation": "Mill slots and drill holes",
+        "familyId": "f1-2-3",
+        "check": "Confirm the hole pattern relative to the mounting registers."
+      },
+      {
+        "name": "Stepped shaft",
+        "material": "Alloy steel",
+        "operation": "Turn shoulders and journals",
+        "familyId": "f0-1-1",
+        "check": "Check chuck access and the required shoulder radii."
+      }
+    ]
+  },
+  {
+    "name": "Die & Mould",
+    "href": "/industries/die-and-mould/",
+    "group": "Industrial Manufacturing",
+    "image": "/images/menu/shaft.jpg",
+    "summary": "Press tools · Injection moulds · Pattern shops",
+    "highlight": "Mould inserts and die shoes",
+    "quickParts": ["Mould insert", "Die shoe", "Trim die"],
+    "families": ["f1-0-1", "f1-0-0", "f1-1-1", "f1-2-3"],
+    "review": "Cavity depth and finish requirement",
+    "solution": {
+      "label": "5-Axis Machining",
+      "href": "/solutions/5-axis-machining/"
+    },
+    "parts": [
+      {
+        "name": "Mould insert",
+        "material": "Tool steel",
+        "operation": "Finish contoured cavities",
+        "familyId": "f1-0-1",
+        "check": "Check tool reach near steep walls and inside radii."
+      },
+      {
+        "name": "Die shoe",
+        "material": "Pre-hardened steel",
+        "operation": "Mill guide pillar seats",
+        "familyId": "f1-0-0",
+        "check": "Define pillar pitch, shut height and flatness."
+      },
+      {
+        "name": "Trim die",
+        "material": "Tool steel",
+        "operation": "Machine inclined faces",
+        "familyId": "f1-1-1",
+        "check": "Simulate the cutter and holder around the trim edges."
+      }
+    ]
+  },
+  {
+    "name": "Forging & Foundry",
+    "href": "/industries/forging-and-foundry/",
+    "group": "Industrial Manufacturing",
+    "image": "/images/menu/ring.jpg",
+    "summary": "Ring rolling · Foundries · Forging plants",
+    "highlight": "Raw rings and cast housings",
+    "quickParts": ["Rolled ring", "Machine base", "Forged disc"],
+    "families": ["f0-0-0", "f1-0-0", "f0-2-0", "f2-1-0", "f5-0-1"],
+    "review": "Machining allowance and as-cast surfaces",
+    "solution": {
+      "label": "Tooling & Workholding",
+      "href": "/solutions/tooling-and-workholding/"
+    },
+    "parts": [
+      {
+        "name": "Rolled ring",
+        "material": "Alloy steel",
+        "operation": "Rough turn bore and outside diameter",
+        "familyId": "f0-0-0",
+        "check": "Map uneven stock and hard spots before selecting a cut."
+      },
+      {
+        "name": "Machine base",
+        "material": "Cast iron",
+        "operation": "Mill guideway seats",
+        "familyId": "f1-0-0",
+        "check": "Check machining allowance after stress relief."
+      },
+      {
+        "name": "Forged disc",
+        "material": "Forged steel",
+        "operation": "Face both sides",
+        "familyId": "f0-2-0",
+        "check": "Review the grip length left after the first operation."
+      }
+    ]
+  },
+  {
+    "name": "Steel & Metallurgy",
+    "href": "/industries/steel-and-metallurgy/",
+    "group": "Industrial Manufacturing",
+    "image": "/images/menu/heavy.jpg",
+    "summary": "Rolling mills · Steel plants · Maintenance workshops",
+    "highlight": "Mill rolls and bearing chocks",
+    "quickParts": ["Mill roll", "Bearing chock", "Mill housing"],
+    "families": ["f0-3-0", "f2-0-0", "f2-1-0", "f0-0-3"],
+    "review": "Roll profile and journal condition",
+    "solution": {
+      "label": "Productivity & Process Optimization",
+      "href": "/solutions/productivity-and-process-optimization/"
+    },
+    "parts": [
+      {
+        "name": "Mill roll",
+        "material": "Chilled iron",
+        "operation": "Turn roll barrel and necks",
+        "familyId": "f0-3-0",
+        "check": "Record barrel hardness, worn profile and allowable stock removal."
+      },
+      {
+        "name": "Bearing chock",
+        "material": "Cast steel",
+        "operation": "Bore bearing seat",
+        "familyId": "f2-0-0",
+        "check": "Check bore position relative to slide faces."
+      },
+      {
+        "name": "Mill housing",
+        "material": "Cast steel",
+        "operation": "Mill window faces",
+        "familyId": "f2-1-0",
+        "check": "Check cutter access through the window at each depth."
+      }
+    ]
+  },
+  {
+    "name": "Heavy & Capital Equipment",
+    "href": "/industries/heavy-and-capital-equipment/",
+    "group": "Industrial Manufacturing",
+    "image": "/images/menu/plant.jpg",
+    "summary": "Presses · Large machinery · Fabrication plants",
+    "highlight": "Machine bases and large frames",
+    "quickParts": ["Crosshead", "Press bed", "Large pulley"],
+    "families": ["f2-1-0", "f1-1-0", "f0-0-0", "f0-0-3"],
+    "review": "Floor layout and feature reach",
+    "solution": {
+      "label": "Heavy-Duty Machining",
+      "href": "/solutions/heavy-duty-machining/"
+    },
+    "parts": [
+      {
+        "name": "Press bed",
+        "material": "Cast iron",
+        "operation": "Mill platen faces",
+        "familyId": "f1-1-0",
+        "check": "Verify platen flatness with the specified support arrangement."
+      },
+      {
+        "name": "Crosshead",
+        "material": "Cast steel",
+        "operation": "Bore column locations",
+        "familyId": "f2-1-0",
+        "check": "Check the distance between bore centres at full depth."
+      },
+      {
+        "name": "Large pulley",
+        "material": "Ductile iron",
+        "operation": "Turn rim and hub",
+        "familyId": "f0-0-0",
+        "check": "Plan a balanced clamping sequence on the table."
+      }
+    ]
+  },
+  {
+    "name": "Industrial Gearboxes & Transmission",
+    "href": "/industries/industrial-gearboxes-and-transmission/",
+    "group": "Industrial Manufacturing",
+    "image": "/images/menu/gear.jpg",
+    "summary": "Industrial drives · Speed reducers · Gear plants",
+    "highlight": "Gear blanks and gearbox housings",
+    "quickParts": ["Gearbox housing", "Gear shaft", "Ring gear blank"],
+    "families": ["f2-0-0", "f3-1-1", "f0-0-0", "f0-1-0", "f3-0-0"],
+    "review": "Centre distance and bearing alignment",
+    "solution": {
+      "label": "Precision Machining",
+      "href": "/solutions/precision-machining/"
+    },
+    "parts": [
+      {
+        "name": "Gearbox housing",
+        "material": "Cast iron",
+        "operation": "Bore bearing locations",
+        "familyId": "f2-0-0",
+        "check": "Control centre distance between shafts and alignment of split bores."
+      },
+      {
+        "name": "Gear shaft",
+        "material": "Case-hardening steel",
+        "operation": "Turn and mill keyways",
+        "familyId": "f3-1-1",
+        "check": "Reference the keyway to the correct bearing shoulder."
+      },
+      {
+        "name": "Ring gear blank",
+        "material": "Rolled steel",
+        "operation": "Turn pilot and face",
+        "familyId": "f0-0-0",
+        "check": "Define the pilot used for subsequent tooth cutting."
+      }
+    ]
+  },
+  {
+    "name": "Agriculture",
+    "href": "/industries/agriculture/",
+    "group": "Infrastructure & Equipment",
+    "image": "/images/menu/turn.jpg",
+    "photo": "/images/industries/agriculture.jpg",
+    "summary": "Tractors · Harvesters · Farm implements",
+    "highlight": "Drive shafts and axle housings",
+    "quickParts": ["Axle housing", "Wheel hub", "Power take-off shaft"],
+    "families": ["f2-2-0", "f0-0-2", "f0-1-1", "f0-1-0", "f1-1-0", "f1-2-3"],
+    "review": "Journal transitions and fixture support",
+    "solution": {
+      "label": "Automation & Robotic Integration",
+      "href": "/solutions/automation-and-robotic-integration/"
+    },
+    "parts": [
+      {
+        "name": "Axle housing",
+        "material": "Ductile iron",
+        "operation": "Bore both end locations",
+        "familyId": "f2-2-0",
+        "check": "Check alignment of the two ends under fixture load.",
+        "photo": "/images/home/thumb-application-engineering.jpg"
+      },
+      {
+        "name": "Wheel hub",
+        "material": "Forged steel",
+        "operation": "Turn bearing fits",
+        "familyId": "f0-0-2",
+        "check": "Confirm the datum for the seal land and bearing shoulder."
+      },
+      {
+        "name": "Power take-off shaft",
+        "material": "Alloy steel",
+        "operation": "Turn stepped diameters",
+        "familyId": "f0-1-1",
+        "check": "Reserve stock for spline finishing and heat treatment."
+      }
+    ]
+  },
+  {
+    "name": "Infrastructure & Construction",
+    "href": "/industries/infrastructure-and-construction/",
+    "group": "Infrastructure & Equipment",
+    "image": "/images/menu/heavy.jpg",
+    "summary": "Construction machinery · Cranes · Earthworks",
+    "highlight": "Crane frames and structural members",
+    "quickParts": ["Slew ring blank", "Crane frame", "Hydraulic rod"],
+    "families": ["f3-0-0", "f1-2-1", "f0-1-0", "f1-1-0", "f2-1-0"],
+    "review": "Weld allowance and mounting pads",
+    "solution": {
+      "label": "Turnkey Manufacturing",
+      "href": "/solutions/turnkey-manufacturing/"
+    },
+    "parts": [
+      {
+        "name": "Slew ring blank",
+        "material": "Rolled steel",
+        "operation": "Turn and drill mounting pattern",
+        "familyId": "f3-0-0",
+        "check": "Check the ring after the clamps are released."
+      },
+      {
+        "name": "Crane frame",
+        "material": "Fabricated steel",
+        "operation": "Mill mounting faces",
+        "familyId": "f1-2-1",
+        "check": "Record the lifting points and accessible machining faces."
+      },
+      {
+        "name": "Hydraulic rod",
+        "material": "Alloy steel",
+        "operation": "Turn bearing surfaces",
+        "familyId": "f0-1-0",
+        "check": "Check support points and the finishing allowance for plating."
+      }
+    ]
+  },
+  {
+    "name": "Mining & Earthmoving",
+    "href": "/industries/mining-and-earthmoving/",
+    "group": "Infrastructure & Equipment",
+    "image": "/images/menu/heavy.jpg",
+    "photo": "/images/industries/mining.jpg",
+    "summary": "Excavators · Mineral processing · Quarry equipment",
+    "highlight": "Crusher shafts and excavator arms",
+    "quickParts": ["Excavator arm", "Crusher shaft", "Track roller"],
+    "families": ["f2-1-0", "f0-1-0", "f0-1-1", "f0-0-3", "f1-1-0"],
+    "review": "Bearing seats and repair allowance",
+    "solution": {
+      "label": "Customized Machine Tool Solutions",
+      "href": "/solutions/customized-machine-tool/"
+    },
+    "parts": [
+      {
+        "name": "Excavator arm",
+        "material": "Welded steel",
+        "operation": "Bore pivot locations",
+        "familyId": "f2-1-0",
+        "check": "Check pin alignment between the welded lugs."
+      },
+      {
+        "name": "Crusher shaft",
+        "material": "Forged steel",
+        "operation": "Turn bearing journals",
+        "familyId": "f0-1-0",
+        "check": "Record eccentric features, mass and steady rest access."
+      },
+      {
+        "name": "Track roller",
+        "material": "Alloy steel",
+        "operation": "Turn the roller profile",
+        "familyId": "f0-1-1",
+        "check": "Confirm hardness and wear allowance before choosing tooling."
+      }
+    ]
+  },
+  {
+    "name": "Education & Technical Institutions",
+    "href": "/industries/education-and-technical-institutions/",
+    "group": "Education & Research",
+    "image": "/images/menu/machine.jpg",
+    "photo": "/images/industries/precision-parts.jpg",
+    "summary": "Technical institutes · Training centres · Research labs",
+    "highlight": "Training parts and inspection setups",
+    "quickParts": ["Fixture plate", "Training shaft", "Flanged hub"],
+    "families": ["f1-2-3", "f0-1-1", "f3-0-1", "f5-0-2"],
+    "review": "Teaching objective and supervision plan",
+    "solution": {
+      "label": "CNC Control & Technology Integration",
+      "href": "/solutions/cnc-control-and-technology-integration/"
+    },
+    "parts": [
+      {
+        "name": "Training shaft",
+        "material": "Mild steel",
+        "operation": "Practise facing and stepped turning",
+        "familyId": "f0-1-1",
+        "check": "Define the supervised exercise and check workholding access."
+      },
+      {
+        "name": "Fixture plate",
+        "material": "Aluminium",
+        "operation": "Practise pocketing and drilling",
+        "familyId": "f1-2-3",
+        "check": "Choose a locating edge and an inspection sequence for the exercise.",
+        "photo": "/images/machines/fp-series.jpg"
+      },
+      {
+        "name": "Flanged hub",
+        "material": "Mild steel",
+        "operation": "Combine turning and indexed drilling",
+        "familyId": "f3-0-1",
+        "check": "Check tool clearances and the supervised setup procedure."
+      }
+    ]
+  }
+]

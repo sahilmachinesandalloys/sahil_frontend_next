@@ -1,0 +1,264 @@
+{
+  "4th Axis Rotary Table": {
+    "description": "CNC controlled rotary table designed to add an additional rotational axis to the machining process.",
+    "photo": "/images/accessories/4th-axis-rotary-table.jpg",
+    "include": "Rotary axis travel, centre height and part inertia.",
+    "features": ["CNC-controlled rotation", "Angular positioning", "Multi-face machining"]
+  },
+  "5th Axis Trunnion": {
+    "description": "Precision tilting and rotary trunnion system designed to convert compatible machining centers into advanced multi-axis machining configurations.",
+    "photo": "/images/accessories/5th-axis-trunnion.jpg",
+    "include": "Trunnion swing, tilt range and fixture mass.",
+    "features": ["Workpiece tilt", "Rotary positioning", "Multi-axis machining"]
+  },
+  "Angular Head": {
+    "description": "Precision angular machining attachment designed to perform milling, drilling, boring, tapping, and related operations at angular orientations.",
+    "photo": "/images/accessories/angular-head.jpg",
+    "include": "Spindle taper, cutting angle and available clearance.",
+    "features": ["Angled milling", "Off-axis drilling", "Boring and tapping"]
+  },
+  "Facing Head": {
+    "description": "Heavy-duty facing attachment designed for machining large diameter faces, bores, grooves, recesses, and other circular features.",
+    "photo": "/images/accessories/facing-head.jpg",
+    "include": "Bore range, facing stroke and head interface.",
+    "features": ["Face machining", "Bore machining", "Circular grooves and recesses"]
+  },
+  "Rotary Table": {
+    "description": "Heavy-duty precision rotary table designed for accurate angular positioning, indexing, and multi-face component machining.",
+    "photo": "/images/accessories/rotary-table.jpg",
+    "include": "Table size, payload and indexing requirement.",
+    "features": ["Workpiece rotation", "Angular indexing", "Multi-face machining"],
+    "reference": "Slotted circular table rendering"
+  },
+  "Universal Milling Head": {
+    "description": "Advanced multi-orientation milling head designed to perform vertical, horizontal, and angular machining operations from a single machine platform.",
+    "photo": "/images/accessories/universal-milling-head.jpg",
+    "include": "Spindle interface, head angles and tool projection.",
+    "features": ["Vertical milling", "Horizontal milling", "Angled milling"],
+    "reference": "Milling heads on a bridge machine"
+  },
+  "Automatic Loading System": {
+    "description": "Automated workpiece loading and unloading solution developed for repetitive production applications.",
+    "photo": "/images/accessories/automatic-loading-system.jpg",
+    "include": "Part orientation, input tray and loading cycle.",
+    "features": ["Workpiece loading", "Part unloading", "Repetitive production cycles"],
+    "reference": "Lathe with bar feeder"
+  },
+  "Automatic Tool Changer": {
+    "description": "Programmable automatic tool storage and changing system that allows different cutting tools to be selected automatically during the machining cycle.",
+    "photo": "/images/products/automatic-tool-changer.jpg",
+    "include": "Tool taper, longest tool, maximum mass and pocket count.",
+    "features": ["Tool storage", "Programmed tool selection", "Automatic tool exchange"]
+  },
+  "Pallet Changer": {
+    "description": "Automated pallet exchange system designed to reduce machine idle time by allowing component loading and setup to take place while another component is being machined.",
+    "photo": "/images/accessories/pallet-changer.jpg",
+    "include": "Pallet footprint, loaded mass and exchange height.",
+    "features": ["Pallet exchange", "Off-machine setup", "Parallel workpiece loading"],
+    "reference": "HMC 65 machine enclosure"
+  },
+  "Traverser Handling System": {
+    "description": "Heavy-duty transfer and handling system engineered for controlled movement of large components between loading, machining, inspection, or production positions.",
+    "photo": "/images/machines/bg-70.jpg",
+    "include": "Transfer distance, station layout and payload.",
+    "features": ["Large-component handling", "Transfer between stations", "Controlled positioning"],
+    "reference": "Heavy machine bay"
+  },
+  "Hydraulic Chuck System": {
+    "description": "Hydraulically actuated chucking system designed to provide fast, consistent, and reliable workpiece clamping.",
+    "photo": "/images/menu/shaft.jpg",
+    "include": "Chuck nose, pipe bore and jaw stroke.",
+    "features": ["Hydraulic actuation", "Workpiece gripping", "Chuck release"],
+    "reference": "Shaft held in chuck jaws"
+  },
+  "Hydraulic Fixture System": {
+    "description": "Customized hydraulic fixture designed around the customer’s component and machining operations.",
+    "photo": "/images/industries/flange.jpg",
+    "include": "Part drawing, clamp locations and pressure supply.",
+    "features": ["Component location", "Hydraulic clamping", "Application-specific fixture layout"],
+    "reference": "Flange workpiece"
+  },
+  "Hydraulic Rail Clamping": {
+    "description": "Specialized hydraulic clamping arrangement engineered for secure positioning of railway components during machining.",
+    "photo": "/images/accessories/hydraulic-rail-clamping.jpg",
+    "include": "Rail section, clamping points and loading route.",
+    "features": ["Railway component positioning", "Hydraulic clamping", "Workholding during machining"],
+    "reference": "Rail machining application"
+  },
+  "Hydraulic Tailstock": {
+    "description": "Hydraulically operated tailstock designed to support long, heavy, or slender components during turning operations.",
+    "photo": "/images/accessories/hydraulic-tailstock.jpg",
+    "include": "Quill travel, centres and workpiece length.",
+    "features": ["Hydraulic actuation", "End support for turning", "Support for long shafts"],
+    "reference": "Lathe with tailstock"
+  },
+  "Hydraulic Work Holding Fixtures": {
+    "description": "Application-specific hydraulic workholding solutions engineered for accurate location and secure clamping of industrial components.",
+    "photo": "/images/machines/cnc-vtl-4000.jpg",
+    "include": "Locating faces, load direction and hydraulic supply.",
+    "features": ["Part location", "Hydraulic clamping", "Component-specific workholding"],
+    "reference": "Workpiece set up on a vertical lathe"
+  },
+  "Programmable Steady Rest": {
+    "description": "CNC or hydraulically controlled support system designed for long and slender workpieces that require additional support during turning.",
+    "photo": "/images/accessories/programmable-steady-rest.jpg",
+    "include": "Journal range, support positions and control interface.",
+    "features": ["Intermediate shaft support", "Support for slender parts", "Controlled engagement during turning"],
+    "reference": "Long workpiece on a lathe"
+  },
+  "Special T Slot Layout": {
+    "description": "Customized T-slot arrangement engineered according to component dimensions, clamping positions, fixture design, and machining requirements.",
+    "photo": "/images/accessories/special-t-slot-layout.jpg",
+    "include": "Dimensioned slot pattern, pitch and fastener size.",
+    "features": ["Custom slot spacing", "Clamp positioning", "Fixture mounting"]
+  },
+  "Contact Probe System": {
+    "description": "High-precision contact probing solution integrated with the CNC system for automatic workpiece location, datum setting, component alignment, dimensional verification, and setup inspection.",
+    "photo": "/images/accessories/workpiece-probe.jpg",
+    "include": "Controller model, signal interface and target feature.",
+    "features": ["Contact measurement", "Part alignment", "Datum setting"],
+    "reference": "Spindle probe and stylus"
+  },
+  "Digital Read Out": {
+    "description": "Electronic position display system providing accurate real-time axis position information to the machine operator.",
+    "photo": "/images/accessories/digital-read-out.jpg",
+    "include": "Axis count, scale type and readout resolution.",
+    "features": ["Axis position display", "Movement readout", "Manual positioning reference"]
+  },
+  "Laser Measurement System": {
+    "description": "Precision laser-based measurement system used for machine alignment, positioning verification, geometric assessment, calibration, and accuracy analysis.",
+    "photo": "/images/accessories/laser-measurement-system.jpg",
+    "include": "Measurement range, reference surface and environment.",
+    "features": ["Machine alignment checks", "Position verification", "Geometric measurement"]
+  },
+  "Linear Scales": {
+    "description": "High-precision direct position feedback systems installed on machine axes to measure actual axis movement independently of the ballscrew or drive mechanism.",
+    "photo": "/images/accessories/linear-scales.jpg",
+    "include": "Travel, mounting space and feedback interface.",
+    "features": ["Direct axis measurement", "Linear travel feedback", "Position sensing independent of the drive"]
+  },
+  "Probe System": {
+    "description": "Integrated CNC probing solution for automated workpiece setup, component location, dimensional verification, datum establishment, and in-process inspection.",
+    "photo": "/images/accessories/probe-system.jpg",
+    "include": "Probe receiver, tool taper and intended cycle.",
+    "features": ["Workpiece location", "Datum setting", "In-process measurement"]
+  },
+  "Tool Presetter": {
+    "description": "A tool presetter measures cutting tool geometry before the tool is loaded into the spindle.",
+    "photo": "/images/menu/boring.jpg",
+    "include": "Toolholder standard, measurement range and data format.",
+    "features": ["Tool geometry measurement", "Pre-installation checks", "Tool setup outside the spindle"],
+    "reference": "Boring tool at the workpiece"
+  },
+  "Tool Probe System": {
+    "description": "Automatic tool measurement and verification system integrated with the CNC machine.",
+    "photo": "/images/accessories/tool-probe-system.jpg",
+    "include": "Tool length range, diameter range and mounting area.",
+    "features": ["On-machine tool measurement", "Tool geometry checks", "CNC measurement cycles"]
+  },
+  "Workpiece Probe": {
+    "description": "CNC integrated precision probing system designed for automatic component location, datum setting, alignment, dimensional verification, and in-process inspection.",
+    "photo": "/images/accessories/workpiece-probe.jpg",
+    "include": "Feature location, probe approach and stylus clearance.",
+    "features": ["Component location", "Workpiece alignment", "Dimensional checks"]
+  },
+  "Camera Monitoring System": {
+    "description": "Industrial camera-based monitoring system providing visual supervision of the machining area, workpiece, tooling, and critical machine operations.",
+    "photo": "/images/menu/ring.jpg",
+    "include": "Viewing area, enclosure lighting and camera location.",
+    "features": ["Machining area view", "Workpiece observation", "Tooling observation"],
+    "reference": "Ring machining area"
+  },
+  "Data Logging System": {
+    "description": "Digital machine data recording system designed to capture operating parameters, alarms, machine status, cycle information, production records, and other selected process data.",
+    "photo": "/images/accessories/industry-4-0-monitoring.jpg",
+    "include": "Required signals, recording interval and export format.",
+    "features": ["Machine status recording", "Alarm logging", "Cycle data capture"],
+    "reference": "SURAJ connected manufacturing diagram"
+  },
+  "Industry 4.0 Monitoring": {
+    "description": "Connected machine monitoring solution designed to provide enhanced visibility into CNC machine operation and production performance.",
+    "photo": "/images/accessories/industry-4-0-monitoring.jpg",
+    "include": "Controller generation, signals and network restrictions.",
+    "features": ["Connected machine monitoring", "Operating status visibility", "Production performance review"]
+  },
+  "RFID Tracking System": {
+    "description": "Radio Frequency Identification based system for identifying and tracking components, fixtures, tools, pallets, or manufacturing stages.",
+    "photo": "/images/accessories/rfid-tracking-system.jpg",
+    "include": "Tag location, reading distance and traceability fields.",
+    "features": ["Tag identification", "Component tracking", "Tool and pallet tracking"],
+    "reference": "Casting for part identification"
+  },
+  "Wheel Data Management Software": {
+    "description": "Specialized digital solution developed for railway wheel machining applications.",
+    "photo": "/images/accessories/wheel-data-management-software.jpg",
+    "include": "Wheelset identifier, measurement source and report format.",
+    "features": ["Wheel data entry", "Machining record management", "Wheel data retrieval"],
+    "reference": "Railway wheelset"
+  },
+  "Wheel Profile Database": {
+    "description": "Digital database designed for storing and managing multiple railway wheel profiles and associated machining information.",
+    "photo": "/images/accessories/wheel-profile-database.jpg",
+    "include": "Profile standard, revision and import file format.",
+    "features": ["Profile storage", "Profile lookup", "Associated machining data"],
+    "reference": "Railway wheel profile application"
+  },
+  "Chip Conveyor System": {
+    "description": "Automatic chip handling system designed to continuously remove machining chips from the machine working area.",
+    "photo": "/images/accessories/chip-conveyor-system.jpg",
+    "include": "Chip material, discharge height and coolant arrangement.",
+    "features": ["Chip collection", "Swarf transport", "Discharge from the work area"]
+  },
+  "Foundation Mounting Kit": {
+    "description": "Engineered mounting package developed to support correct machine positioning, levelling, alignment, and foundation anchoring.",
+    "photo": "/images/machines/mt-series.jpg",
+    "include": "Foundation drawing, anchor plan and machine footprint.",
+    "features": ["Machine levelling", "Installation alignment", "Foundation anchoring"],
+    "reference": "Table and support feet"
+  },
+  "Mist Collector": {
+    "description": "Industrial extraction system designed to capture airborne coolant and oil mist generated during machining operations.",
+    "photo": "/images/accessories/mist-collector.jpg",
+    "include": "Enclosure size, extraction port and coolant type.",
+    "features": ["Oil mist capture", "Coolant mist capture", "Extraction from the machining area"]
+  },
+  "Telescopic Covers": {
+    "description": "Heavy-duty protective covers installed over machine guideways, ballscrews, and critical moving elements.",
+    "photo": "/images/accessories/telescopic-covers.jpg",
+    "include": "Compressed length, extended length and guide width.",
+    "features": ["Guideway protection", "Ballscrew shielding", "Extending and retracting covers"]
+  },
+  "Voltage Stabilizer": {
+    "description": "Industrial electrical stabilization system designed to provide a controlled and stable incoming voltage supply to CNC machines and sensitive electronic systems where supply conditions require additional protection.",
+    "photo": "/images/accessories/voltage-stabilizer.jpg",
+    "include": "Supply range, rated load and panel location.",
+    "features": ["Incoming voltage regulation", "CNC supply conditioning", "Mitigation of voltage fluctuations"]
+  },
+  "Brake Disc Machining Arrangement": {
+    "description": "Application-specific workholding and machining arrangement developed for precision machining of brake discs.",
+    "photo": "/images/accessories/brake-disc-machining-arrangement.jpg",
+    "include": "Disc diameter, fixing pattern and runout callout.",
+    "features": ["Brake disc location", "Workpiece clamping", "Disc machining setup"],
+    "reference": "Brake disc machining application"
+  },
+  "Burnishing Roller Attachment": {
+    "description": "Precision roller burnishing attachment used for improving the surface finish and dimensional consistency of machined surfaces.",
+    "photo": "/images/accessories/burnishing-roller-attachment.jpg",
+    "include": "Journal diameter, surface target and mounting interface.",
+    "features": ["Roller contact", "Surface finishing", "Dimensional finishing"],
+    "reference": "ATBL machine rendering"
+  },
+  "Through Coolant Tooling": {
+    "description": "Advanced coolant delivery arrangement that supplies cutting fluid directly through the spindle and/or cutting tool to the cutting zone.",
+    "photo": "/images/accessories/through-coolant-tooling.jpg",
+    "include": "Toolholder, coolant passage and required supply pressure.",
+    "features": ["Internal coolant passages", "Cutting-zone delivery", "Spindle or tool feed"]
+  },
+  "CNC Compatibility Upgrade": {
+    "description": "Engineering solution for upgrading compatible machine controls, interfaces, communication systems, CNC functions, and accessory integration.",
+    "photo": "/images/accessories/cnc-compatibility-upgrade.jpg",
+    "include": "Existing CNC, drive interfaces and retained axes.",
+    "features": ["Control interface updates", "Communication upgrades", "Accessory integration"],
+    "reference": "Lathe with CNC operator panel"
+  }
+}
